@@ -47,10 +47,16 @@
 \usepackage{float} % 引入 float 宏包,用于定位表格位置[H]
 
 % 定义无编号的章节标题
-\CTEXsetup[name={第,章}]{section}
-\CTEXsetup[name={第,节}]{subsection}
-\CTEXsetup[number={\chinese{section}}]{section}
-\CTEXsetup[number={\chinese{subsection}}]{subsection}
+\ctexset{
+  section = {
+    name = {第, 章},
+    number = \chinese{section}
+  },
+  subsection = {
+    name = {第, 节},
+    number = \chinese{subsection}
+  }
+}
 
 \begin{document}
 %正文内容
