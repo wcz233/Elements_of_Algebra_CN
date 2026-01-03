@@ -1,0 +1,112 @@
+\subsection{无理量的计算}
+
+326. 当要求将两个或更多无理量加在一起时，这应当根据之前确定的方法，通过按顺序写出所有的项（每一项都带有其适当的符号）来完成：且关于简写，我们必须备注：例如代替 $\sqrt{a} + \sqrt{a}$，我们可以写 $2\sqrt{a}$；且 $\sqrt{a} - \sqrt{a} = 0$，因为这两项互相抵消。因此，量 $3 + \sqrt{2}$ 和 $1 + \sqrt{2}$ 加在一起得到 $4 + 2\sqrt{2}$ 或 $4 + \sqrt{8}$；$5 + \sqrt{3}$ 和 $4 - \sqrt{3}$ 的和是 $9$；而 $2\sqrt{3} + 3\sqrt{2}$ 与 $\sqrt{3} - \sqrt{2}$ 的和是 $3\sqrt{3} + 2\sqrt{2}$。
+
+327. 减法也非常容易，因为我们只需在改变提议数字的符号后将它们相加；如下例所示，通过从上一行减去下一行：
+\[
+\begin{array}{l}
+    4 - \sqrt{2} + 2\sqrt{3} - 3\sqrt{5} + 4\sqrt{6} \\
+    1 + 2\sqrt{2} - 2\sqrt{3} - 5\sqrt{5} + 6\sqrt{6} \\ \hline
+    3 - 3\sqrt{2} + 4\sqrt{3} + 2\sqrt{5} - 2\sqrt{6}
+\end{array}
+\]
+
+328. 在乘法中，我们必须记得 $\sqrt{a}$ 乘以 $\sqrt{a}$ 产生 $a$；且如果根号 $\sqrt{}$ 后的数字不同（如 $a$ 和 $b$），我们得到 $\sqrt{ab}$ 作为 $\sqrt{a}$ 乘以 $\sqrt{b}$ 的积。在此之后，计算下面的例子将很容易：
+\[
+\begin{array}{l}
+    1 + \sqrt{2} \\
+    1 + \sqrt{2} \\ \hline
+    1 + \sqrt{2} \\
+    \phantom{1} + \sqrt{2} + 2 \\ \hline
+    1 + 2\sqrt{2} + 2 = 3 + 2\sqrt{2}
+\end{array}
+\]
+\[
+\begin{array}{l}
+    4 + 2\sqrt{2} \\
+    2 - \sqrt{2} \\ \hline
+    8 + 4\sqrt{2} \\
+    \phantom{8} - 4\sqrt{2} - 4 \\ \hline
+    8 - 4 = 4
+\end{array}
+\]
+
+329. 我们所说的也适用于虚量；我们只需进一步观察：$\sqrt{-a}$ 乘以 $\sqrt{-a}$ 产生 $-a$。如果要求寻找 $-1 + \sqrt{-3}$ 的立方，我们应当取该数字的平方，然后用该平方乘以同一个数；如下运算：
+\[
+\begin{array}{l}
+    -1 + \sqrt{-3} \\
+    -1 + \sqrt{-3} \\ \hline
+    1 - \sqrt{-3} \\
+    \phantom{1} - \sqrt{-3} - 3 \\ \hline
+    1 - 2\sqrt{-3} - 3 = -2 - 2\sqrt{-3} \quad (\text{平方}) \\
+    \times -1 + \sqrt{-3} \\ \hline
+    2 + 2\sqrt{-3} \\
+    \phantom{2} - 2\sqrt{-3} + 6 \\ \hline
+    2 + 6 = 8 \quad (\text{立方})
+\end{array}
+\]
+
+330. 在根数的除法中，我们只需以分数的形式表达提议的量；然后可以将其转换为另一个具有有理分母的表达式；因为如果分母是 $a + \sqrt{b}$，我们将它和分子同时乘以 $a - \sqrt{b}$，新分母将是 $a^2 - b$，其中没有根号。提议例如用 $1 + \sqrt{2}$ 除 $3 + 2\sqrt{2}$：我们将首先得到 $\frac{3 + 2\sqrt{2}}{1 + \sqrt{2}}$；然后将分数的两项乘以 $1 - \sqrt{2}$，我们将得到分子：
+\[
+\begin{array}{l}
+    3 + 2\sqrt{2} \\
+    1 - \sqrt{2} \\ \hline
+    3 + 2\sqrt{2} \\
+    \phantom{3} - 3\sqrt{2} - 4 \\ \hline
+    3 - \sqrt{2} - 4 = - \sqrt{2} - 1
+\end{array}
+\]
+以及分母：
+\[
+\begin{array}{l}
+    1 + \sqrt{2} \\
+    1 - \sqrt{2} \\ \hline
+    1 + \sqrt{2} \\
+    \phantom{1} - \sqrt{2} - 2 \\ \hline
+    1 - 2 = -1
+\end{array}
+\]
+因此我们的新分数是 $\frac{-\sqrt{2}-1}{-1}$；且如果我们再次将两项乘以 $-1$，我们将得到分子 $\sqrt{2} + 1$ 和分母 $+1$。现在很容易证明 $\sqrt{2} + 1$ 等于所提议的分数 $\frac{3 + 2\sqrt{2}}{1 + \sqrt{2}}$；因为 $\sqrt{2} + 1$ 乘以除数 $1 + \sqrt{2}$ 如下：
+\[
+\begin{array}{l}
+    1 + \sqrt{2} \\
+    1 + \sqrt{2} \\ \hline
+    1 + \sqrt{2} \\
+    \phantom{1} + \sqrt{2} + 2 \\ \hline
+    1 + 2\sqrt{2} + 2 = 3 + 2\sqrt{2}
+\end{array}
+\]
+另一个例子。用 $3 - 2\sqrt{2}$ 除 $8 - 5\sqrt{2}$。这在第一步是 $\frac{8 - 5\sqrt{2}}{3 - 2\sqrt{2}}$；将该分数的两项乘以 $3 + 2\sqrt{2}$，我们得到分子：
+\[
+\begin{array}{l}
+    8 - 5\sqrt{2} \\
+    3 + 2\sqrt{2} \\ \hline
+    24 - 15\sqrt{2} \\
+    \phantom{24} + 16\sqrt{2} - 20 \\ \hline
+    24 + \sqrt{2} - 20 = 4 + \sqrt{2}
+\end{array}
+\]
+以及分母：
+\[
+\begin{array}{l}
+    3 - 2\sqrt{2} \\
+    3 + 2\sqrt{2} \\ \hline
+    9 - 6\sqrt{2} \\
+    \phantom{9} + 6\sqrt{2} - 8 \\ \hline
+    9 - 8 = 1
+\end{array}
+\]
+因此，商将是 $4 + \sqrt{2}$。其真理性可以通过乘法如前证明：
+\[
+\begin{array}{l}
+    4 + \sqrt{2} \\
+    3 - 2\sqrt{2} \\ \hline
+    12 + 3\sqrt{2} \\
+    \phantom{12} - 8\sqrt{2} - 4 \\ \hline
+    12 - 5\sqrt{2} - 4 = 8 - 5\sqrt{2}
+\end{array}
+\]
+
+331. 以同样的方式，我们可以将无理分数转换为其他具有有理分母的分数。例如如果我们有分数 $\frac{1}{5-2\sqrt{6}}$，并将其分子分母乘以 $5 + 2\sqrt{6}$；我们将其转换为 $\frac{5+2\sqrt{6}}{1} = 5 + 2\sqrt{6}$；同样，分数 $\frac{2}{-1+\sqrt{-3}}$ 呈现出这种形式 $\frac{2+2\sqrt{-3}}{-4} = \frac{1+\sqrt{-3}}{-2}$；同样 $\frac{\sqrt{6}+\sqrt{5}}{\sqrt{6}-\sqrt{5}} = \frac{11+2\sqrt{30}}{1} = 11 + 2\sqrt{30}$。
+
+332. 当分母包含多个项时，我们可以以同样的方式使其中的根号一个接一个地消失。因此，如果提议分数 $\frac{1}{\sqrt{10}-\sqrt{2}-\sqrt{3}}$，我们首先将这两项乘以 $\sqrt{10}+\sqrt{2}+\sqrt{3}$，获得分数 $\frac{\sqrt{10}+\sqrt{2}+\sqrt{3}}{5-2\sqrt{6}}$；然后将其分子分母乘以 $5+2\sqrt{6}$，我们得到 $5\sqrt{10}+11\sqrt{2}+9\sqrt{3}+2\sqrt{60}$。

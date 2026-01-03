@@ -46,6 +46,20 @@
 \usepackage[a4paper, margin=1in]{geometry} % 设置 1 英寸边距
 \usepackage{float} % 引入 float 宏包,用于定位表格位置[H]
 
+% ---- Font / CJK punctuation fixes (XeLaTeX + ctex/xeCJK) ----
+% 1) Avoid "Font shape `TU/SimSun(0)/b/it' undefined" by providing fallbacks.
+% 2) Avoid "Missing character" for fullwidth punctuation like U+FF1B (；) and U+3002 (。)
+%    by forcing those Unicode blocks to be treated as CJK so xeCJK switches to CJK fonts.
+\setCJKmainfont{SimSun}[
+  BoldFont=SimHei,
+  ItalicFont=KaiTi,
+  BoldItalicFont=KaiTi
+]
+\xeCJKDeclareCharClass{CJK}{
+  "3000 -> "303F, % CJK Symbols and Punctuation (includes 。 U+3002)
+  "FF00 -> "FFEF  % Halfwidth and Fullwidth Forms (includes ； U+FF1B)
+}
+
 % 定义无编号的章节标题
 \ctexset{
   section = {
@@ -68,6 +82,8 @@
 
 \tableofcontents
 \input{chapter1/chapter1.tex}
+\input{chapter2/chapter2.tex}
+\input{lagrange/lagrange.tex}
 
 \end{document}
 %此后的内容会被忽略
