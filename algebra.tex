@@ -1,61 +1,40 @@
-%\documentclass[10pt,oneside,a4paper]{book}
-\documentclass[oneside,openany]{ctexbook} % 或 article, report 等
-\usepackage{amsmath, amssymb, amsthm} % 数学公式支持
-\usepackage[a4paper, margin=1in]{geometry}
-\usepackage{graphicx} % 如果需要插入图片
-\usepackage[hidelinks]{hyperref}
+% !TEX program = xelatex
+\documentclass[zihao=5, oneside, openany, a4paper, fontset=none]{ctexbook}
 
-%导言区
-%宏包
-\usepackage{tikz}
-\usepackage{tabularray}
-\usepackage[a4paper, margin=1in]{geometry} % 设置 1 英寸边距
-\usepackage{float} % 引入 float 宏包,用于定位表格位置[H]
-
-% --- pagination ---
-% 禁止 book 类在标题页/目录/章/卷之间为“从右页开始(openright)”而自动补空白页
-\let\cleardoublepage\clearpage
-
-\input{micros/longdiv.tex}
-
-% ---- Font / CJK punctuation fixes (XeLaTeX + ctex/xeCJK) ----
-% 1) Avoid "Font shape `TU/SimSun(0)/b/it' undefined" by providing fallbacks.
-% 2) Avoid "Missing character" for fullwidth punctuation like U+FF1B (；) and U+3002 (。)
-%    by forcing those Unicode blocks to be treated as CJK so xeCJK switches to CJK fonts.
-\setCJKmainfont{SimSun}[
-  BoldFont=SimHei,
-  ItalicFont=KaiTi,
-  BoldItalicFont=KaiTi
-]
-\xeCJKDeclareCharClass{CJK}{
-  "3000 -> "303F, % CJK Symbols and Punctuation (includes 。 U+3002)
-  "FF00 -> "FFEF  % Halfwidth and Fullwidth Forms (includes ； U+FF1B)
-}
-
-% 定义无编号的章节标题
-\ctexset{
-  section = {
-    name = {第, 章},
-    number = \chinese{section}
-  },
-  subsection = {
-    name = {第, 节},
-    number = \chinese{subsection}
-  }
-}
+\input{macros/bookstyle.tex}
 
 \begin{document}
-%正文内容
 
-\title{Elements of Algebra}
-\author{Leonhard Euler}
-\date{\today}
-\maketitle
+% ---- 书名扉页 ----
+\begin{titlepage}
+  \centering
+  \vspace*{3cm}
+  {\heiti\Huge\bfseries 代数学完整教程\par}
+  \vspace{0.8cm}
+  {\Large\itshape Vollständige Anleitung zur Algebra\par}
+  \vspace{0.6cm}
+  {\kaishu\Large （附拉格朗日《不定分析增补》）\par}
+  \vspace{2.2cm}
+  {\Large [瑞]\,莱昂哈德·欧拉（Leonhard Euler）\quad 著\par}
+  \vspace{0.5cm}
+  {\Large [法]\,约瑟夫-路易·拉格朗日（Joseph-Louis Lagrange）\quad 增补\par}
+  \vfill
+  {\kaishu\normalsize
+    据《欧拉全集》（\textit{Leonhardi Euleri Opera Omnia}，第一辑第一卷，1911）德文、法文原著翻译\\
+    参校 1771 年圣彼得堡初版影印本及 1898 年韦伯编德译本\par}
+  \vspace{1.2cm}
+  {\normalsize \today\par}
+\end{titlepage}
 
+% ---- 卷首与目录 ----
+\frontmatter
 \tableofcontents
-\input{chapter1/chapter1.tex}
-\input{chapter2/chapter2.tex}
-\input{lagrange/lagrange.tex}
+\input{frontmatter/vorbericht.tex}
+
+% ---- 正文 ----
+\mainmatter
+% \input{part1/part1.tex}
+% \input{part2/part2.tex}
+% \input{lagrange/lagrange.tex}
 
 \end{document}
-%此后的内容会被忽略

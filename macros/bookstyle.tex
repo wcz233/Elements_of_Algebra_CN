@@ -1,0 +1,179 @@
+% =============================================================================
+% macros/bookstyle.tex — 欧拉《代数学完整教程》全书排版样式与语义宏定义
+% =============================================================================
+
+% ---- 版面与字体配置（XeLaTeX + ctexbook, fontset=none，零 xeCJK 告警） ----
+\usepackage[a4paper, top=2.4cm, bottom=2.4cm, left=2.5cm, right=2.5cm, headheight=15pt]{geometry}
+
+\setCJKmainfont{SimSun}[
+  BoldFont=SimHei,
+  ItalicFont=KaiTi,
+  BoldItalicFont=KaiTi
+]
+\setCJKsansfont{SimHei}[
+  AutoFakeBold=1.5,
+  ItalicFont=KaiTi,
+  BoldItalicFont=KaiTi
+]
+\setCJKmonofont{FangSong}[
+  BoldFont=SimHei,
+  ItalicFont=KaiTi,
+  BoldItalicFont=KaiTi
+]
+\setCJKfamilyfont{zhsong}{SimSun}[BoldFont=SimHei]
+\setCJKfamilyfont{zhhei}{SimHei}[AutoFakeBold=1.5]
+\setCJKfamilyfont{zhkai}{KaiTi}[BoldFont=SimHei]
+\setCJKfamilyfont{zhfs}{FangSong}[BoldFont=SimHei]
+
+\newcommand{\songti}{\CJKfamily{zhsong}}
+\newcommand{\heiti}{\CJKfamily{zhhei}}
+\newcommand{\kaishu}{\CJKfamily{zhkai}}
+\newcommand{\fangsong}{\CJKfamily{zhfs}}
+
+% ---- 核心数学、表格与排版宏包 ----
+\usepackage{amsmath, amssymb, amsthm, mathtools}
+\usepackage{booktabs, array, multirow, longtable}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{tikz}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage{etoolbox}
+\usepackage{chngcntr}
+\usepackage[
+  unicode,
+  hidelinks,
+  bookmarks=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true,
+  bookmarksopenlevel=2,
+  pdfauthor={莱昂哈德·欧拉 (Leonhard Euler); 约瑟夫-路易·拉格朗日 (Joseph-Louis Lagrange)},
+  pdftitle={代数学完整教程（附拉格朗日不定分析增补）}
+]{hyperref}
+
+% 允许跨页公式自动断开，防止大块空白
+\allowdisplaybreaks[2]
+
+% 适度放宽断行容差，减少窄行/含公式行的 Overfull hbox
+\emergencystretch=1.5em
+
+% 禁止 book 类自动插空白页
+\let\cleardoublepage\clearpage
+
+% ---- 列表样式 ----
+\setlist[enumerate]{itemsep=0.25em, topsep=0.35em, parsep=0pt}
+\setlist[itemize]{itemsep=0.25em, topsep=0.35em, parsep=0pt}
+
+% ---- 章节层级与编号（完全还原德文原著：部 -> 篇 -> 章 -> § 条） ----
+\counterwithin*{chapter}{part}
+\renewcommand{\theHpart}{\arabic{part}}
+\renewcommand{\theHchapter}{\arabic{part}.\arabic{chapter}}
+\renewcommand{\theHsection}{\arabic{part}.\arabic{chapter}.\arabic{section}}
+\renewcommand{\theHsubsection}{\arabic{part}.\arabic{chapter}.\arabic{section}.\arabic{subsection}}
+
+\ctexset{
+  part = {
+    name = {第, 部},
+    number = \chinese{part},
+    format = \centering\heiti\Huge\bfseries,
+    nameformat = \centering\heiti\LARGE,
+    titleformat = \centering\heiti\Huge\bfseries,
+    aftername = \par\vspace{0.8em}
+  },
+  chapter = {
+    name = {第, 篇},
+    number = \chinese{chapter},
+    format = \centering\heiti\LARGE\bfseries,
+    aftername = \quad,
+    beforeskip = 1.2\baselineskip,
+    afterskip = 1.2\baselineskip
+  },
+  section = {
+    name = {第, 章},
+    number = \chinese{section},
+    format = \raggedright\heiti\Large\bfseries,
+    aftername = \quad,
+    beforeskip = 1.1\baselineskip,
+    afterskip = 0.65\baselineskip
+  },
+  subsection = {
+    format = \raggedright\heiti\large\bfseries,
+    beforeskip = 0.8\baselineskip,
+    afterskip = 0.4\baselineskip
+  }
+}
+
+% 切换至拉格朗日增补章节标题样式（第X节）
+\newcommand{\enterlagrangestyle}{%
+  \ctexset{
+    chapter = {
+      name = {第, 节},
+      number = \chinese{chapter},
+      format = \raggedright\heiti\LARGE\bfseries,
+      aftername = \quad,
+      beforeskip = 1.2\baselineskip,
+      afterskip = 1.0\baselineskip
+    },
+    section = {
+      name = {},
+      number = {},
+      format = \raggedright\heiti\large\bfseries,
+      aftername = {}
+    }
+  }%
+  \setcounter{chapter}{0}%
+  \renewcommand{\theHchapter}{L.\arabic{chapter}}%
+  \renewcommand{\theHsection}{L.\arabic{chapter}.\arabic{section}}%
+}
+
+% ---- 目录深度（部、篇、章） ----
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+
+% ---- 页眉页脚（fancyhdr） ----
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\kaishu\leftmark}
+\fancyhead[R]{\small\kaishu\rightmark}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+\renewcommand{\chaptermark}[1]{\markboth{\CTEXthechapter\quad #1}{}}
+\renewcommand{\sectionmark}[1]{\markright{\CTEXthesection\quad #1}}
+
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \fancyfoot[C]{\small\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+% ---- 语义化正文与注释宏 ----
+% 欧拉正文条号：§ 1.
+\newcommand{\eulerpar}[1]{%
+  \par\addvspace{0.55\baselineskip}%
+  \noindent\textbf{§\,#1.}\hspace{0.55em}\ignorespaces
+}
+
+% 拉格朗日增补条号：第 1 条.
+\newcommand{\lagrangepar}[1]{%
+  \par\addvspace{0.55\baselineskip}%
+  \noindent\textbf{第\,#1\,条.}\hspace{0.55em}\ignorespaces
+}
+
+% 问题 / 定理 / 推论 / 附注 引导宏
+\newcommand{\question}[1]{%
+  \par\addvspace{0.4\baselineskip}%
+  \noindent\textbf{#1}\hspace{0.55em}\ignorespaces
+}
+\newcommand{\solution}{\par\smallskip\noindent\textbf{解：}\ignorespaces}
+\newcommand{\prooflead}{\par\smallskip\noindent\textbf{证：}\ignorespaces}
+\newcommand{\remarklead}{\par\smallskip\noindent\textbf{注：}\ignorespaces}
+\newcommand{\examplelead}[1][例]{\par\smallskip\noindent\textbf{#1：}\ignorespaces}
+
+% 编者注与译者注
+\newcommand{\webernote}[1]{\footnote{【韦伯注】#1}}
+\newcommand{\transnote}[1]{\footnote{【译者注】#1}}
+
+% 整数长除法宏
+\input{macros/longdiv.tex}
