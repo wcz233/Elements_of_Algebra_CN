@@ -1,0 +1,190 @@
+\section{复合比}
+
+\eulerpar{488} 将两个或更多个比的前项各自相乘，同时将其后项也各自相乘，这便是将这些比\textbf{复合}起来；此时便称，这两个乘积之间的比是由给定的两个或更多个比\textbf{复合而成}的（即\textbf{复合比}，亦称\textbf{复比}）。
+
+因此，由 $a : b$、$c : d$、$e : f$ 这几个比复合而成的结果，便是比 $ace : bdf$。
+
+\eulerpar{489} 由于将一个比的前后两项同除以同一个数（即约简）时，该比保持不变，因此，只要如前一章所做的那样，将各个前项与各个后项相互约去公因子或加以约简，就可以使上述复合运算大大简化。
+
+据此，由下面给定的几个比，便可按如下方式求出它们的复合比\transnote{原著竖式采用 18 世纪常见的对角约分记法：将前项（冒号左侧）与后项（冒号右侧）中具有公因子的数同时划去，并在其旁以点号隔开记下约分所得的商（本例中：$55$ 与 $33$ 同除以 $11$ 得 $5$ 与 $3$；$5$ 与 $25$ 同除以 $5$ 得 $1$ 与 $5$；$12$ 与 $3$ 同除以 $3$ 得 $4$ 与 $1$；$28$ 与 $56$ 同除以 $28$ 得 $1$ 与 $2$；最后 $4$ 与 $2$ 同除以 $2$ 得 $2$ 与 $1$）。将横线以上未被划去的余数分别相乘，即得化简后的复合比 $2 : 5$。下文各例均仿此。}。给定的比为：
+\[
+  {\def\stk#1{\tikz[baseline=(x.base)]{\node[inner sep=0.4pt](x){\ensuremath{#1}};\draw[line width=0.45pt](x.south west)--(x.north east);}}%
+  \begin{array}{c}
+    12 : 25\text{，}\quad 28 : 33\quad \text{以及}\quad 55 : 56 \\[0.45em]
+    {\setlength{\arraycolsep}{2pt}\renewcommand{\arraystretch}{1.2}%
+    \begin{array}{l@{{}:{}}l}
+      \stk{12}.\,\stk{4}.\,2 & 5.\,\stk{25} \\
+      \stk{28}               & \stk{3}.\,\stk{33} \\
+      \stk{55}.\,\stk{5}     & \stk{2}.\,\stk{56} \\
+      \hline
+      \multicolumn{1}{r@{{}:{}}}{2} & 5
+    \end{array}}
+  \end{array}}
+\]
+因此，通过复合便得到比 $2 : 5$。
+
+\eulerpar{490} 同样的方法也普遍适用于字母；其中尤以如下情形值得注意：每一个比的前项总是等于前一个比的后项。因此，若给定的比为
+\[
+  {\renewcommand{\arraystretch}{1.15}%
+  \begin{array}{r@{{}:{}}l}
+    a & b \\
+    b & c \\
+    c & d \\
+    d & e \\
+    e & a \\
+    \hline
+  \end{array}}
+\]
+则它们的复合比即为 $1 : 1$。
+
+\eulerpar{491} 为了展示这一理论的用处，应当注意到，两块矩形田地彼此之比，乃是由它们长度之比与宽度之比复合而成的。
+
+例如，设有两块这样的田地 $A$ 与 $B$。前者长 $500$ 尺、宽 $60$ 尺，后者长 $360$ 尺、宽 $100$ 尺；于是长度之比为 $500 : 360$，宽度之比为 $60 : 100$。因此计算排写如下：
+\[
+  {\def\stk#1{\tikz[baseline=(x.base)]{\node[inner sep=0.4pt](x){\ensuremath{#1}};\draw[line width=0.45pt](x.south west)--(x.north east);}}%
+  \setlength{\arraycolsep}{2pt}\renewcommand{\arraystretch}{1.2}%
+  \begin{array}{r@{{}:{}}l}
+    \stk{500}.\,5 & 6.\,\stk{360} \\
+    \stk{60}      & \stk{100} \\
+    \hline
+    5 & 6
+  \end{array}}
+\]
+从而田地 $A$ 与田地 $B$ 之比为 $5$ 比 $6$。
+
+\eulerpar{492} 再举一例。设田地 $A$ 长 $720$ 尺、宽 $88$ 尺，而田地 $B$ 长 $660$ 尺、宽 $90$ 尺，则必须复合以下两个比：
+\[
+  {\def\stk#1{\tikz[baseline=(x.base)]{\node[inner sep=0.4pt](x){\ensuremath{#1}};\draw[line width=0.45pt](x.south west)--(x.north east);}}%
+  \setlength{\arraycolsep}{4pt}\renewcommand{\arraystretch}{1.2}%
+  \begin{array}{l r@{{}:{}}l}
+    \text{长度之比} & \stk{720}.\,8          & 15.\,\stk{60}.\,\stk{660} \\
+    \text{宽度之比} & \stk{88}.\,\stk{8}.\,2 & \stk{90} \\
+    \cline{2-3}
+                    & 16                     & 15
+  \end{array}}
+\]
+这便是田地 $A$ 与田地 $B$ 之比。
+
+\eulerpar{493} 进一步而言，若要比较两间房间的空间或容积，则须知它们之比是由三个比复合而成的，即由长度之比、宽度之比与高度之比复合而成。例如，设房间 $A$ 的长为 $36$ 尺、宽为 $16$ 尺、高为 $14$ 尺；另一间房间 $B$ 的长为 $42$ 尺、宽为 $24$ 尺、高为 $10$ 尺；则这三个比分别为：
+\[
+  {\def\stk#1{\tikz[baseline=(x.base)]{\node[inner sep=0.4pt](x){\ensuremath{#1}};\draw[line width=0.45pt](x.south west)--(x.north east);}}%
+  \setlength{\arraycolsep}{4pt}\renewcommand{\arraystretch}{1.2}%
+  \begin{array}{l l@{{}:{}}l}
+    \text{长度之比} & \stk{36}.\,\stk{6}.\,\stk{3} & \stk{42}.\,\stk{6} \\
+    \text{宽度之比} & \stk{16}.\,2                 & \stk{24}.\,\stk{3} \\
+    \text{高度之比} & \stk{14}.\,2                 & \stk{10}.\,5 \\
+    \cline{2-3}
+                    & \multicolumn{1}{r@{{}:{}}}{4} & 5
+  \end{array}}
+\]
+因此，房间 $A$ 的容积与房间 $B$ 的容积之比为 $4$ 比 $5$。
+
+\eulerpar{494} 当按此方式复合起来的各个比彼此相等时，由此便产生\textbf{多重比}\transnote{原文作 \textit{vervielfältigte Verhältniße}，下文的“二重比”（\textit{verdoppeltes / gedoppeltes Verhältniß}，拉丁文 \textit{ratio duplicata}）与“三重比”（\textit{dreyfältiges Verhältniß}，拉丁文 \textit{ratio triplicata}）系源自欧几里得《几何原本》的传统术语，分别指将同一个比自我复合两次（即平方比 $a^2 : b^2$）与三次（即立方比 $a^3 : b^3$），切勿与普通意义上的“两倍”或“三倍”相混。}。具体而言，由两个相等的比复合而成者，称为\textbf{二重比}或\textbf{平方比}；由三个相等的比复合而成者，称为\textbf{三重比}或\textbf{立方比}，依此类推。因此，由 $a : b$ 与 $a : b$ 这两个比复合而成的比是 $a^2 : b^2$，故称两平方数之比为其平方根之比的二重比。又由比 $a : b$ 连取三次复合而成的比是 $a^3 : b^3$，故称两立方数之比为其立方根之比的三重比。
+
+\eulerpar{495} 在几何学中可以证明，两块圆形场地之比等于它们直径之比的二重比；换言之，它们之比等于其直径的平方之比。
+
+设有一块这样的圆形场地 $A$，其直径为 $45$ 尺；另一块圆形场地 $B$ 的直径为 $30$ 尺。那么前者与后者之比便是 $45 \cdot 45$ 比 $30 \cdot 30$，或者说，它们之比是由如下两个相等的比复合而成的：
+\[
+  {\def\stk#1{\tikz[baseline=(x.base)]{\node[inner sep=0.4pt](x){\ensuremath{#1}};\draw[line width=0.45pt](x.south west)--(x.north east);}}%
+  \setlength{\arraycolsep}{2pt}\renewcommand{\arraystretch}{1.2}%
+  \begin{array}{r@{{}:{}}l}
+    \stk{45}.\,\stk{9}.\,3 & \stk{30}.\,\stk{6}.\,2 \\
+    \stk{45}.\,\stk{9}.\,3 & \stk{30}.\,\stk{6}.\,2 \\
+    \hline
+    9 & 4
+  \end{array}}
+\]
+因此，这两块场地之比为 $9$ 比 $4$。
+
+\eulerpar{496} 此外还可以证明，圆球的体积之比等于它们直径的立方之比。因此，若球 $A$ 的直径为 $1$ 尺，而另一球 $B$ 的直径为 $2$ 尺，则球 $A$ 的体积与球 $B$ 的体积之比为 $1^3 : 2^3$，即 $1 : 8$。
+
+由此可知，如果这两个球是由同一种材料制成的，那么球 $B$ 的重量将是球 $A$ 的 $8$ 倍。
+
+\eulerpar{497} 由此，只要已知其中一枚炮弹的重量，便可以由炮弹的直径求出其他炮弹的重量。例如，设炮弹 $A$ 的直径为 $2$ 寸，重 $5$ 磅，现问另一枚直径为 $8$ 寸的炮弹 $B$ 重多少？这里立出如下比例：$2^3 : 8^3 = 5 : \cdots$，由此求得 $320$ 磅，这便是炮弹 $B$ 的重量。至于另一枚直径为 $15$ 寸的炮弹 $C$，其重量可由下式求得：
+\[
+  2^3 : 15^3 = 5 : \cdots\text{，}\qquad \text{答：}2109\tfrac{3}{8}\text{ 磅。}
+\]
+
+\eulerpar{498} 如果要求两个分数之比，例如 $\frac{a}{b} : \frac{c}{d}$，那么这一比总可以用整数来表示：只需将这两个分数同乘以 $bd$，便得到与之相等的比 $ad : bc$，从而得出如下比例：$\frac{a}{b} : \frac{c}{d} = ad : bc$。若 $ad$ 与 $bc$ 还能继续约简，则该比就会变得更加简单。例如，$\frac{15}{24} : \frac{25}{36} = 15 \cdot 36 : 24 \cdot 25 = 9 : 10$。
+
+\eulerpar{499} 进一步问：$\frac{1}{a}$ 与 $\frac{1}{b}$ 这两个分数之比如何？显然立刻可得 $\frac{1}{a} : \frac{1}{b} = b : a$，用语言表述便是：分子为 $1$ 的两个分数，其彼此之比与其分母成反比。这一点对于分子相等的任意两个分数同样成立；因为既有 $\frac{c}{a} : \frac{c}{b} = b : a$，故它们同样与其分母成反比。但若两个分数具有相同的分母，例如 $\frac{a}{c} : \frac{b}{c}$，则它们之比等于其分子之比，即 $a : b$。因此，$\frac{3}{8} : \frac{3}{16} = \frac{6}{16} : \frac{3}{16} = 6 : 3 = 2 : 1$，并且 $\frac{10}{7} : \frac{15}{7} = 10 : 15$，亦即 $2 : 3$。
+
+\eulerpar{500} 在物体的自由落体运动中，人们观察到：物体在 $1$ 秒内下落 $15$ 尺深，在 $2$ 秒内下落的高度为 $60$ 尺，在 $3$ 秒内则为 $135$ 尺。人们由此断定，下落的高度之比等于时间的平方之比；因而反过来，时间之比也等于高度的平方根之比。
+
+现问一块石头从 $2160$ 尺的高处落下需要多少时间？由此立出比例：$15 : 2160 = 1 : {}$所求时间的平方。
+
+因此，所求时间的平方为 $144$，而所求时间本身为 $12$ 秒。
+
+\eulerpar{501} 问：一块石头在 $1$ 小时内（即在 $3600$ 秒内）能下落多深？
+
+据此立比如下：时间的平方之比（即 $1^2 : 3600^2$）等于已知高度（$15$ 尺）与所求高度之比：
+\[
+  {\setlength{\arraycolsep}{0pt}\renewcommand{\arraystretch}{1.18}%
+  \begin{array}{r r l}
+    1 :{} & 12960000 & {}= 15 : \cdots \\
+          & 15 & \\
+    \cline{1-2}
+          & 64800000 & \\
+    \multicolumn{2}{r}{1296\phantom{00000}} & \\
+    \cline{1-2}
+    \multicolumn{2}{r}{194400000} & \qquad \text{答：}194400000\text{ 尺。}
+  \end{array}}
+\]
+如果按每德意志里\transnote{德意志里（\textit{teutsche Meile}，亦称地理里）为 18 世纪德语区常用的大里程单位，相当于经度 $1/15$ 度的弧长（约合 $7.42$ 公里），此处按 $1$ 德意志里 $= 24000$ 尺计。地球直径约合 $1720$ 德意志里，故 $8100$ 德意志里远大于地球直径。}合 $24000$ 尺计算，那么这一高度便是 $8100$ 德意志里，它比整个地球的厚度（即直径）还要大。
+
+\eulerpar{502} 宝石的价格也有类似的情形：它们并非按其重量本身的比例定价，而是按更高的比来决定。对于钻石而言，有这样一条规则：其价格与重量的平方成正比，或者说，价格之比等于重量之比的二重比。钻石是用一种称为克拉\transnote{克拉（\textit{Karath}）为宝石重量单位，传统上 $1$ 克拉等于 $4$ 格令（\textit{Gran}，宝石衡制的格令，约合 $0.05$ 克）。}的重量单位来称量的，每克拉合 $4$ 格令。倘若一颗重 $1$ 克拉的钻石值 $2$ 卢布，那么一颗重 $100$ 克拉的钻石，其价格就会高出许多倍，倍数恰等于 $100$ 的平方是 $1$ 的平方的多少倍。因此，必须按如下方式列出三率法：
+\begin{align*}
+  1^2 : 100^2 &= 2\text{ 卢布} : \cdots\text{，} \\
+  \text{即}\quad 1 : 10000 &= 2\text{ 卢布} : \cdots\text{，}\qquad \text{答：}20000\text{ 卢布。}
+\end{align*}
+
+葡萄牙有一颗重 $1680$ 克拉的钻石，据此其价格可求得如下：
+\begin{align*}
+  1^2 : 1680^2 &= 2\text{ 卢布} : \cdots\text{，}\quad \text{即} \\
+  1 : 2822400 &= 2 : \cdots\text{，}\qquad \text{答：}5644800\text{ 卢布。}
+\end{align*}
+
+\eulerpar{503} 驿站邮传为复合比提供了一个值得注意的例子，因为驿费必须按马匹数与里程数的复合比来支付。例如，若每匹马每行走 $1$ 德意志里须付 $8$ 格罗申（即 $\frac{1}{3}$ 帝国塔勒）\transnote{按 18 世纪德国通行币制，$1$ 帝国塔勒（\textit{Reichsthaler}，原著简写 Rthl.）$= 24$ 格罗申（\textit{Groschen}，原著简写 Gr.），故 $8$ 格罗申 $= \frac{1}{3}$ 帝国塔勒。}，现问 $28$ 匹马行走 $4\frac{1}{2}$ 德意志里应当支付多少钱？为此，先列出马匹数之比，即：
+\[
+  {\setlength{\arraycolsep}{2pt}\renewcommand{\arraystretch}{1.2}%
+  \begin{array}{r@{{}:{}}ll}
+    1 & 28  & \quad \text{在其下方写下里程数之比，} \\
+    2 & 9   & \quad \text{再将这两个比复合起来，得} \\
+    \cline{1-2}
+    2 & 252 & \quad \text{或简作 } 1 : 126 = \frac{1}{3} : \cdots\text{，}\qquad \text{答：}42\text{ 帝国塔勒。}
+  \end{array}}
+\]
+
+又若 $8$ 匹马行走 $3$ 德意志里须付 $1$ 杜卡特，那么 $30$ 匹马行走 $4$ 德意志里需要花多少钱？此处计算排写如下：
+\[
+  {\def\stk#1{\tikz[baseline=(x.base)]{\node[inner sep=0.4pt](x){\ensuremath{#1}};\draw[line width=0.45pt](x.south west)--(x.north east);}}%
+  \setlength{\arraycolsep}{2pt}\renewcommand{\arraystretch}{1.2}%
+  \begin{array}{l@{{}:{}}ll}
+    \stk{8}.\,\stk{2} & \stk{30}.\,\stk{15}.\,5 & \\
+    \stk{3}           & \stk{4}                 & \\
+    \cline{1-2}
+    \multicolumn{1}{r@{{}:{}}}{1} & \multicolumn{2}{l}{5 = 1\text{ 杜卡特} : \cdots}
+  \end{array}}
+\]
+因此，应付的费用为 $5$ 杜卡特。
+
+\eulerpar{504} 在计算工人的工钱时，也会遇到这种比的复合，因为报酬必须按工人数与工作天数的复合比来支付。
+
+例如，倘若给一名泥瓦匠每天 $10$ 格罗申，现问应当付给工作了 $50$ 天的 $24$ 名泥瓦匠多少钱？其计算排写如下\transnote{竖式下方先将 $1200$ 乘以 $10$ 得 $12000$ 格罗申；再因 $1$ 帝国塔勒 $= 24$ 格罗申 $= 3 \times 8$ 格罗申，故依次除以 $3$ 与 $8$，换算得 $500$ 帝国塔勒。}：
+\[
+  {\setlength{\arraycolsep}{0pt}\renewcommand{\arraystretch}{1.18}%
+  \begin{array}{r r l l}
+    1 :{} & \multicolumn{1}{l}{24} & & \\
+    1 :{} & \multicolumn{1}{l}{50} & & \\
+    \cline{1-2}
+    1 :{} & \multicolumn{3}{l}{1200 = 10\text{ 格罗申} : 500\text{ 帝国塔勒}} \\
+          & 10\phantom{0} & & \\
+    \cline{2-3}
+    3)\,  & 12000 & \text{\,格罗申} & \\
+    \cline{2-3}
+    8)\,  & 4000  & & \\
+    \cline{2-3}
+          & 500   & \text{\,帝国塔勒} &
+  \end{array}}
+\]
+由于这类算例中给出了五项已知量，算术书中遂将这种计算方法称为\textbf{五率法}（\textit{Regula Quinque}）\transnote{“五率法”（拉丁文 \textit{Regula Quinque}，意为“五数法则”）是传统算术中对复比例算法的称呼，因其由五个已知数求第六个数，与已知三个数求第四个数的“三率法”（\textit{Regula de tri}）相对。}。

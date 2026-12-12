@@ -1,0 +1,106 @@
+\section{两个给定数的最大公约数}
+
+\eulerpar{451} 有些数除了 $1$ 之外再没有其他公约数；当一个分数的分子与分母具有这种性质时，这个分数也就无法再化为更简的形式。
+
+由此可见，$48$ 与 $35$ 这两个数没有公约数，尽管它们各自都有自己的约数。因此，比 $48 : 35$ 也不能用更简明的形式表示出来，因为尽管这两个数都能被 $1$ 整除，但相除后这两个数并不会因此变小。
+
+\eulerpar{452} 然而，当两个数具有公约数时，便可以通过下面这条法则求出它们的公约数，乃至它们的最大公约数。
+
+将较大的数除以较小的数；再将前一个除数除以所得的余数；接着再将紧邻其前的除数除以此处所得的余数；照这样一直进行下去，直到除法除尽为止；届时最后的除数便是这两个给定数的最大公约数。
+
+对于前面给出的两个数 $576$ 与 $252$，这一求法的过程可排写如下\transnote{德文原著采用阶梯式长除法竖式表示辗转相除法：每一步中，除数居左、被除数居中、商居右，横线下方所得的余数随即作为下一步的除数，用以除前一步的除数，直至余数为 $0$。}：
+\[
+  {\setlength{\arraycolsep}{4pt}\renewcommand{\arraystretch}{1.15}%
+  \begin{array}{rrrrl}
+    \multicolumn{1}{r|}{252} & \multicolumn{1}{r|}{576} & \multicolumn{1}{l}{2}    &                          &   \\
+    \multicolumn{1}{r|}{}    & \multicolumn{1}{r|}{504} &                          &                          &   \\
+    \cline{2-2}
+                             & \multicolumn{1}{r|}{72}  & \multicolumn{1}{r|}{252} & \multicolumn{1}{l}{3}    &   \\
+                             & \multicolumn{1}{r|}{}    & \multicolumn{1}{r|}{216} &                          &   \\
+    \cline{3-3}
+                             &                          & \multicolumn{1}{r|}{36}  & \multicolumn{1}{r|}{72}  & 2 \\
+                             &                          & \multicolumn{1}{r|}{}    & \multicolumn{1}{r|}{72}  &   \\
+    \cline{4-4}
+                             &                          &                          & 0                        &
+  \end{array}}
+\]
+因此，这里的最大公约数是 $36$。
+
+\eulerpar{453} 通过几个算例来阐明这条法则是大有裨益的。现在来求 $504$ 与 $312$ 这两个数的最大公约数：
+\[
+  {\setlength{\arraycolsep}{4pt}\renewcommand{\arraystretch}{1.15}%
+  \begin{array}{rrrrrrrl}
+    \multicolumn{1}{r|}{312} & \multicolumn{1}{r|}{504} & \multicolumn{1}{l}{1}    &                          &                          &                          &                          &   \\
+    \multicolumn{1}{r|}{}    & \multicolumn{1}{r|}{312} &                          &                          &                          &                          &                          &   \\
+    \cline{2-2}
+                             & \multicolumn{1}{r|}{192} & \multicolumn{1}{r|}{312} & \multicolumn{1}{l}{1}    &                          &                          &                          &   \\
+                             & \multicolumn{1}{r|}{}    & \multicolumn{1}{r|}{192} &                          &                          &                          &                          &   \\
+    \cline{3-3}
+                             &                          & \multicolumn{1}{r|}{120} & \multicolumn{1}{r|}{192} & \multicolumn{1}{l}{1}    &                          &                          &   \\
+                             &                          & \multicolumn{1}{r|}{}    & \multicolumn{1}{r|}{120} &                          &                          &                          &   \\
+    \cline{4-4}
+                             &                          &                          & \multicolumn{1}{r|}{72}  & \multicolumn{1}{r|}{120} & \multicolumn{1}{l}{1}    &                          &   \\
+                             &                          &                          & \multicolumn{1}{r|}{}    & \multicolumn{1}{r|}{72}  &                          &                          &   \\
+    \cline{5-5}
+                             &                          &                          &                          & \multicolumn{1}{r|}{48}  & \multicolumn{1}{r|}{72}  & \multicolumn{1}{l}{1}    &   \\
+                             &                          &                          &                          & \multicolumn{1}{r|}{}    & \multicolumn{1}{r|}{48}  &                          &   \\
+    \cline{6-6}
+                             &                          &                          &                          &                          & \multicolumn{1}{r|}{24}  & \multicolumn{1}{r|}{48}  & 2 \\
+                             &                          &                          &                          &                          & \multicolumn{1}{r|}{}    & \multicolumn{1}{r|}{48}  &   \\
+    \cline{7-7}
+                             &                          &                          &                          &                          &                          & 0                        &
+  \end{array}}
+\]
+因此，$24$ 是它们的最大公约数，于是比 $504 : 312$ 可以化为 $21 : 13$ 这一形式。
+
+\eulerpar{454} 再设给定如下两个数 $625 : 529$，要求出它们的最大公约数：
+\[
+  {\setlength{\arraycolsep}{4pt}\renewcommand{\arraystretch}{1.15}%
+  \begin{array}{rrrrrrrl}
+    \multicolumn{1}{r|}{529} & \multicolumn{1}{r|}{625} & \multicolumn{1}{l}{1}    &                          &                          &                          &                          &   \\
+    \multicolumn{1}{r|}{}    & \multicolumn{1}{r|}{529} &                          &                          &                          &                          &                          &   \\
+    \cline{2-2}
+                             & \multicolumn{1}{r|}{96}  & \multicolumn{1}{r|}{529} & \multicolumn{1}{l}{5}    &                          &                          &                          &   \\
+                             & \multicolumn{1}{r|}{}    & \multicolumn{1}{r|}{480} &                          &                          &                          &                          &   \\
+    \cline{3-3}
+                             &                          & \multicolumn{1}{r|}{49}  & \multicolumn{1}{r|}{96}  & \multicolumn{1}{l}{1}    &                          &                          &   \\
+                             &                          & \multicolumn{1}{r|}{}    & \multicolumn{1}{r|}{49}  &                          &                          &                          &   \\
+    \cline{4-4}
+                             &                          &                          & \multicolumn{1}{r|}{47}  & \multicolumn{1}{r|}{49}  & \multicolumn{1}{l}{1}    &                          &   \\
+                             &                          &                          & \multicolumn{1}{r|}{}    & \multicolumn{1}{r|}{47}  &                          &                          &   \\
+    \cline{5-5}
+                             &                          &                          &                          & \multicolumn{1}{r|}{2}   & \multicolumn{1}{r|}{47}  & \multicolumn{2}{l}{23}      \\
+                             &                          &                          &                          & \multicolumn{1}{r|}{}    & \multicolumn{1}{r|}{46}  &                          &   \\
+    \cline{6-6}
+                             &                          &                          &                          &                          & \multicolumn{1}{r|}{1}   & \multicolumn{1}{r|}{2}   & 2 \\
+                             &                          &                          &                          &                          & \multicolumn{1}{r|}{}    & \multicolumn{1}{r|}{2}   &   \\
+    \cline{7-7}
+                             &                          &                          &                          &                          &                          & 0                        &
+  \end{array}}
+\]
+因此，这里的最大公约数是 $1$，所以比 $625 : 529$ 无法再化为更简的形式；也就是说，它不能用更小的数来表示。
+
+\eulerpar{455} 现在还需要给出这条法则的证明。设 $a$ 为两个给定数中较大的一个，$b$ 为较小的一个，而 $d$ 为它们的一个公约数。既然 $a$ 与 $b$ 都能被 $d$ 整除，那么 $a - b$ 也必能被 $d$ 整除，$a - 2b$ 与 $a - 3b$ 同样如此，一般而言，$a - nb$ 也必能被 $d$ 整除。
+
+\eulerpar{456} 反过来，这一点同样成立：如果 $b$ 与 $a - nb$ 这两个数都能被 $d$ 整除，那么数 $a$ 也必定能被 $d$ 整除。因为既然 $nb$ 能被 $d$ 整除，倘若 $a$ 不能被 $d$ 整除，那么 $a - nb$ 也就无法被 $d$ 整除。
+
+\eulerpar{457} 此外还须注意，如果 $d$ 是 $b$ 与 $a - nb$ 这两个数的最大公约数，那么它也必将是 $a$ 与 $b$ 这两个数的最大公约数。因为倘若对于 $a$ 与 $b$ 这两个数还存在一个比 $d$ 更大的公约数，那么它也将是 $b$ 与 $a - nb$ 的公约数，从而 $d$ 就不是最大的了。然而，$d$ 既然是 $b$ 与 $a - nb$ 的最大公约数，因此 $d$ 也必定是 $a$ 与 $b$ 的最大公约数。
+
+\eulerpar{458} 在确立了这三条命题之后，让我们按照法则的规定，将较大的数 $a$ 除以较小的数 $b$，并设商为 $n$，于是得到余数 $a - nb$，它总是小于 $b$。既然这个余数 $a - nb$ 与除数 $b$ 具有与给定两数 $a$、$b$ 完全相同的最大公约数，那么将前一个除数 $b$ 除以这个余数 $a - nb$ 后，新得出的余数与紧邻其前的除数又将具有完全相同的最大公约数，如此不断进行下去。
+
+\eulerpar{459} 我们照这样不断进行下去，直到遇到一个能够除尽（即不再有余数）的除法为止。于是设 $p$ 为最后的除数，它恰好包含在它的被除数中若干次，因而该被除数能被 $p$ 整除，从而具有 $mp$ 的形式；现在，$p$ 与 $mp$ 这两个数都能被 $p$ 整除，而且绝不可能有比 $p$ 更大的公约数，因为任何数都不能被比它自身更大的数整除。因此，这最后的除数也就是最初给定的两个数 $a$ 与 $b$ 的最大公约数。这便是前面所述法则的证明。
+
+\eulerpar{460} 让我们再举一个算例，求 $1728$ 与 $2304$ 这两个数的最大公约数，其计算过程如下所示：
+\[
+  {\setlength{\arraycolsep}{4pt}\renewcommand{\arraystretch}{1.15}%
+  \begin{array}{rrrl}
+    \multicolumn{1}{r|}{1728} & \multicolumn{1}{r|}{2304} & \multicolumn{1}{l}{1}    &   \\
+    \multicolumn{1}{r|}{}     & \multicolumn{1}{r|}{1728} &                          &   \\
+    \cline{2-2}
+                              & \multicolumn{1}{r|}{576}  & \multicolumn{1}{r|}{1728} & 3 \\
+                              & \multicolumn{1}{r|}{}     & \multicolumn{1}{r|}{1728} &   \\
+    \cline{3-3}
+                              &                           & 0                         &
+  \end{array}}
+\]
+因此，$576$ 是它们的最大公约数，而比 $1728 : 2304$ 便可化为 $3 : 4$；从而 $1728 : 2304$ 恰如 $3 : 4$。
