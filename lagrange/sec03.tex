@@ -1,0 +1,123 @@
+\chapter{论二元一次方程的整数解法}
+
+\begin{center}
+  {\kaishu（第一章增补）}\webernote{原注：“见第 $326$ 页。——H.\,W.”（即《欧拉全集》第一辑第 $1$ 卷第 $326$ 页，对应本书第二部第二篇第一章《含有不止一个未知数的一次方程的求解》）。}
+\end{center}
+
+\lagrangepar{42} 当需要求解如下形式的方程
+\[
+  ax - by = c\text{，}
+\]
+其中 $a, b, c$ 为给定的正整数或负整数，且两个未知数 $x$ 与 $y$ 也必须取整数时，只需知道一个解，便能由此轻易地推导出所有其他可能的解。
+
+事实上，设已知 $x = \alpha$ 与 $y = \beta$ 这组值满足所给方程，其中 $\alpha$ 与 $\beta$ 为任意整数；于是必有 $a\alpha - b\beta = c$，从而 $ax - by = a\alpha - b\beta$，即 $a(x - \alpha) - b(y - \beta) = 0$；由此可得
+\[
+  \frac{x - \alpha}{y - \beta} = \frac{b}{a}\text{。}
+\]
+
+将分数 $\frac{b}{a}$ 化为最简分数，并设化简后变为 $\frac{b^{\mathrm{I}}}{a^{\mathrm{I}}}$\transnote{原著此处以字母右上方的罗马数字 $\mathrm{I}$ 作为序号标记，而非表示幂次；$1898$ 年德译本改排为下标 $a_1, b_1, c_1$。}，其中 $b^{\mathrm{I}}$ 与 $a^{\mathrm{I}}$ 互素；那么在 $x - \alpha$ 与 $y - \beta$ 均为整数的假定下，显而易见，方程 $\frac{x - \alpha}{y - \beta} = \frac{b^{\mathrm{I}}}{a^{\mathrm{I}}}$ 唯有当 $x - \alpha = m b^{\mathrm{I}}$ 且 $y - \beta = m a^{\mathrm{I}}$ 时才能成立，其中 $m$ 为任意整数；由此一般地得到
+\[
+  x = \alpha + m b^{\mathrm{I}}\text{，}\qquad y = \beta + m a^{\mathrm{I}}\text{，}
+\]
+其中 $m$ 为任意未定整数。
+
+由于可以任意取 $m$ 为正数或负数，不难看出，总能确定这个数 $m$，使得 $x$ 的值不大于 $\frac{b^{\mathrm{I}}}{2}$，或者使得 $y$ 的值不大于 $\frac{a^{\mathrm{I}}}{2}$（不计这些量的符号）；由此推知，如果所给方程 $ax - by = c$ 在整数范围内有解，并且将介于 $\frac{b^{\mathrm{I}}}{2}$ 与 $-\frac{b^{\mathrm{I}}}{2}$ 这两个界限之间的一切正整数和负整数依次代入代替 $x$，则必然能找到一个满足该方程的值；同样地，在介于 $\frac{a^{\mathrm{I}}}{2}$ 与 $-\frac{a^{\mathrm{I}}}{2}$ 这两个界限之间的一切正整数和负整数之中，也必能找到一个满足该方程的 $y$ 值。
+
+这样，便可借此途径求得所给方程的一个初始解，随后由上述公式即可得出其余全部解。
+
+\lagrangepar{43} 然而，倘若不愿采用我们刚才提出的试探法——它往往会十分繁复费力——便可以采用前篇论著第一章中所阐述的方法，该方法既极为简便又非常直接；此外，也可以按如下方式求解。
+
+应当注意到：第一，如果数 $a$ 与 $b$ 并不互素，那么除非给定的数 $c$ 能被 $a$ 与 $b$ 的最大公约数整除，否则方程在整数范围内不可能成立。因此，假定在能够整除的情形下业已施行除法，并将所得的商记为 $a^{\mathrm{I}}, b^{\mathrm{I}}, c^{\mathrm{I}}$，则只需解方程
+\[
+  a^{\mathrm{I}} x - b^{\mathrm{I}} y = c^{\mathrm{I}}\text{，}
+\]
+其中 $a^{\mathrm{I}}$ 与 $b^{\mathrm{I}}$ 互素。
+
+第二，如果能够找到满足方程
+\[
+  a^{\mathrm{I}} p - b^{\mathrm{I}} q = \pm 1
+\]
+的 $p$ 与 $q$ 之值，就能解出前一个方程；因为显而易见，将这些值乘以 $\pm c^{\mathrm{I}}$，即得满足方程 $a^{\mathrm{I}} x - b^{\mathrm{I}} y = c^{\mathrm{I}}$ 的值，也就是说，有
+\[
+  x = \pm p c^{\mathrm{I}}\text{，}\qquad y = \pm q c^{\mathrm{I}}\text{。}
+\]
+
+正如我们在第 $23$ 条中所证明的，方程 $a^{\mathrm{I}} p - b^{\mathrm{I}} q = \pm 1$ 在整数范围内恒有解；为了求出能够满足此方程的最小 $p$ 与 $q$ 之值，只需按第 $4$ 条的方法将分数 $\frac{b^{\mathrm{I}}}{a^{\mathrm{I}}}$ 化为连分数，再由第 $10$ 条的公式导出收敛于同一分数 $\frac{b^{\mathrm{I}}}{a^{\mathrm{I}}}$ 的\emph{主}渐近分数列；这一数列中的最后一个分数就是分数 $\frac{b^{\mathrm{I}}}{a^{\mathrm{I}}}$ 本身，而若将倒数第二个分数记为 $\frac{p}{q}$，则由这些分数的规律（第 $12$ 条）便有 $a^{\mathrm{I}} p - b^{\mathrm{I}} q = \pm 1$，其中当分数 $\frac{p}{q}$ 的序号为偶数时取上号，为奇数时取下号。
+
+既已如此求得 $p$ 与 $q$ 之值，于是首先有 $x = \pm p c^{\mathrm{I}}$ 与 $y = \pm q c^{\mathrm{I}}$；继而取这些值为 $\alpha$ 与 $\beta$，则一般地有（第 $42$ 条）
+\[
+  x = \pm p c^{\mathrm{I}} + m b^{\mathrm{I}}\text{，}\qquad y = \pm q c^{\mathrm{I}} + m a^{\mathrm{I}}\text{，}
+\]
+这两个表达式必然囊括所给方程在整数范围内的所有可能解。
+
+此外，为了在应用此法时不致留下任何困扰，我们要指出：尽管数 $a$ 与 $b$ 可以为正也可以为负，但总可以将它们一律取作正数，只要当 $a$ 为负时赋予 $x$ 相反的符号、当 $b$ 为负时赋予 $y$ 相反的符号即可。
+
+\question{例}
+
+\lagrangepar{44} 为给出上述方法的一个算例，我们取前篇论著第一章第 $14$ 条中的例子\webernote{《欧拉全集》编者在此处以方括号加注：“［第 $332$ 页］”，即对应本书第二部第二篇第一章 §\,$14$（问题八）。}，该例要求解方程 $39p = 56q + 11$；将 $p$ 换作 $x$、将 $q$ 换作 $y$，便得
+\[
+  39x - 56y = 11\text{。}
+\]
+
+于是取 $a = 39$，$b = 56$，$c = 11$；又因 $56$ 与 $39$ 本已互素，故有 $a^{\mathrm{I}} = 39$，$b^{\mathrm{I}} = 56$，$c^{\mathrm{I}} = 11$。因此，将分数 $\frac{b^{\mathrm{I}}}{a^{\mathrm{I}}} = \frac{56}{39}$ 化为连分数；为此（如第 $20$ 条中已经做过的那样）施行如下计算：
+\[\setlength{\arraycolsep}{3.5pt}
+\begin{array}{rrrrrrl}
+39 & \multicolumn{1}{|r|}{56} & \multicolumn{1}{l}{1} & & & & \\
+   & \multicolumn{1}{|r|}{39} & & & & & \\ \cline{2-2}
+   & 17 & \multicolumn{1}{|r|}{39} & \multicolumn{1}{l}{2} & & & \\
+   &    & \multicolumn{1}{|r|}{34} & & & & \\ \cline{3-3}
+   &    &  5 & \multicolumn{1}{|r|}{17} & \multicolumn{1}{l}{3} & & \\
+   &    &    & \multicolumn{1}{|r|}{15} & & & \\ \cline{4-4}
+   &    &    &  2 & \multicolumn{1}{|r|}{5} & \multicolumn{1}{l}{2} & \\
+   &    &    &    & \multicolumn{1}{|r|}{4} & & \\ \cline{5-5}
+   &    &    &    &  1 & \multicolumn{1}{|r|}{2} & 2 \\
+   &    &    &    &    & \multicolumn{1}{|r|}{2} & \\ \cline{6-6}
+   &    &    &    &    &  0\rlap{\text{。}} &
+\end{array}
+\]
+
+随后，借助诸商 $1, 2, 3$ 等构成如下分数列：
+\[\renewcommand{\arraystretch}{1.6}
+\begin{array}{ccccc}
+1, & 2, & 3, & 2, & 2, \\
+\dfrac{1}{1}, & \dfrac{3}{2}, & \dfrac{10}{7}, & \dfrac{23}{16}, & \dfrac{56}{39}\text{，}
+\end{array}
+\]
+其中倒数第二个分数 $\frac{23}{16}$ 正是我们一般地记作 $\frac{p}{q}$ 的那个分数；于是得 $p = 23$，$q = 16$；又因为该分数位于第四位，从而其序号为偶数，故应取上号；由此一般地得到
+\[
+  x = 23 \cdot 11 + 56m\text{，}\qquad y = 16 \cdot 11 + 39m\text{，}
+\]
+其中 $m$ 可为任意正整数或负整数。
+
+\question{附注}
+
+\lagrangepar{45} 此问题的首个解法归功于巴舍·德·梅齐里亚克（Bachet de Méziriac）先生，他将其载于自己的数学游戏集——题为《趣妙数学问题集》（\textit{Problèmes plaisans et délectables}）等——的第二版中。该书第一版问世于 $1612$ 年，但所述解法在彼版中仅作预告，直至 $1624$ 年版方才载有其完整论述。巴舍先生的方法十分直接而又极其精巧，无论就优雅程度还是就普遍性而言，皆无可挑剔。
+
+我们欣然借此机会，在这个课题上向这位博学的作者还以应得的公正评价，因为我们注意到，在他之后探讨同一问题的数学家们竟从未提及过他的工作。
+
+简而言之，巴舍先生的方法可概括如下。在指明形如
+\[
+  ax - by = c
+\]
+（其中 $a$ 与 $b$ 互素）的方程之求解如何归结为方程
+\[
+  ax - by = \pm 1
+\]
+的求解之后，他便着手解这后一个方程。为此，他规定对数 $a$ 与 $b$ 施行如同求其最大公约数一般的运算（这也正是我们前文所施行的同一运算）；接着将各次除法所得的余数记为 $c, d, e, f$ 等，例如假设 $f$ 为最后一个余数——因为按假设 $a$ 与 $b$ 互素，该最后余数必然等于 $1$——那么当余数的个数为偶数时（正如当前这种情形），他便令
+\[
+  e \mp 1 = \varepsilon\text{，}\quad
+  \frac{\varepsilon d \pm 1}{e} = \delta\text{，}\quad
+  \frac{\delta c \mp 1}{d} = \gamma\text{，}\quad
+  \frac{\gamma b \pm 1}{c} = \beta\text{，}\quad
+  \frac{\beta a \mp 1}{b} = \alpha\text{；}
+\]
+最后所得的这两个数 $\beta$ 与 $\alpha$ 便是 $x$ 与 $y$ 的最小值。
+
+倘若余数的个数为奇数，例如 $g$ 为最后一个等于 $1$ 的余数，则须令
+\[
+  f \pm 1 = \zeta\text{，}\quad
+  \frac{\zeta e \mp 1}{f} = \varepsilon\text{，}\quad
+  \frac{\varepsilon d \pm 1}{e} = \delta\text{，}\quad \text{等。}
+\]
+
+不难看出，这种方法在本质上与第一章的方法殊途同归，只是因为需要施行除法，故不如前者简便；此外，对此类课题饶有兴味的数学家，定会欣然在巴舍先生的著作中领略他为得出上述法则并由此推导出形如 $ax - by = c$ 的方程之完备解法所运用的种种巧思。

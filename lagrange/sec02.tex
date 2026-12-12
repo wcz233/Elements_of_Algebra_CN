@@ -1,0 +1,985 @@
+\chapter{若干新奇算术问题的解法}
+
+尽管我们接下来要讨论的问题与前一节有着直接的联系，并且依赖于相同的原理，但我们认为仍应以直接的方式加以处理，而不预先假定迄今已经证明的任何结论。
+
+借此途径，读者将欣喜地看到，在此类课题中人们是如何必然地被引向连分数理论的；此外，这一理论也将因此变得更加明晰透彻，并由此达到新的完善境地。\webernote{韦伯在 $1898$ 年德译本（\textit{Ostwalds Klassiker}，第 $103$ 号）的编者注中指出：本节（后来法文版本及该德译本改题为《确定使二元不定式取最小值的整数的方法》）关于代数式最小值的研究具有奠基性的重要意义；狄利克雷（Dirichlet）后来在其若干著名论文中对其加以推广（见《论数论》，巴黎科学院《院报》第 $10$ 卷，$1840$ 年；《关于一类三次及更高次齐次函数研究的若干结果》，柏林科学院《月报》，$1841$ 年；《连分数论中一定理的推广及其在数论中的若干应用》，同上，$1842$ 年；《论复单位理论》，同上，$1846$ 年；均收入《狄利克雷全集》第 $1$ 卷），亦可参看狄利克雷—戴德金《数论讲义》（第 $4$ 版，§§\,$83$、$141$、$142$、$182$）。}
+
+\question{问题一}
+
+\lagrangepar{23}
+\textit{给定一个正量 $a$（有理或无理的皆可），假定 $p$ 与 $q$ 只能是互素的正整数，求 $p$ 与 $q$ 的值，使得 $p - aq$ 的值（不计符号）小于给 $p$ 与 $q$ 赋以任何较小值时所得的值。}
+
+为了直接求解这一问题，我们首先假定确实已经找到了满足所要求条件的 $p$ 与 $q$ 的值；因此，若任取小于 $p$ 与 $q$ 的正整数作为 $r$ 与 $s$，则不计 $p - aq$ 与 $r - as$ 这两个量的符号（亦即将两者皆取为正值），$p - aq$ 的值必小于 $r - as$ 的值。现在我首先指出：如果数 $r$ 与 $s$ 满足 $ps - qr = \pm 1$，其中当 $p - aq$ 为正数时取上号，当 $p - aq$ 为负数时取下号，那么由此一般地可以推知，只要只给 $y$ 与 $z$ 赋以小于 $p$ 与 $q$ 的整数值，任何表达式 $y - az$ 的值（不计符号）必恒大于 $p - aq$ 的值。
+
+事实上，显然可以一般地设
+\[
+  y = pt + ru\text{，}\qquad z = qt + su\text{，}
+\]
+其中 $t$ 与 $u$ 为两个未知数；解这组方程，得
+\[
+  t = \frac{sy - rz}{ps - qr}\text{，}\qquad u = \frac{qy - pz}{qr - ps}\text{；}
+\]
+因此，由于 $ps - qr = \pm 1$，故有 $t = \pm(sy - rz)$ 与 $u = \mp(qy - pz)$；由此可见，$t$ 与 $u$ 必恒为整数，因为 $p, q, r, s$ 与 $y, z$ 都假定为整数。
+
+于是，既然 $t$ 与 $u$ 为整数，而 $p, q, r, s$ 为正整数，显然欲使 $y$ 与 $z$ 的值小于 $p$ 与 $q$ 的值，两数 $t$ 与 $u$ 必然须具有相反的符号。
+
+接着我指出，$r - as$ 的值也必与 $p - aq$ 的值具有相反的符号；因为令 $p - aq = P$ 及 $r - as = R$，便有 $\frac{p}{q} = a + \frac{P}{q}$，$\frac{r}{s} = a + \frac{R}{s}$；但方程 $ps - qr = \pm 1$ 给出 $\frac{p}{q} - \frac{r}{s} = \pm \frac{1}{qs}$；因此 $\frac{P}{q} - \frac{R}{s} = \pm \frac{1}{qs}$。于是，既然假定双重符号按照量 $p - aq$（即 $P$）的符号来选取，那么当 $P$ 为正时，量 $\frac{P}{q} - \frac{R}{s}$ 必为正；当 $P$ 为负时，它必为负。然而，既然 $s < q$，并且（由假设）$R$ 大于 $P$，显然不计符号时 $\frac{R}{s}$ 就更要大于 $\frac{P}{q}$；因此量 $\frac{P}{q} - \frac{R}{s}$ 必恒与 $\frac{R}{s}$ 具有相反的符号，也就是与 $R$ 具有相反的符号（因为 $s$ 为正）；从而 $P$ 与 $R$ 必然具有相反的符号。
+
+既已确立这一点，将上述 $y$ 与 $z$ 的值代入，即得 $y - az = (p - aq)t + (r - as)u = Pt + Ru$；既然 $t$ 与 $u$ 具有相反的符号，而 $P$ 与 $R$ 也具有相反的符号，显然 $Pt$ 与 $Ru$ 必为同号的量；又因 $t$ 与 $u$ 皆为整数，故显而易见，不计符号时，$y - az$ 的值必恒大于 $P$，即大于 $p - aq$ 的值。
+
+然而现在还需弄清：当给定数 $p$ 与 $q$ 时，是否总能找到小于它们的数 $r$ 与 $s$，使得无论双重符号取哪一个，都有 $ps - qr = \pm 1$ 成立。这固然显然可由连分数理论推得，但也可以直接且不依赖于该理论加以证明。因为这一困难归结为证明：必然存在一个小于 $p$ 的正整数，将其取作 $r$ 时能使 $qr \pm 1$ 被 $p$ 整除。为此，假定将自然数 $1, 2, 3, \dots$ 直至 $p$ 依次代入 $r$，并用 $p$ 去除诸数 $q \pm 1, 2q \pm 1, 3q \pm 1, \dots, pq \pm 1$，则将得到 $p$ 个小于 $p$ 的余数，而且它们必然互不相同。因为假如例如 $mq \pm 1$ 与 $nq \pm 1$（其中 $m$ 与 $n$ 是两个不大于 $p$ 的不同整数）除以 $p$ 给出相同的余数，则显然它们的差 $(m - n)q$ 应当能被 $p$ 整除；然而这是不可能的，因为 $q$ 与 $p$ 互素，且 $m - n$ 是一个小于 $p$ 的数。因此，既然所论的一切余数都是小于 $p$ 且互不相同的正整数\transnote{按 $18$ 世纪法文数学惯例，此处“正整数”包含零在内，即非负整数。}，而且余数的个数共有 $p$ 个，显然零必然出现在这些余数之中；从而在诸数 $q \pm 1, 2q \pm 1, 3q \pm 1, \dots, pq \pm 1$ 中，必有一个能被 $p$ 整除。又显然这不可能是最后一个数；于是必存在一个小于 $p$ 的 $r$ 值，使 $rq \pm 1$ 能被 $p$ 整除；同时显然其商必小于 $q$。因此，总存在一个小于 $p$ 的正整数值 $r$，以及同样小于 $q$ 的正整数值 $s$，满足方程 $s = \frac{qr \pm 1}{p}$，亦即 $ps - qr = \pm 1$。
+
+\lagrangepar{24}
+由此，问题现在便归结为：求四个正整数 $p, q, r, s$，使后两个数小于前两个数，即 $r < p$ 且 $s < q$，并且满足 $ps - qr = \pm 1$；此外，量 $p - aq$ 与 $r - as$ 具有相反的符号，同时不计符号时 $r - as$ 是大于 $p - aq$ 的量。
+
+为简便起见，我们用 $p^{\mathrm{I}}$ 表示 $r$，用 $q^{\mathrm{I}}$ 表示 $s$\transnote{原著中字母右上方的罗马数字 $\mathrm{I}, \mathrm{II}, \mathrm{III}, \dots$ 以及下文的 $\varrho$、$0$ 均用作序号标记而非幂次；$1898$ 年德译本改排为阿拉伯数字下标 $p_1, q_1, \dots$。}，从而有 $pq^{\mathrm{I}} - qp^{\mathrm{I}} = \pm 1$；又因（由假设）$q > q^{\mathrm{I}}$，设 $\mu$ 为 $q$ 除以 $q^{\mathrm{I}}$ 所得之商，$q^{\mathrm{II}}$ 为其余数，因而 $q^{\mathrm{II}} < q^{\mathrm{I}}$；同理，设 $\mu^{\mathrm{I}}$ 为 $q^{\mathrm{I}}$ 除以 $q^{\mathrm{II}}$ 之商，$q^{\mathrm{III}}$ 为其余数，故 $q^{\mathrm{III}} < q^{\mathrm{II}}$；同样，设 $\mu^{\mathrm{II}}$ 为 $q^{\mathrm{II}}$ 除以 $q^{\mathrm{III}}$ 之商，$q^{\mathrm{IV}}$ 为其余数且 $< q^{\mathrm{III}}$，依此类推，直至得到余数为零为止。由此便得
+\begin{align*}
+  q &= \mu q^{\mathrm{I}} + q^{\mathrm{II}}\text{，} \\
+  q^{\mathrm{I}} &= \mu^{\mathrm{I}} q^{\mathrm{II}} + q^{\mathrm{III}}\text{，} \\
+  q^{\mathrm{II}} &= \mu^{\mathrm{II}} q^{\mathrm{III}} + q^{\mathrm{IV}}\text{，} \\
+  q^{\mathrm{III}} &= \mu^{\mathrm{III}} q^{\mathrm{IV}} + q^{\mathrm{V}}\text{，等，}
+\end{align*}
+其中诸数 $\mu, \mu^{\mathrm{I}}, \mu^{\mathrm{II}}, \dots$ 皆为正整数，而诸数 $q, q^{\mathrm{I}}, q^{\mathrm{II}}, q^{\mathrm{III}}, \dots$ 也皆为正整数，并构成一个递减直至零的数列。
+
+类似地设
+\begin{align*}
+  p &= \mu p^{\mathrm{I}} + p^{\mathrm{II}}\text{，} \\
+  p^{\mathrm{I}} &= \mu^{\mathrm{I}} p^{\mathrm{II}} + p^{\mathrm{III}}\text{，} \\
+  p^{\mathrm{II}} &= \mu^{\mathrm{II}} p^{\mathrm{III}} + p^{\mathrm{IV}}\text{，} \\
+  p^{\mathrm{III}} &= \mu^{\mathrm{III}} p^{\mathrm{IV}} + p^{\mathrm{V}}\text{，等。}
+\end{align*}
+既然在此将数 $p$ 与 $p^{\mathrm{I}}$ 以及诸数 $\mu, \mu^{\mathrm{I}}, \mu^{\mathrm{II}}, \dots$ 都视作已知的，我们便可通过这些方程确定诸数 $p^{\mathrm{II}}, p^{\mathrm{III}}, p^{\mathrm{IV}}, \dots$，而它们显然全都是整数。
+
+现在，既然必须有 $pq^{\mathrm{I}} - qp^{\mathrm{I}} = \pm 1$，将前述 $p$ 与 $q$ 的值代入并消去互相抵消的项，便也得到 $p^{\mathrm{II}} q^{\mathrm{I}} - q^{\mathrm{II}} p^{\mathrm{I}} = \pm 1$；再将 $p^{\mathrm{I}}$ 与 $q^{\mathrm{I}}$ 的值代入此方程，又得 $p^{\mathrm{II}} q^{\mathrm{III}} - q^{\mathrm{II}} p^{\mathrm{III}} = \pm 1$，依此类推；于是我们一般地有
+\begin{align*}
+  p q^{\mathrm{I}} - q p^{\mathrm{I}} &= \pm 1\text{，} \\
+  p^{\mathrm{I}} q^{\mathrm{II}} - q^{\mathrm{I}} p^{\mathrm{II}} &= \mp 1\text{，} \\
+  p^{\mathrm{II}} q^{\mathrm{III}} - q^{\mathrm{II}} p^{\mathrm{III}} &= \pm 1\text{，} \\
+  p^{\mathrm{III}} q^{\mathrm{IV}} - q^{\mathrm{III}} p^{\mathrm{IV}} &= \mp 1\text{，等。}
+\end{align*}
+
+因此，例如若 $q^{\mathrm{III}}$ 为零，便有 $-q^{\mathrm{II}} p^{\mathrm{III}} = \pm 1$，从而 $q^{\mathrm{II}} = 1$ 且 $p^{\mathrm{III}} = \mp 1$；而若 $q^{\mathrm{IV}} = 0$，便有 $-q^{\mathrm{III}} p^{\mathrm{IV}} = \mp 1$，从而 $q^{\mathrm{III}} = 1$ 且 $p^{\mathrm{IV}} = \pm 1$。由此一般地可知：若 $q^{\varrho} = 0$，则必有 $q^{\varrho-1} = 1$；并且当 $\varrho$ 为偶数时 $p^{\varrho} = \pm 1$，当 $\varrho$ 为奇数时 $p^{\varrho} = \mp 1$。
+
+然而，由于事先并不知道应当取上号还是下号，本来须依次假定 $p^{\varrho} = 1$ 与 $p^{\varrho} = -1$；但我指出，总可以把这两种情形之一归结为另一种情形；为此，显然只需证明：总能使为零的那一项 $q^{\varrho}$ 中的 $\varrho$ 随心所欲地为偶数或奇数。事实上，例如假定 $q^{\mathrm{IV}} = 0$，那么便有 $q^{\mathrm{III}} = 1$ 及 $q^{\mathrm{II}} > 1$（即 $q^{\mathrm{II}} = 2$ 或 $> 2$），因为诸数 $q, q^{\mathrm{I}}, q^{\mathrm{II}}, \dots$ 本身构成一个递减数列；于是，既然 $q^{\mathrm{II}} = \mu^{\mathrm{II}} q^{\mathrm{III}} + q^{\mathrm{IV}}$，便有 $q^{\mathrm{II}} = \mu^{\mathrm{II}}$，从而 $\mu^{\mathrm{II}} = 2$ 或 $> 2$。因此，只要愿意，我们就可以把 $\mu^{\mathrm{II}}$ 减小 $1$ 而不致使其变为零，这时原本等于 $0$ 的 $q^{\mathrm{IV}}$ 就将变为 $1$，而 $q^{\mathrm{V}}$ 将变为 $0$；因为以 $\mu^{\mathrm{II}} - 1$ 代替 $\mu^{\mathrm{II}}$ 后，便有 $q^{\mathrm{II}} = (\mu^{\mathrm{II}} - 1)q^{\mathrm{III}} + q^{\mathrm{IV}}$，但 $q^{\mathrm{II}} = \mu^{\mathrm{II}}$ 且 $q^{\mathrm{III}} = 1$，故得 $q^{\mathrm{IV}} = 1$；继而由 $q^{\mathrm{III}} = \mu^{\mathrm{III}} q^{\mathrm{IV}} + q^{\mathrm{V}}$，即 $1 = \mu^{\mathrm{III}} + q^{\mathrm{V}}$，必然得出 $\mu^{\mathrm{III}} = 1$ 与 $q^{\mathrm{V}} = 0$。
+
+由此一般地可以得出结论：若 $q^{\varrho} = 0$，则有 $q^{\varrho-1} = 1$ 与 $p^{\varrho} = \pm 1$，其中的双重符号可以任意选取。
+
+现在，若将前文公式给出的 $p$ 与 $q$ 的值代入 $p - aq$，将 $p^{\mathrm{I}}$ 与 $q^{\mathrm{I}}$ 的值代入 $p^{\mathrm{I}} - aq^{\mathrm{I}}$，其余类推，便得
+\begin{align*}
+  p - aq &= \mu(p^{\mathrm{I}} - aq^{\mathrm{I}}) + p^{\mathrm{II}} - aq^{\mathrm{II}}\text{，} \\
+  p^{\mathrm{I}} - aq^{\mathrm{I}} &= \mu^{\mathrm{I}}(p^{\mathrm{II}} - aq^{\mathrm{II}}) + p^{\mathrm{III}} - aq^{\mathrm{III}}\text{，} \\
+  p^{\mathrm{II}} - aq^{\mathrm{II}} &= \mu^{\mathrm{II}}(p^{\mathrm{III}} - aq^{\mathrm{III}}) + p^{\mathrm{IV}} - aq^{\mathrm{IV}}\text{，} \\
+  p^{\mathrm{III}} - aq^{\mathrm{III}} &= \mu^{\mathrm{III}}(p^{\mathrm{IV}} - aq^{\mathrm{IV}}) + p^{\mathrm{V}} - aq^{\mathrm{V}}\text{，等，}
+\end{align*}
+由此解出
+\begin{align*}
+  \mu &= \frac{aq^{\mathrm{II}} - p^{\mathrm{II}}}{p^{\mathrm{I}} - aq^{\mathrm{I}}} + \frac{p - aq}{p^{\mathrm{I}} - aq^{\mathrm{I}}}\text{，} \\
+  \mu^{\mathrm{I}} &= \frac{aq^{\mathrm{III}} - p^{\mathrm{III}}}{p^{\mathrm{II}} - aq^{\mathrm{II}}} + \frac{p^{\mathrm{I}} - aq^{\mathrm{I}}}{p^{\mathrm{II}} - aq^{\mathrm{II}}}\text{，} \\
+  \mu^{\mathrm{II}} &= \frac{aq^{\mathrm{IV}} - p^{\mathrm{IV}}}{p^{\mathrm{III}} - aq^{\mathrm{III}}} + \frac{p^{\mathrm{II}} - aq^{\mathrm{II}}}{p^{\mathrm{III}} - aq^{\mathrm{III}}}\text{，} \\
+  \mu^{\mathrm{III}} &= \frac{aq^{\mathrm{V}} - p^{\mathrm{V}}}{p^{\mathrm{IV}} - aq^{\mathrm{IV}}} + \frac{p^{\mathrm{III}} - aq^{\mathrm{III}}}{p^{\mathrm{IV}} - aq^{\mathrm{IV}}}\text{，等。}
+\end{align*}
+
+然而，既然（由假设）量 $p - aq$ 与 $p^{\mathrm{I}} - aq^{\mathrm{I}}$ 具有相反的符号，而且不计符号时 $p^{\mathrm{I}} - aq^{\mathrm{I}}$ 必大于 $p - aq$，故由此推知 $\frac{p - aq}{p^{\mathrm{I}} - aq^{\mathrm{I}}}$ 是一个负的且小于 $1$ 的量。因此，为使 $\mu$ 如所要求的那样成为正整数，显然 $\frac{aq^{\mathrm{II}} - p^{\mathrm{II}}}{p^{\mathrm{I}} - aq^{\mathrm{I}}}$ 必为大于 $1$ 的正量；同时显而易见，$\mu$ 只可能是紧邻于 $\frac{aq^{\mathrm{II}} - p^{\mathrm{II}}}{p^{\mathrm{I}} - aq^{\mathrm{I}}}$ 下方的整数，亦即介于 $\frac{aq^{\mathrm{II}} - p^{\mathrm{II}}}{p^{\mathrm{I}} - aq^{\mathrm{I}}}$ 与 $\frac{aq^{\mathrm{II}} - p^{\mathrm{II}}}{p^{\mathrm{I}} - aq^{\mathrm{I}}} - 1$ 这两个界限之间的整数；因为既然 $-\frac{p - aq}{p^{\mathrm{I}} - aq^{\mathrm{I}}} > 0$ 且 $< 1$，便有 $\mu < \frac{aq^{\mathrm{II}} - p^{\mathrm{II}}}{p^{\mathrm{I}} - aq^{\mathrm{I}}}$ 且 $> \frac{aq^{\mathrm{II}} - p^{\mathrm{II}}}{p^{\mathrm{I}} - aq^{\mathrm{I}}} - 1$。
+
+同样，既然我们刚才看到 $\frac{aq^{\mathrm{II}} - p^{\mathrm{II}}}{p^{\mathrm{I}} - aq^{\mathrm{I}}}$ 必为大于 $1$ 的正量，由此便推知 $\frac{p^{\mathrm{I}} - aq^{\mathrm{I}}}{p^{\mathrm{II}} - aq^{\mathrm{II}}}$ 是一个负的且小于 $1$ 的量（我所谓小于 $1$，乃是不计符号而言）。因此，为使 $\mu^{\mathrm{I}}$ 成为正整数，必有 $\frac{aq^{\mathrm{III}} - p^{\mathrm{III}}}{p^{\mathrm{II}} - aq^{\mathrm{II}}}$ 为大于 $1$ 的正量，从而数 $\mu^{\mathrm{I}}$ 只可能是紧邻于量 $\frac{aq^{\mathrm{III}} - p^{\mathrm{III}}}{p^{\mathrm{II}} - aq^{\mathrm{II}}}$ 下方的整数。
+
+同样，由 $\mu^{\mathrm{II}}$ 必须为正整数这一考虑可以证明，量 $\frac{aq^{\mathrm{IV}} - p^{\mathrm{IV}}}{p^{\mathrm{III}} - aq^{\mathrm{III}}}$ 必然为正且大于 $1$，并且 $\mu^{\mathrm{II}}$ 只可能是紧邻于该量下方的整数，依此类推。
+
+由此得出：其一，诸量 $p - aq, p^{\mathrm{I}} - aq^{\mathrm{I}}, p^{\mathrm{II}} - aq^{\mathrm{II}}, \dots$ 依次具有相反的符号，即正负交替，并且构成一个不断递增的数列；其二，若用记号 $<$ 表示紧邻于该记号后面之量值下方的整数，则为了确定诸数 $\mu, \mu^{\mathrm{I}}, \mu^{\mathrm{II}}, \dots$，便有
+\begin{align*}
+  \mu &< \frac{aq^{\mathrm{II}} - p^{\mathrm{II}}}{p^{\mathrm{I}} - aq^{\mathrm{I}}}\text{，} \\
+  \mu^{\mathrm{I}} &< \frac{aq^{\mathrm{III}} - p^{\mathrm{III}}}{p^{\mathrm{II}} - aq^{\mathrm{II}}}\text{，} \\
+  \mu^{\mathrm{II}} &< \frac{aq^{\mathrm{IV}} - p^{\mathrm{IV}}}{p^{\mathrm{III}} - aq^{\mathrm{III}}}\text{，等。}
+\end{align*}
+
+然而我们前面已经看到，数列 $q, q^{\mathrm{I}}, q^{\mathrm{II}}, \dots$ 必以零终止，此时前一项必等于 $1$，而在另一数列 $p, p^{\mathrm{I}}, p^{\mathrm{II}}, \dots$ 中与零相对应的那一项则可任取为 $\pm 1$。
+
+因此，例如假定 $q^{\mathrm{IV}} = 0$，便有 $q^{\mathrm{III}} = 1$ 与 $p^{\mathrm{IV}} = 1$；从而 $p^{\mathrm{III}} - aq^{\mathrm{III}} = p^{\mathrm{III}} - a$，而 $p^{\mathrm{IV}} - aq^{\mathrm{IV}} = 1$；于是 $p^{\mathrm{III}} - a$ 必然是一个负量且（不计符号）小于 $1$，亦即 $a - p^{\mathrm{III}}$ 必 $> 0$ 且 $< 1$；因此 $p^{\mathrm{III}}$ 只可能是紧邻于 $a$ 下方的整数。这样，我们便知道了以下四项的值：
+\[
+\begin{aligned}
+  p^{\mathrm{IV}} &= 1\text{，} &\qquad q^{\mathrm{IV}} &= 0\text{，} \\
+  p^{\mathrm{III}} &< a\text{，} &\qquad q^{\mathrm{III}} &= 1\text{，}
+\end{aligned}
+\]
+借助这些值，通过上述公式逆推而上，即可求得前面所有的项。事实上，首先可求得 $\mu^{\mathrm{II}}$ 的值，继而由公式 $p^{\mathrm{II}} = \mu^{\mathrm{II}} p^{\mathrm{III}} + p^{\mathrm{IV}}$ 与 $q^{\mathrm{II}} = \mu^{\mathrm{II}} q^{\mathrm{III}} + q^{\mathrm{IV}}$ 求得 $p^{\mathrm{II}}$ 与 $q^{\mathrm{II}}$；由此再求出 $\mu^{\mathrm{I}}$，继而求得 $p^{\mathrm{I}}$ 与 $q^{\mathrm{I}}$，其余依此类推。
+
+一般地，设 $q^{\varrho} = 0$，则有 $q^{\varrho-1} = 1$ 与 $p^{\varrho} = 1$；并且如上所述可以证明，$p^{\varrho-1}$ 只可能是紧邻于 $a$ 下方的整数；于是便有如下四项：
+\[
+\begin{aligned}
+  p^{\varrho} &= 1\text{，} &\qquad q^{\varrho} &= 0\text{，} \\
+  p^{\varrho-1} &< a\text{，} &\qquad q^{\varrho-1} &= 1\text{；}
+\end{aligned}
+\]
+继而有\transnote{原书在下一行及第 $25$ 条相应公式中均将第二个关系符也排作“$<$”（即 $\mu^{\varrho-2} < \frac{aq^{\varrho} - p^{\varrho}}{p^{\varrho-1} - aq^{\varrho-1}} < \frac{1}{a - p^{\varrho-1}}$ 与 $\mu^{\mathrm{I}} < \frac{p^{0} - aq^{0}}{aq^{\mathrm{I}} - p^{\mathrm{I}}} < \frac{1}{a - \mu}$），意在重申所求整数紧邻于这两个相等的分式之下；为免与严格不等式混淆，译文均改作等号。}
+\begin{align*}
+  \mu^{\varrho-2} &< \frac{aq^{\varrho} - p^{\varrho}}{p^{\varrho-1} - aq^{\varrho-1}} = \frac{1}{a - p^{\varrho-1}}\text{，} \\
+  p^{\varrho-2} &= \mu^{\varrho-2} p^{\varrho-1} + p^{\varrho}\text{，}\qquad q^{\varrho-2} = \mu^{\varrho-2} q^{\varrho-1} + q^{\varrho}\text{，} \\
+  \mu^{\varrho-3} &< \frac{aq^{\varrho-1} - p^{\varrho-1}}{p^{\varrho-2} - aq^{\varrho-2}}\text{，} \\
+  p^{\varrho-3} &= \mu^{\varrho-3} p^{\varrho-2} + p^{\varrho-1}\text{，}\qquad q^{\varrho-3} = \mu^{\varrho-3} q^{\varrho-2} + q^{\varrho-1}\text{，}
+\end{align*}
+依此类推。
+
+因此，按这种方式即可逆推回到最初的两项 $p$ 与 $q$；但我们要指出，后面的所有项 $p^{\mathrm{I}}, q^{\mathrm{I}}, p^{\mathrm{II}}, q^{\mathrm{II}}, \dots$ 都享有与它们相同的性质，并且同样解答所提出的问题。因为由上述公式显而易见，诸数 $p, p^{\mathrm{I}}, p^{\mathrm{II}}, \dots$ 与 $q, q^{\mathrm{I}}, q^{\mathrm{II}}, \dots$ 全都是正整数，并构成两个不断递减的数列，其中第一个数列以 $1$ 终止，第二个数列以零终止。
+
+此外，我们已经看到，这些数满足 $pq^{\mathrm{I}} - qp^{\mathrm{I}} = \pm 1$，$p^{\mathrm{I}}q^{\mathrm{II}} - q^{\mathrm{I}}p^{\mathrm{II}} = \mp 1$ 等，并且诸量 $p - aq, p^{\mathrm{I}} - aq^{\mathrm{I}}, p^{\mathrm{II}} - aq^{\mathrm{II}}, \dots$ 正负交替，同时构成一个不断递增的数列。由此推知，如上文所见决定着问题解答的那些成立在四个数 $p, q, r, s$（即 $p, q, p^{\mathrm{I}}, q^{\mathrm{I}}$）之间的条件，同样也成立在数 $p^{\mathrm{I}}, q^{\mathrm{I}}, p^{\mathrm{II}}, q^{\mathrm{II}}$ 之间，以及数 $p^{\mathrm{II}}, q^{\mathrm{II}}, p^{\mathrm{III}}, q^{\mathrm{III}}$ 之间，依此类推。
+
+因此，从最后两项 $p^{\varrho}$ 与 $q^{\varrho}$ 出发，始终借助刚才求得的公式逆推而上，便可依次得到能够解答所提问题的全部 $p$ 与 $q$ 之值。\webernote{在以后所有版本的《说明》中均有如下附言：“在这一新版中，我们对第二节问题一的分析作了若干改动，以使其更加直接、更易于理解。”这些改动有可能出自拉格朗日本人的手笔，尽管这一点无法确证。抛开若干行文上的修改不论，这些改动的实质在于：此处旨在确定递增的量序列 $p - aq, p^{\mathrm{I}} - aq^{\mathrm{I}}, p^{\mathrm{II}} - aq^{\mathrm{II}}, \dots$。作为本版底本的最早版本（$1774$ 年版）仅假定已知满足条件 $pq^{\mathrm{I}} - qp^{\mathrm{I}} = \pm 1$ 的四个数 $p, q, p^{\mathrm{I}}, q^{\mathrm{I}}$；继而利用欧几里得算法 $q = \mu q^{\mathrm{I}} + q^{\mathrm{II}}$，$q^{\mathrm{I}} = \mu^{\mathrm{I}} q^{\mathrm{II}} + q^{\mathrm{III}}$，$q^{\mathrm{II}} = \mu^{\mathrm{II}} q^{\mathrm{III}} + q^{\mathrm{IV}}$ 等确定诸 $\mu$ 以及 $q^{\mathrm{II}}, q^{\mathrm{III}}, \dots$，再由方程 $p = \mu p^{\mathrm{I}} + p^{\mathrm{II}}$，$p^{\mathrm{I}} = \mu^{\mathrm{I}} p^{\mathrm{II}} + p^{\mathrm{III}}$，$p^{\mathrm{II}} = \mu^{\mathrm{II}} p^{\mathrm{III}} + p^{\mathrm{IV}}$ 等确定 $p^{\mathrm{II}}, p^{\mathrm{III}}, p^{\mathrm{IV}}, \dots$；于是便不得不经过一长串推论来证明诸量 $p^{i} - aq^{i}$ 构成递增数列。而在后来的修订本中，出发点直接是方程列 $pq^{\mathrm{I}} - qp^{\mathrm{I}} = \pm 1$，$p^{\mathrm{I}}q^{\mathrm{II}} - q^{\mathrm{I}}p^{\mathrm{II}} = \mp 1$，$p^{\mathrm{II}}q^{\mathrm{III}} - q^{\mathrm{II}}p^{\mathrm{III}} = \pm 1$ 等，其中已经知道 $p, p^{\mathrm{I}}, p^{\mathrm{II}}, \dots$ 与 $q, q^{\mathrm{I}}, q^{\mathrm{II}}, \dots$ 各自构成递减数列，且 $p^{i} - aq^{i}$ 不断增大；由这些方程立即推出 $q^{\mathrm{I}}(p - p^{\mathrm{II}}) = p^{\mathrm{I}}(q - q^{\mathrm{II}})$，$q^{\mathrm{II}}(p^{\mathrm{I}} - p^{\mathrm{III}}) = p^{\mathrm{II}}(q^{\mathrm{I}} - q^{\mathrm{III}})$ 等，再鉴于 $p^{i}$ 与 $q^{i}$ 互素，由此直接得出 $p = \mu p^{\mathrm{I}} + p^{\mathrm{II}}$、$q = \mu q^{\mathrm{I}} + q^{\mathrm{II}}$，$p^{\mathrm{I}} = \mu^{\mathrm{I}} p^{\mathrm{II}} + p^{\mathrm{III}}$、$q^{\mathrm{I}} = \mu^{\mathrm{I}} q^{\mathrm{II}} + q^{\mathrm{III}}$ 等。}
+
+\lagrangepar{25}
+由于各项 $p^{\varrho}, p^{\varrho-1}, \dots$ 与 $q^{\varrho}, q^{\varrho-1}, \dots$ 的值不依赖于上标 $\varrho$，我们可以略去 $\varrho$，而将这两个递增数列的各项记作
+\[
+  p^{0}, p^{\mathrm{I}}, p^{\mathrm{II}}, p^{\mathrm{III}}, p^{\mathrm{IV}}, \dots \qquad q^{0}, q^{\mathrm{I}}, q^{\mathrm{II}}, q^{\mathrm{III}}, q^{\mathrm{IV}}, \dots
+\]
+于是便有如下确定公式：
+\[
+\begin{aligned}
+  p^{0} &= 1\text{，} &\qquad q^{0} &= 0\text{，} \\
+  p^{\mathrm{I}} &= \mu\text{，} &\qquad q^{\mathrm{I}} &= 1\text{，} \\
+  p^{\mathrm{II}} &= \mu^{\mathrm{I}} p^{\mathrm{I}} + 1\text{，} &\qquad q^{\mathrm{II}} &= \mu^{\mathrm{I}}\text{，} \\
+  p^{\mathrm{III}} &= \mu^{\mathrm{II}} p^{\mathrm{II}} + p^{\mathrm{I}}\text{，} &\qquad q^{\mathrm{III}} &= \mu^{\mathrm{II}} q^{\mathrm{II}} + q^{\mathrm{I}}\text{，} \\
+  p^{\mathrm{IV}} &= \mu^{\mathrm{III}} p^{\mathrm{III}} + p^{\mathrm{II}}\text{，} &\qquad q^{\mathrm{IV}} &= \mu^{\mathrm{III}} q^{\mathrm{III}} + q^{\mathrm{II}}\text{，} \\
+  &\quad\text{等，} &\qquad &\quad\text{等。}
+\end{aligned}
+\]
+
+继而有
+\begin{align*}
+  \mu &< a\text{，} \\
+  \mu^{\mathrm{I}} &< \frac{p^{0} - aq^{0}}{aq^{\mathrm{I}} - p^{\mathrm{I}}} = \frac{1}{a - \mu}\text{，} \\
+  \mu^{\mathrm{II}} &< \frac{aq^{\mathrm{I}} - p^{\mathrm{I}}}{p^{\mathrm{II}} - aq^{\mathrm{II}}}\text{，} \\
+  \mu^{\mathrm{III}} &< \frac{p^{\mathrm{II}} - aq^{\mathrm{II}}}{aq^{\mathrm{III}} - p^{\mathrm{III}}}\text{，} \\
+  \mu^{\mathrm{IV}} &< \frac{aq^{\mathrm{III}} - p^{\mathrm{III}}}{p^{\mathrm{IV}} - aq^{\mathrm{IV}}}\text{，等，}
+\end{align*}
+其中记号 $<$ 表示紧邻于该记号后面之量值下方的整数。
+
+由此即可依次求出能够满足该问题的全部 $p$ 与 $q$ 之值，这些值只可能是以下两个数列中相互对应的项：
+\[
+  p^{0}, p^{\mathrm{I}}, p^{\mathrm{II}}, p^{\mathrm{III}}, \dots \qquad \text{与} \qquad q^{0}, q^{\mathrm{I}}, q^{\mathrm{II}}, q^{\mathrm{III}}, \dots\text{。}
+\]
+
+\lagrangepar{26} \textbf{推论一。}若令
+\begin{align*}
+  b &= \frac{p^0 - aq^0}{aq^{\mathrm{I}} - p^{\mathrm{I}}}\text{，} \\
+  c &= \frac{aq^{\mathrm{I}} - p^{\mathrm{I}}}{p^{\mathrm{II}} - aq^{\mathrm{II}}}\text{，} \\
+  d &= \frac{p^{\mathrm{II}} - aq^{\mathrm{II}}}{aq^{\mathrm{III}} - p^{\mathrm{III}}}\text{，等，}
+\end{align*}
+则不难看出，必有
+\begin{align*}
+  b &= \frac{1}{a - \mu}\text{，} \\
+  c &= \frac{1}{b - \mu^{\mathrm{I}}}\text{，} \\
+  d &= \frac{1}{c - \mu^{\mathrm{II}}}\text{，等，}
+\end{align*}
+并且 $\mu < a$，$\mu^{\mathrm{I}} < b$，$\mu^{\mathrm{II}} < c$，$\mu^{\mathrm{III}} < d$ 等。因此，数 $\mu, \mu^{\mathrm{I}}, \mu^{\mathrm{II}}$ 等无非就是我们在第 $3$ 条中所记作 $\alpha, \beta, \gamma$ 等的那些数，也就是说，这些数正是表示 $a$ 之值的连分数的各项，从而在此有
+\[
+  a = \mu + \cfrac{1}{\mu^{\mathrm{I}} + \cfrac{1}{\mu^{\mathrm{II}} + \cdots}}\text{。}
+\]
+
+由此可知，数 $p^{\mathrm{I}}, p^{\mathrm{II}}, p^{\mathrm{III}}$ 等将是收敛于 $a$ 的渐近分数的分子，而 $q^{\mathrm{I}}, q^{\mathrm{II}}, q^{\mathrm{III}}$ 等将是它们的分母；这些分数即我们前文所记作 $\frac{A}{A^{\mathrm{I}}}, \frac{B}{B^{\mathrm{I}}}, \frac{C}{C^{\mathrm{I}}}$ 等的那些分数（第 $10$ 条）。
+
+这样，全部问题就归结为将 $a$ 的值化为一个各项皆为正数的连分数，这可以用上文所阐述的方法来实施，只要注意始终取不足近似值即可；然后只需构成收敛于 $a$ 的主渐近分数序列，其中每一个分数的分子与分母都将给出能够解决所提问题的 $p$ 与 $q$ 之值；因此，$\frac{p}{q}$ 必然只能是这些分数之一。
+
+\lagrangepar{27} \textbf{推论二。}由此得出我们所讨论的这些分数的一项新性质，即：若称 $\frac{p}{q}$ 为收敛于 $a$ 的主渐近分数之一（前提是它们由各项皆正的连分数导出），则量 $p - aq$（不计符号）总是具有更小的值，比在其中以任何其他较小的数代换 $p$ 与 $q$ 所得的值都要小。
+
+\lagrangepar{28} \textbf{问题二：}给定代数式
+\[
+  Ap^m + Bp^{m-1}q + Cp^{m-2}q^2 + \cdots + Vq^m\text{，}
+\]
+其中 $A, B, C$ 等为给定的正整数或负整数，$p$ 与 $q$ 为假定须取正整数的未定数；试求应当赋予 $p$ 与 $q$ 何值，方能使所给的量变得尽可能小。
+
+设 $\alpha, \beta, \gamma$ 等为方程
+\[
+  Ax^m + Bx^{m-1} + Cx^{m-2} + \cdots + V = 0
+\]
+的实根，而 $\mu \pm \nu\sqrt{-1}$、$\pi \pm \varrho\sqrt{-1}$ 等为其虚根，则由方程理论可得
+\begin{align*}
+  &Ap^m + Bp^{m-1}q + Cp^{m-2}q^2 + \cdots + Vq^m \\
+  &\quad = A(p - \alpha q)(p - \beta q)(p - \gamma q) \cdots \\
+  &\qquad \times \bigl(p - (\mu + \nu\sqrt{-1})q\bigr)\bigl(p - (\mu - \nu\sqrt{-1})q\bigr) \\
+  &\qquad \times \bigl(p - (\pi + \varrho\sqrt{-1})q\bigr)\bigl(p - (\pi - \varrho\sqrt{-1})q\bigr) \cdots \\
+  &\quad = A(p - \alpha q)(p - \beta q)(p - \gamma q) \cdots \bigl((p - \mu q)^2 + \nu^2 q^2\bigr)\bigl((p - \pi q)^2 + \varrho^2 q^2\bigr) \cdots\text{。}
+\end{align*}
+
+因此，问题归结为使诸量 $p - \alpha q$、$p - \beta q$、$p - \gamma q$ 等以及 $(p - \mu q)^2 + \nu^2 q^2$、$(p - \pi q)^2 + \varrho^2 q^2$ 等的乘积尽可能小，同时要求 $p$ 与 $q$ 为正整数。
+
+假设已经求出了对应最小值的 $p$ 与 $q$ 之值；那么，若以其他较小的数代换 $p$ 与 $q$，上述乘积就必定获得一个更大的值。因而，必然至少有某一个因子的值增大。然而显而易见，举例来说，若 $\alpha$ 为负，则当 $p$ 与 $q$ 减小时，因子 $p - \alpha q$ 总是随之减小；同样地，若 $\mu$ 为负，因子 $(p - \mu q)^2 + \nu^2 q^2$ 也会如此，其余因子亦然。由此可见，在实一次因子中，唯有对应正根的那些因子才可能增大；在二重虚因子中，也唯有虚根实部为正的那些因子才可能增大。此外，对于后一类因子还须注意到：要使 $(p - \mu q)^2 + \nu^2 q^2$ 在 $p$ 与 $q$ 减小时反而增大，就必然要求 $(p - \mu q)^2$ 这一部分增大，因为另一项 $\nu^2 q^2$ 必然减小；所以，这一因子的增大取决于量 $p - \mu q$，其余各因子同理。
+
+因此，对应于最小值的 $p$ 与 $q$ 之值必须满足这样的条件：在赋予 $p$ 与 $q$ 较小的值时，量 $p - aq$ 反而增大，其中 $a$ 取自方程
+\[
+  Ax^m + Bx^{m-1} + Cx^{m-2} + \cdots + V = 0
+\]
+的某一个正实根，或者该方程某一个虚根的正实部（若存在的话）。
+
+设 $r$ 与 $s$ 为小于 $p$ 与 $q$ 的两个正整数，于是必有 $r - as > p - aq$（不计这两个量的符号）。今仿照第 $23$ 条，假定这两个数满足 $ps - qr = \pm 1$，当 $p - aq$ 为正时取上号，当 $p - aq$ 为负时取下号，使得两个量 $p - aq$ 与 $r - as$ 具有相反的符号；如此一来，我们便恰恰回到了前一个问题所化归的情形（第 $24$ 条），而该情形的解法我们业已给出。
+
+由此（第 $26$ 条），$p$ 与 $q$ 的值必然包含在收敛于 $a$（即前述可取作 $a$ 的某一个量）的主渐近分数的分子与分母之中。于是，必须将所有这些量都化为连分数（这可以利用别处所讲授的方法轻而易举地做到），进而导出所述的渐近分数；此后，依次令 $p$ 等于这些分数的全部分子，令 $q$ 等于相应的分母，那么在所有这些代入中使所给函数取最小值的那一组，也就必然对应于所求的最小值。
+
+\lagrangepar{29} \textbf{附注一。}我们在前文假定数 $p$ 与 $q$ 皆须为正数；显然，若将两者皆取为负数，并不会使所给代数式的绝对值发生任何改变：当指数 $m$ 为奇数时，它仅仅改变符号；当指数 $m$ 为偶数时，它则完全保持不变。因此，只要假定数 $p$ 与 $q$ 具有相同的符号，究竟赋予它们何种符号并无关系。
+
+但若赋予 $p$ 与 $q$ 不同的符号，情形就不再相同了；因为此时所给方程的交替项都将改变符号，从而使其各根 $\alpha, \beta, \gamma$ 等以及 $\mu \pm \nu\sqrt{-1}$、$\pi \pm \varrho\sqrt{-1}$ 等也都随之变号；这样一来，在诸量 $\alpha, \beta, \gamma$ 等以及 $\mu, \pi$ 等之中，原先为负因而在第一种情形下无用的那些量，如今都将变为正数，并必须取而代之加以使用。
+
+由此我得出一般结论：当我们在除 $p$ 与 $q$ 为整数之外不加其他限制的条件下求所给代数式的最小值时，必须不计这些量的符号，依次取方程
+\[
+  Ax^m + Bx^{m-1} + Cx^{m-2} + \cdots + V = 0
+\]
+的所有实根 $\alpha, \beta, \gamma$ 等，以及所有虚根的实部 $\mu, \pi$ 等作为 $a$；但是随后必须视所取作 $a$ 的那个量原本带有正号还是负号，分别赋予 $p$ 与 $q$ 相同的符号或相反的符号。
+
+\lagrangepar{30} \textbf{附注二。}若在实根 $\alpha, \beta, \gamma$ 等之中存在可通约（即有理）的根，则显然只需令 $\frac{p}{q}$ 等于其中一根，所给的量就会变为零，因而在这种情形下严格说来不存在最小值。在所有其他情形下，只要 $p$ 与 $q$ 为整数，所论及的量就绝不可能变为零；又由于系数 $A, B, C$ 等依假设也都是整数，所以这个量恒等于一个整数，从而永远不可能小于单位 $1$。
+
+因此，如果需要在整数范围内解方程
+\[
+  Ap^m + Bp^{m-1}q + Cp^{m-2}q^2 + \cdots + Vq^m = \pm 1\text{，}
+\]
+就应当用前一个问题的方法来寻找 $p$ 与 $q$ 的值，但须除外方程
+\[
+  Ax^m + Bx^{m-1} + Cx^{m-2} + \cdots + V = 0
+\]
+具有任何有理根或有理因式的情形；因为在这种情形下，显然代数式
+\[
+  Ap^m + Bp^{m-1}q + Cp^{m-2}q^2 + \cdots
+\]
+可以分解为两个或多个次数更低的同类代数式，于是其中每一个部分代数式都必须各自等于单位（不计符号），这将给出至少两个足以用来确定 $p$ 与 $q$ 的方程。
+
+我们此前已在别处（《柏林科学院院刊》，$1768$ 年）\webernote{参见前文第 $9$ 条注（《欧拉全集》第一辑第 $1$ 卷第 $514$ 页）：《拉格朗日全集》（\textit{Œuvres de Lagrange}），J.-A. 塞雷（J.-A. Serret）编，第 $2$ 卷，第 $538$ 页及第 $581$ 页。}给出过后一问题的一种解法；不过我们刚才指出的这一解法要简便直接得多，尽管这两种方法都依赖于同一套连分数理论。
+
+\lagrangepar{31} \textbf{问题三：}求使代数式
+\[
+  Ap^2 + Bpq + Cq^2
+\]
+变得尽可能小的 $p$ 与 $q$ 之值，假定仅允许 $p$ 与 $q$ 取整数。
+
+如人们所见，这个问题不过是前一个问题的一个特例；但我们认为有必要对它作专门讨论，因为它能够获得极为简明且极为优美的解法，而且后文我们在整数范围内解二元二次方程时还将有机会运用它。
+
+按照一般方法，首先必须求出方程
+\[
+  Ax^2 + Bx + C = 0
+\]
+的根；众所周知，这两根为
+\[
+  \frac{-B \pm \sqrt{B^2 - 4AC}}{2A}\text{。}
+\]
+
+第一，若 $B^2 - 4AC$ 等于一个平方数，则两个根都是有理的，因而严格说来不存在最小值，因为代数式 $Ap^2 + Bpq + Cq^2$ 可以变为零。
+
+第二，若 $B^2 - 4AC$ 不是平方数，则两个根或是无理数或是虚数，视 $B^2 - 4AC > 0$ 或 $< 0$ 而定；这就分成两种必须分别考察的情形，我们先从后一种情形开始，因为它最容易求解。
+
+\question{第一种情形：当 $B^2 - 4AC < 0$ 时}
+
+\lagrangepar{32} 既然在这种情形下两个根均为虚数，我们便有 $\frac{-B}{2A}$ 作为这两根的纯实部，因而必须将它取作 $a$。于是只需依照第 $4$ 条的方法，将分数 $\frac{-B}{2A}$（不计其可能带有的符号）化为连分数，再由此导出渐近分数序列（第 $10$ 条），这一序列必然是有限的；此后，依次以这些分数的分子试作 $p$，以相应的分母试作 $q$，并注意视 $\frac{-B}{2A}$ 为正数或负数，赋予 $p$ 与 $q$ 相同的符号或相反的符号。用这种方法，就能找出可使所给代数式取最小值的 $p$ 与 $q$ 之值。
+
+\examplelead 设给定代数式
+\[
+  49p^2 - 238pq + 290q^2\text{。}
+\]
+于是此处有 $A = 49$，$B = -238$，$C = 290$；故 $B^2 - 4AC = -196$，且 $\frac{-B}{2A} = \frac{238}{98} = \frac{17}{7}$。按照第 $4$ 条所讲授的方法对这一分数进行运算，可求得诸商 $2, 2, 3$，借助它们便构成如下诸分数（参见第 $20$ 条）：
+\[
+  \begin{array}{cccc}
+    & 2\text{，} & 2\text{，} & 3\text{，} \\[0.6ex]
+    \dfrac{1}{0}\text{，} & \dfrac{2}{1}\text{，} & \dfrac{5}{2}\text{，} & \dfrac{17}{7}\text{。}
+  \end{array}
+\]
+由此可见，待试之数对于 $p$ 为 $1, 2, 5, 17$，对于 $q$ 为 $0, 1, 2, 7$；今以 $P$ 表示所给的量，便求得：
+\begin{center}
+  \begin{tabular}{rrr}
+    \toprule
+    $p$ & $q$ & $P$ \\
+    \midrule
+    $1$ & $0$ & $49$ \\
+    $2$ & $1$ & $10$ \\
+    $5$ & $2$ & $5$ \\
+    $17$ & $7$ & $49$ \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+由此可以看出，$P$ 的最小值为 $5$，它由 $p = 5$ 且 $q = 2$ 这组取值得到；从而可以一般地断定，只要 $p$ 与 $q$ 为整数，所给代数式绝不可能变得小于 $5$；因此，最小值在 $p = 5$ 且 $q = 2$ 时取到。
+
+\question{第二种情形：当 $B^2 - 4AC > 0$ 时}
+
+\lagrangepar{33} 由于在当前情形下方程 $Ax^2 + Bx + C = 0$ 有两个无理实根，因而必须将两者各自化为连分数。这一运算可以借助我们在别处阐述过的一种特殊方法极为便利地完成；我们认为应当在此重述这一方法，不仅因为它能由第 $25$ 条的公式自然推出，而且因为它还包含了所提问题之完备一般解所需的全部原理。
+
+今记打算化为连分数的那个根为 $a$（并始终假定它为正），同时记另一个根为 $b$；众所周知，有 $a + b = -\frac{B}{A}$ 与 $ab = \frac{C}{A}$，由此得 $a - b = \frac{\sqrt{B^2 - 4AC}}{A}$；或者为简明起见，令
+\[
+  B^2 - 4AC = E\text{，}
+\]
+则有 $a - b = \frac{\sqrt{E}}{A}$，其中根式 $\sqrt{E}$ 可正可负：当根 $a$ 是两根中较大的一个时它为正，当此根是较小的一个时它为负；因此，
+\[
+  a = \frac{-B + \sqrt{E}}{2A}\text{，}\qquad b = \frac{-B - \sqrt{E}}{2A}\text{。}
+\]
+
+现在，若沿用第 $25$ 条中的同一套记号，则只需将上述表达式代换 $a$，而全部困难仅在于如何简便地确定整数近似值 $\mu^{\mathrm{I}}, \mu^{\mathrm{II}}, \mu^{\mathrm{III}}$ 等。
+
+为了使这些确定过程更为便捷，我将诸分数
+\[
+  \frac{p^0 - aq^0}{aq^{\mathrm{I}} - p^{\mathrm{I}}}\text{，}\qquad
+  \frac{aq^{\mathrm{I}} - p^{\mathrm{I}}}{p^{\mathrm{II}} - aq^{\mathrm{II}}}\text{，}\qquad
+  \frac{p^{\mathrm{II}} - aq^{\mathrm{II}}}{aq^{\mathrm{III}} - p^{\mathrm{III}}}\text{，等}
+\]
+的分子与分母分别同乘以 $A(bq^{\mathrm{I}} - p^{\mathrm{I}})$、$A(p^{\mathrm{II}} - bq^{\mathrm{II}})$、$A(bq^{\mathrm{III}} - p^{\mathrm{III}})$ 等；并且注意到有
+\begin{align*}
+  A(p^0 - aq^0)(p^0 - bq^0) &= A\text{，} \\
+  A(aq^{\mathrm{I}} - p^{\mathrm{I}})(bq^{\mathrm{I}} - p^{\mathrm{I}}) &= A(p^{\mathrm{I}})^2 - A(a + b)p^{\mathrm{I}}q^{\mathrm{I}} + Aab(q^{\mathrm{I}})^2 \\
+  &= A(p^{\mathrm{I}})^2 + Bp^{\mathrm{I}}q^{\mathrm{I}} + C(q^{\mathrm{I}})^2\text{，} \\
+  A(p^{\mathrm{II}} - aq^{\mathrm{II}})(p^{\mathrm{II}} - bq^{\mathrm{II}}) &= A(p^{\mathrm{II}})^2 - A(a + b)p^{\mathrm{II}}q^{\mathrm{II}} + Aab(q^{\mathrm{II}})^2 \\
+  &= A(p^{\mathrm{II}})^2 + Bp^{\mathrm{II}}q^{\mathrm{II}} + C(q^{\mathrm{II}})^2\text{，等，} \\[0.6em]
+  A(p^0 - aq^0)(bq^{\mathrm{I}} - p^{\mathrm{I}}) &= -\mu A - \frac{1}{2}B - \frac{1}{2}\sqrt{E}\text{，} \\
+  A(aq^{\mathrm{I}} - p^{\mathrm{I}})(p^{\mathrm{II}} - bq^{\mathrm{II}}) &= -Ap^{\mathrm{I}}p^{\mathrm{II}} + Aap^{\mathrm{II}}q^{\mathrm{I}} + Abp^{\mathrm{I}}q^{\mathrm{II}} - Aabq^{\mathrm{I}}q^{\mathrm{II}} \\
+  &= -Ap^{\mathrm{I}}p^{\mathrm{II}} - Cq^{\mathrm{I}}q^{\mathrm{II}} - \frac{1}{2}B(p^{\mathrm{I}}q^{\mathrm{II}} + q^{\mathrm{I}}p^{\mathrm{II}}) + \frac{1}{2}\sqrt{E}(p^{\mathrm{II}}q^{\mathrm{I}} - q^{\mathrm{II}}p^{\mathrm{I}})\text{，} \\
+  A(p^{\mathrm{II}} - aq^{\mathrm{II}})(bq^{\mathrm{III}} - p^{\mathrm{III}}) &= -Ap^{\mathrm{II}}p^{\mathrm{III}} + Aap^{\mathrm{III}}q^{\mathrm{II}} + Abp^{\mathrm{II}}q^{\mathrm{III}} - Aabq^{\mathrm{II}}q^{\mathrm{III}} \\
+  &= -Ap^{\mathrm{II}}p^{\mathrm{III}} - Cq^{\mathrm{II}}q^{\mathrm{III}} - \frac{1}{2}B(p^{\mathrm{II}}q^{\mathrm{III}} + q^{\mathrm{II}}p^{\mathrm{III}}) + \frac{1}{2}\sqrt{E}(p^{\mathrm{III}}q^{\mathrm{II}} - q^{\mathrm{III}}p^{\mathrm{II}})\text{，}
+\end{align*}
+如此等等，因而我为简明起见令
+\begin{align*}
+  P^0 &= A\text{，} \\
+  P^{\mathrm{I}} &= A(p^{\mathrm{I}})^2 + Bp^{\mathrm{I}}q^{\mathrm{I}} + C(q^{\mathrm{I}})^2\text{，} \\
+  P^{\mathrm{II}} &= A(p^{\mathrm{II}})^2 + Bp^{\mathrm{II}}q^{\mathrm{II}} + C(q^{\mathrm{II}})^2\text{，} \\
+  P^{\mathrm{III}} &= A(p^{\mathrm{III}})^2 + Bp^{\mathrm{III}}q^{\mathrm{III}} + C(q^{\mathrm{III}})^2\text{，等，} \\[0.6em]
+  Q^0 &= \frac{1}{2}B\text{，} \\
+  Q^{\mathrm{I}} &= A\mu + \frac{1}{2}B\text{，} \\
+  Q^{\mathrm{II}} &= Ap^{\mathrm{I}}p^{\mathrm{II}} + \frac{1}{2}B(p^{\mathrm{I}}q^{\mathrm{II}} + q^{\mathrm{I}}p^{\mathrm{II}}) + Cq^{\mathrm{I}}q^{\mathrm{II}}\text{，} \\
+  Q^{\mathrm{III}} &= Ap^{\mathrm{II}}p^{\mathrm{III}} + \frac{1}{2}B(p^{\mathrm{II}}q^{\mathrm{III}} + q^{\mathrm{II}}p^{\mathrm{III}}) + Cq^{\mathrm{II}}q^{\mathrm{III}}\text{，等。}
+\end{align*}
+
+由于
+\[
+  p^{\mathrm{II}}q^{\mathrm{I}} - q^{\mathrm{II}}p^{\mathrm{I}} = 1\text{，}\qquad
+  p^{\mathrm{III}}q^{\mathrm{II}} - q^{\mathrm{III}}p^{\mathrm{II}} = -1\text{，}\qquad
+  p^{\mathrm{IV}}q^{\mathrm{III}} - q^{\mathrm{IV}}p^{\mathrm{III}} = 1\text{，等，}
+\]
+我便得到如下公式：
+\begin{align*}
+  \mu &< \frac{-Q^0 + \frac{1}{2}\sqrt{E}}{P^0}\text{，} \\
+  \mu^{\mathrm{I}} &< \frac{-Q^{\mathrm{I}} - \frac{1}{2}\sqrt{E}}{P^{\mathrm{I}}}\text{，} \\
+  \mu^{\mathrm{II}} &< \frac{-Q^{\mathrm{II}} + \frac{1}{2}\sqrt{E}}{P^{\mathrm{II}}}\text{，} \\
+  \mu^{\mathrm{III}} &< \frac{-Q^{\mathrm{III}} - \frac{1}{2}\sqrt{E}}{P^{\mathrm{III}}}\text{，等。}
+\end{align*}
+
+今若在 $Q^{\mathrm{II}}$ 的表达式中，以 $\mu^{\mathrm{I}}p^{\mathrm{I}} + 1$ 与 $\mu^{\mathrm{I}}$ 代换 $p^{\mathrm{II}}$ 与 $q^{\mathrm{II}}$，它便化为 $\mu^{\mathrm{I}}P^{\mathrm{I}} + Q^{\mathrm{I}}$；同理，若在 $Q^{\mathrm{III}}$ 的表达式中，以 $\mu^{\mathrm{II}}p^{\mathrm{II}} + p^{\mathrm{I}}$ 与 $\mu^{\mathrm{II}}q^{\mathrm{II}} + q^{\mathrm{I}}$ 代换 $p^{\mathrm{III}}$ 与 $q^{\mathrm{III}}$，它便变为 $\mu^{\mathrm{II}}P^{\mathrm{II}} + Q^{\mathrm{II}}$，其余类推；从而可得
+\begin{align*}
+  Q^{\mathrm{I}} &= \mu P^0 + Q^0\text{，} \\
+  Q^{\mathrm{II}} &= \mu^{\mathrm{I}}P^{\mathrm{I}} + Q^{\mathrm{I}}\text{，} \\
+  Q^{\mathrm{III}} &= \mu^{\mathrm{II}}P^{\mathrm{II}} + Q^{\mathrm{II}}\text{，} \\
+  Q^{\mathrm{IV}} &= \mu^{\mathrm{III}}P^{\mathrm{III}} + Q^{\mathrm{III}}\text{，等。}
+\end{align*}
+
+同样地，若将 $p^{\mathrm{II}}$ 与 $q^{\mathrm{II}}$ 之值代入 $P^{\mathrm{II}}$ 的表达式，它便化为 $(\mu^{\mathrm{I}})^2 P^{\mathrm{I}} + 2\mu^{\mathrm{I}}Q^{\mathrm{I}} + A$；若将 $p^{\mathrm{III}}$ 与 $q^{\mathrm{III}}$ 之值代入 $P^{\mathrm{III}}$ 的表达式，它便化为 $(\mu^{\mathrm{II}})^2 P^{\mathrm{II}} + 2\mu^{\mathrm{II}}Q^{\mathrm{II}} + P^{\mathrm{I}}$，如此等等；从而可得
+\begin{align*}
+  P^{\mathrm{I}} &= \mu^2 P^0 + 2\mu Q^0 + C\text{，} \\
+  P^{\mathrm{II}} &= (\mu^{\mathrm{I}})^2 P^{\mathrm{I}} + 2\mu^{\mathrm{I}}Q^{\mathrm{I}} + P^0\text{，} \\
+  P^{\mathrm{III}} &= (\mu^{\mathrm{II}})^2 P^{\mathrm{II}} + 2\mu^{\mathrm{II}}Q^{\mathrm{II}} + P^{\mathrm{I}}\text{，} \\
+  P^{\mathrm{IV}} &= (\mu^{\mathrm{III}})^2 P^{\mathrm{III}} + 2\mu^{\mathrm{III}}Q^{\mathrm{III}} + P^{\mathrm{II}}\text{，等。}
+\end{align*}
+
+由此，借助这些公式，我们便可以根据需要把数列 $\mu, \mu^{\mathrm{I}}, \mu^{\mathrm{II}}$ 等、$Q^0, Q^{\mathrm{I}}, Q^{\mathrm{II}}$ 等以及 $P^0, P^{\mathrm{I}}, P^{\mathrm{II}}$ 等任意延拓下去；如人们所见，它们彼此相互依存，而无须同时计算数 $p^0, p^{\mathrm{I}}, p^{\mathrm{II}}$ 等与 $q^0, q^{\mathrm{I}}, q^{\mathrm{II}}$ 等。
+
+我们还可以通过比上面更简单的公式来求 $P^{\mathrm{I}}, P^{\mathrm{II}}, P^{\mathrm{III}}$ 等的值，只需注意到
+\begin{align*}
+  (Q^{\mathrm{I}})^2 - AP^{\mathrm{I}} &= \Bigl(\mu A + \frac{1}{2}B\Bigr)^2 - A(\mu^2 A + \mu B + C) = \frac{1}{4}B^2 - AC\text{，} \\
+  (Q^{\mathrm{II}})^2 - P^{\mathrm{I}}P^{\mathrm{II}} &= (\mu^{\mathrm{I}}P^{\mathrm{I}} + Q^{\mathrm{I}})^2 - P^{\mathrm{I}}\bigl((\mu^{\mathrm{I}})^2 P^{\mathrm{I}} + 2\mu^{\mathrm{I}}Q^{\mathrm{I}} + A\bigr) = (Q^{\mathrm{I}})^2 - AP^{\mathrm{I}}\text{，}
+\end{align*}
+如此等等，也就是说，
+\begin{align*}
+  (Q^{\mathrm{I}})^2 - P^0 P^{\mathrm{I}} &= \frac{1}{4}E\text{，} \\
+  (Q^{\mathrm{II}})^2 - P^{\mathrm{I}}P^{\mathrm{II}} &= \frac{1}{4}E\text{，} \\
+  (Q^{\mathrm{III}})^2 - P^{\mathrm{II}}P^{\mathrm{III}} &= \frac{1}{4}E\text{，等，}
+\end{align*}
+由此推出
+\begin{align*}
+  P^{\mathrm{I}} &= \frac{(Q^{\mathrm{I}})^2 - \frac{1}{4}E}{P^0}\text{，} \\
+  P^{\mathrm{II}} &= \frac{(Q^{\mathrm{II}})^2 - \frac{1}{4}E}{P^{\mathrm{I}}}\text{，} \\
+  P^{\mathrm{III}} &= \frac{(Q^{\mathrm{III}})^2 - \frac{1}{4}E}{P^{\mathrm{II}}}\text{，等。}
+\end{align*}
+
+既已如此求出数 $\mu, \mu^{\mathrm{I}}, \mu^{\mathrm{II}}$ 等，便可得连分数（第 $26$ 条）：
+\[
+  a = \mu + \cfrac{1}{\mu^{\mathrm{I}} + \cfrac{1}{\mu^{\mathrm{II}} + \cdots}}\text{；}
+\]
+而为了求出代数式 $Ap^2 + Bpq + Cq^2$ 的最小值，只需计算出数 $p^0, p^{\mathrm{I}}, p^{\mathrm{II}}, p^{\mathrm{III}}$ 等以及 $q^0, q^{\mathrm{I}}, q^{\mathrm{II}}, q^{\mathrm{III}}$ 等（第 $25$ 条），再依次将它们代入 $p$ 与 $q$ 加以试算即可。不过，我们甚至还可以省去这一步运算，因为不难看出，诸量 $P^0, P^{\mathrm{I}}, P^{\mathrm{II}}$ 等恰恰就是依次令 $p = p^0, p^{\mathrm{I}}, p^{\mathrm{II}}$ 等与 $q = q^0, q^{\mathrm{I}}, q^{\mathrm{II}}$ 等时该代数式的值。因此，只需察看与数列 $\mu, \mu^{\mathrm{I}}, \mu^{\mathrm{II}}$ 等同时算出的数列 $P^0, P^{\mathrm{I}}, P^{\mathrm{II}}$ 等之中哪一项最小，它便是所求的最小值；随后再由前文所引用的公式求出相应的 $p$ 与 $q$ 之值即可。
+
+\lagrangepar{34} 现在我断言：只要把数列 $P^{0}, P^{\mathrm{I}}, P^{\mathrm{II}}, \dots$ 不断延续下去，就必然会遇到两个相邻且符号相反的项，而且自此之后，所有后续各项也必然两两具有相反的符号。这是因为（由前一条）我们有
+\[
+  P^{0} = A(p^{0} - aq^{0})(p^{0} - bq^{0})\text{，}\qquad
+  P^{\mathrm{I}} = A(p^{\mathrm{I}} - aq^{\mathrm{I}})(p^{\mathrm{I}} - bq^{\mathrm{I}})\text{，等；}
+\]
+然而，根据问题一中所证明的结论，诸量 $p^{0} - aq^{0}, p^{\mathrm{I}} - aq^{\mathrm{I}}, p^{\mathrm{II}} - aq^{\mathrm{II}}, \dots$ 必然正负交替，并且不断减小。由此可见：第一，如果 $b$ 是一个负量，那么诸量 $p^{0} - bq^{0}, p^{\mathrm{I}} - bq^{\mathrm{I}}, \dots$ 将全都是正的，从而诸数 $P^{0}, P^{\mathrm{I}}, P^{\mathrm{II}}, \dots$ 全都正负交替；第二，如果 $b$ 是一个正量，由于诸量 $p^{\mathrm{I}} - aq^{\mathrm{I}}, p^{\mathrm{II}} - aq^{\mathrm{II}}, \dots$ 以及更有甚者诸量 $\frac{p^{\mathrm{I}}}{q^{\mathrm{I}}} - a, \frac{p^{\mathrm{II}}}{q^{\mathrm{II}}} - a, \dots$ 构成一个无穷递减数列，我们必然会到达后一数列中的某一项，例如 $\frac{p^{\mathrm{III}}}{q^{\mathrm{III}}} - a$，它（不计符号）将小于 $a - b$，于是其后的所有项 $\frac{p^{\mathrm{IV}}}{q^{\mathrm{IV}}} - a, \frac{p^{\mathrm{V}}}{q^{\mathrm{V}}} - a, \dots$ 也都将如此；这样一来，所有量 $a - b + \frac{p^{\mathrm{III}}}{q^{\mathrm{III}}} - a, a - b + \frac{p^{\mathrm{IV}}}{q^{\mathrm{IV}}} - a, \dots$ 就必然与量 $a - b$ 具有相同的符号；从而诸量 $\frac{p^{\mathrm{III}}}{q^{\mathrm{III}}} - b, \frac{p^{\mathrm{IV}}}{q^{\mathrm{IV}}} - b, \dots$ 以及诸量 $p^{\mathrm{III}} - bq^{\mathrm{III}}, p^{\mathrm{IV}} - bq^{\mathrm{IV}}, \dots$ 直至无穷都将具有相同的符号；因此，诸数 $P^{\mathrm{III}}, P^{\mathrm{IV}}, \dots$ 全都正负交替。
+
+今一般地假定，在数列 $P^{\mathrm{I}}, P^{\mathrm{II}}, P^{\mathrm{III}}, \dots$ 中我们已经到达了符号交替的项，且设 $P^{\lambda}$ 为其中的第一项，使得所有项 $P^{\lambda}, P^{\lambda+1}, P^{\lambda+2}, \dots$ 直至无穷皆正负交替；我断言，这些项之中没有任何一项会大于 $\frac{1}{4}E$\webernote{在 $1774$ 年原版中，此处以及下文各处的 $E$ 均漏掉了系数 $\frac{1}{4}$。}。因为假如例如 $P^{\mathrm{III}}, P^{\mathrm{IV}}, P^{\mathrm{V}}, \dots$ 全都正负交替，显然它们两两的乘积 $P^{\mathrm{III}}P^{\mathrm{IV}}, P^{\mathrm{IV}}P^{\mathrm{V}}, \dots$ 必然全为负数；但是（由前一条）我们有
+\[
+  (Q^{\mathrm{IV}})^{2} - P^{\mathrm{III}}P^{\mathrm{IV}} = \frac{1}{4}E\text{，}\qquad
+  (Q^{\mathrm{V}})^{2} - P^{\mathrm{IV}}P^{\mathrm{V}} = \frac{1}{4}E\text{，等，}
+\]
+因此正数 $-P^{\mathrm{III}}P^{\mathrm{IV}}, -P^{\mathrm{IV}}P^{\mathrm{V}}, \dots$ 全都小于 $\frac{1}{4}E$，或者至少不大于 $\frac{1}{4}E$；又因为诸数 $P^{\mathrm{I}}, P^{\mathrm{II}}, P^{\mathrm{III}}, \dots$ 按其性质全都是整数，所以诸数 $P^{\mathrm{III}}, P^{\mathrm{IV}}, \dots$ 以及一般地诸数 $P^{\lambda}, P^{\lambda+1}, \dots$（不计其符号）绝不可能超过数 $\frac{1}{4}E$。
+
+由此还推知，各项 $Q^{\mathrm{IV}}, Q^{\mathrm{V}}, \dots$ 以及一般地 $Q^{\lambda+1}, Q^{\lambda+2}, \dots$ 也绝不可能大于 $\frac{1}{2}\sqrt{E}$。
+
+由此不难得出结论：两个数列 $P^{\lambda}, P^{\lambda+1}, P^{\lambda+2}, \dots$ 与 $Q^{\lambda+1}, Q^{\lambda+2}, \dots$ 尽管延拓至无穷，也只能由有限多个互不相同的项组成；因为对于前一个数列，其项只可能是直到 $\frac{1}{4}E$ 为止的自然数取正或取负，而对于后一个数列，其项只可能是直到 $\frac{1}{2}\sqrt{E}$ 为止的自然数连同中间分数 $\frac{1}{2}, \frac{3}{2}, \frac{5}{2}, \dots$ 同样取正或取负；事实上，由前一条的公式显而易见，当 $B$ 为偶数时，诸数 $Q^{\mathrm{I}}, Q^{\mathrm{II}}, Q^{\mathrm{III}}, \dots$ 恒为整数，而当 $B$ 为奇数时，它们各自都含有分数 $\frac{1}{2}$。
+
+因此，在延续两个数列 $P^{\mathrm{I}}, P^{\mathrm{II}}, P^{\mathrm{III}}, \dots$ 与 $Q^{\mathrm{I}}, Q^{\mathrm{II}}, Q^{\mathrm{III}}, \dots$ 的过程中，必然会出现两个对应项（例如 $P^{\pi}$ 与 $Q^{\pi}$）在经过某一段间隔的项数之后再次同时出现，并且这段间隔的项数总可以假定为偶数。因为，由于两个数列各自所含不同项的个数都是有限的，从而它们不同组合的个数也是有限的，相同的两项 $P^{\pi}$ 与 $Q^{\pi}$ 必将同时出现无穷多次；由此显然可见，即便这两项总是间隔奇数个项重新出现，我们也只需隔一次考察一次它们的重现，那么所有的间隔就全都由偶数个项组成了。
+
+于是，若以 $2\varrho$ 表示中间间隔的项数，便有
+\[
+  P^{\pi+2\varrho} = P^{\pi} \qquad\text{且}\qquad Q^{\pi+2\varrho} = Q^{\pi}\text{，}
+\]
+届时所有项 $P^{\pi}, P^{\pi+1}, P^{\pi+2}, \dots$，$Q^{\pi}, Q^{\pi+1}, Q^{\pi+2}, \dots$ 以及 $\mu^{\pi}, \mu^{\pi+1}, \mu^{\pi+2}, \dots$ 也都将每隔 $2\varrho$ 项重新出现。这是因为，从前一条所给出用以确定诸数 $\mu^{\mathrm{I}}, \mu^{\mathrm{II}}, \mu^{\mathrm{III}}, \dots$、$Q^{\mathrm{I}}, Q^{\mathrm{II}}, Q^{\mathrm{III}}, \dots$ 与 $P^{\mathrm{I}}, P^{\mathrm{II}}, P^{\mathrm{III}}, \dots$ 的公式很容易看出，一旦有
+\[
+  P^{\pi+2\varrho} = P^{\pi} \qquad\text{且}\qquad Q^{\pi+2\varrho} = Q^{\pi}\text{，}
+\]
+就必有 $\mu^{\pi+2\varrho} = \mu^{\pi}$，继而有
+\[
+  Q^{\pi+2\varrho+1} = Q^{\pi+1} \qquad\text{且}\qquad P^{\pi+2\varrho+1} = P^{\pi+1}\text{；}
+\]
+从而也有 $\mu^{\pi+2\varrho+1} = \mu^{\pi+1}$\transnote{法文原版及《欧拉全集》此处均误印作 $\mu^{\pi+2\varrho+1} = \mu^{\pi+2\varrho}$，依上文递推关系显然应为 $\mu^{\pi+2\varrho+1} = \mu^{\pi+1}$。}，如此依此类推。
+
+因此，若 $\Pi$ 为任何等于或大于 $\pi$ 的数，而 $m$ 表示任意正整数，则一般地有
+\[
+  P^{\Pi+2m\varrho} = P^{\Pi}\text{，}\qquad
+  Q^{\Pi+2m\varrho} = Q^{\Pi}\text{，}\qquad
+  \mu^{\Pi+2m\varrho} = \mu^{\Pi}\text{；}
+\]
+这样一来，只要知道了这三个数列各自的前 $\pi + 2\varrho$ 项，也就知道了其后的全部各项，因为它们无非就是那最后 $2\varrho$ 项按同一顺序无穷重复而已。
+
+综上所述，为了求出
+\[
+  P = Ap^{2} + Bpq + Cq^{2}
+\]
+的最小值，只需把数列 $P^{0}, P^{\mathrm{I}}, P^{\mathrm{II}}, \dots$ 与 $Q^{0}, Q^{\mathrm{I}}, Q^{\mathrm{II}}, \dots$ 延拓到出现两个对应项（例如 $P^{\pi}$ 与 $Q^{\pi}$）在经过偶数个中间项之后再次同时出现为止，亦即满足
+\[
+  P^{\pi+2\varrho} = P^{\pi} \qquad\text{且}\qquad Q^{\pi+2\varrho} = Q^{\pi}\text{；}
+\]
+此时，数列 $P^{0}, P^{\mathrm{I}}, P^{\mathrm{II}}, \dots, P^{\pi+2\varrho}$ 中的最小项便是所求的最小值。
+
+\lagrangepar{35} \textbf{推论一。}如果数列 $P^{0}, P^{\mathrm{I}}, P^{\mathrm{II}}, \dots, P^{\pi+2\varrho}$ 中的最小项不出现在项 $P^{\pi}$ 之前，那么这一项就将在无穷延拓的同一数列中重现无穷多次；因而届时将会有无穷多组对应于最小值的 $p$ 与 $q$ 之值，它们全都可以借助第 $25$ 条的公式求得，只需如上文所述，在项 $\mu^{\pi+2\varrho}$ 之后反复重复相同的项 $\mu^{\pi+1}, \mu^{\pi+2}, \dots$ 来延续数列 $\mu^{\mathrm{I}}, \mu^{\mathrm{II}}, \mu^{\mathrm{III}}, \dots$ 即可。
+
+在这种情形下，也可以求得表示所有这些 $p$ 与 $q$ 之值的一般公式；不过，为此所须采用之方法的详尽阐述会将我们引得太远；眼下，我们就这一课题仅满足于请读者参阅前文已引用过的《柏林科学院院刊》，$1768$ 年，第 $123$ 页及以下各页\webernote{参见前文第 $9$ 条注（《欧拉全集》第一辑第 $1$ 卷第 $514$ 页）：《拉格朗日全集》（\textit{Œuvres de Lagrange}），J.-A. 塞雷（J.-A. Serret）编，第 $2$ 卷，第 $538$ 页及第 $581$ 页。}，读者可在那里找到一套关于周期连分数的全新一般理论。
+
+\lagrangepar{36} \textbf{推论二。}我们在第 $34$ 条中已经证明，延续数列 $P^{\mathrm{I}}, P^{\mathrm{II}}, P^{\mathrm{III}}, \dots$ 必然会遇到相邻且符号相反的项。今假定例如 $P^{\mathrm{III}}$ 与 $P^{\mathrm{IV}}$ 是具有这一性质的最初两项，那么两个量 $p^{\mathrm{III}} - bq^{\mathrm{III}}$ 与 $p^{\mathrm{IV}} - bq^{\mathrm{IV}}$ 必然具有相同的符号，因为两个量 $p^{\mathrm{III}} - aq^{\mathrm{III}}$ 与 $p^{\mathrm{IV}} - aq^{\mathrm{IV}}$ 按其性质具有相反的符号。现在，将 $p^{\mathrm{V}}, p^{\mathrm{VI}}, \dots$ 与 $q^{\mathrm{V}}, q^{\mathrm{VI}}, \dots$ 之值（第 $25$ 条）代入诸量 $p^{\mathrm{V}} - bq^{\mathrm{V}}, p^{\mathrm{VI}} - bq^{\mathrm{VI}}, \dots$，便得
+\begin{align*}
+  p^{\mathrm{V}} - bq^{\mathrm{V}} &= \mu^{\mathrm{IV}}(p^{\mathrm{IV}} - bq^{\mathrm{IV}}) + p^{\mathrm{III}} - bq^{\mathrm{III}}\text{，} \\
+  p^{\mathrm{VI}} - bq^{\mathrm{VI}} &= \mu^{\mathrm{V}}(p^{\mathrm{V}} - bq^{\mathrm{V}}) + p^{\mathrm{IV}} - bq^{\mathrm{IV}}\text{，等。}
+\end{align*}
+由此，因为 $\mu^{\mathrm{IV}}, \mu^{\mathrm{V}}, \dots$ 皆为正数，显然所有量 $p^{\mathrm{V}} - bq^{\mathrm{V}}, p^{\mathrm{VI}} - bq^{\mathrm{VI}}, \dots$ 直至无穷都将与量 $p^{\mathrm{III}} - bq^{\mathrm{III}}$ 及 $p^{\mathrm{IV}} - bq^{\mathrm{IV}}$ 具有相同的符号；因此，所有项 $P^{\mathrm{III}}, P^{\mathrm{IV}}, P^{\mathrm{V}}, \dots$ 直至无穷都将交替带有正号与负号。
+
+接着，由前述诸方程可得
+\begin{align*}
+  \mu^{\mathrm{IV}} &= \frac{p^{\mathrm{V}} - bq^{\mathrm{V}}}{p^{\mathrm{IV}} - bq^{\mathrm{IV}}} - \frac{p^{\mathrm{III}} - bq^{\mathrm{III}}}{p^{\mathrm{IV}} - bq^{\mathrm{IV}}}\text{，} \\
+  \mu^{\mathrm{V}} &= \frac{p^{\mathrm{VI}} - bq^{\mathrm{VI}}}{p^{\mathrm{V}} - bq^{\mathrm{V}}} - \frac{p^{\mathrm{IV}} - bq^{\mathrm{IV}}}{p^{\mathrm{V}} - bq^{\mathrm{V}}}\text{，} \\
+  \mu^{\mathrm{VI}} &= \frac{p^{\mathrm{VII}} - bq^{\mathrm{VII}}}{p^{\mathrm{VI}} - bq^{\mathrm{VI}}} - \frac{p^{\mathrm{V}} - bq^{\mathrm{V}}}{p^{\mathrm{VI}} - bq^{\mathrm{VI}}}\text{，等，}
+\end{align*}
+其中的诸量 $\frac{p^{\mathrm{III}} - bq^{\mathrm{III}}}{p^{\mathrm{IV}} - bq^{\mathrm{IV}}}, \frac{p^{\mathrm{IV}} - bq^{\mathrm{IV}}}{p^{\mathrm{V}} - bq^{\mathrm{V}}}, \dots$ 全都是正的。
+
+于是，既然诸数 $\mu^{\mathrm{IV}}, \mu^{\mathrm{V}}, \mu^{\mathrm{VI}}, \dots$（由假设）皆须为正整数，量 $\frac{p^{\mathrm{V}} - bq^{\mathrm{V}}}{p^{\mathrm{IV}} - bq^{\mathrm{IV}}}$ 就必然为正且 $> 1$，诸量 $\frac{p^{\mathrm{VI}} - bq^{\mathrm{VI}}}{p^{\mathrm{V}} - bq^{\mathrm{V}}}, \frac{p^{\mathrm{VII}} - bq^{\mathrm{VII}}}{p^{\mathrm{VI}} - bq^{\mathrm{VI}}}, \dots$ 亦然；从而诸量 $\frac{p^{\mathrm{IV}} - bq^{\mathrm{IV}}}{p^{\mathrm{V}} - bq^{\mathrm{V}}}, \frac{p^{\mathrm{V}} - bq^{\mathrm{V}}}{p^{\mathrm{VI}} - bq^{\mathrm{VI}}}, \dots$ 都将是正的且小于单位 $1$；因此，诸数 $\mu^{\mathrm{V}}, \mu^{\mathrm{VI}}, \dots$ 只可能是紧邻小于 $\frac{p^{\mathrm{VI}} - bq^{\mathrm{VI}}}{p^{\mathrm{V}} - bq^{\mathrm{V}}}, \frac{p^{\mathrm{VII}} - bq^{\mathrm{VII}}}{p^{\mathrm{VI}} - bq^{\mathrm{VI}}}, \dots$ 之值的整数；至于数 $\mu^{\mathrm{IV}}$，只要 $\frac{p^{\mathrm{III}} - bq^{\mathrm{III}}}{p^{\mathrm{IV}} - bq^{\mathrm{IV}}} < 1$，它也就同样等于紧邻小于 $\frac{p^{\mathrm{V}} - bq^{\mathrm{V}}}{p^{\mathrm{IV}} - bq^{\mathrm{IV}}}$ 之值的整数。于是我们有
+\begin{align*}
+  \mu^{\mathrm{IV}} &< \frac{p^{\mathrm{V}} - bq^{\mathrm{V}}}{p^{\mathrm{IV}} - bq^{\mathrm{IV}}}\text{，}\qquad \text{若 }\frac{p^{\mathrm{III}} - bq^{\mathrm{III}}}{p^{\mathrm{IV}} - bq^{\mathrm{IV}}} < 1\text{，} \\
+  \mu^{\mathrm{V}} &< \frac{p^{\mathrm{VI}} - bq^{\mathrm{VI}}}{p^{\mathrm{V}} - bq^{\mathrm{V}}}\text{，} \\
+  \mu^{\mathrm{VI}} &< \frac{p^{\mathrm{VII}} - bq^{\mathrm{VII}}}{p^{\mathrm{VI}} - bq^{\mathrm{VI}}}\text{，等，}
+\end{align*}
+其中置于诸数 $\mu^{\mathrm{IV}}, \mu^{\mathrm{V}}, \mu^{\mathrm{VI}}, \dots$ 之后的记号 $<$ 与前文一样，表示紧邻于该记号后面的量之下的整数。
+
+然而，通过与第 $33$ 条相仿的化简，很容易将诸量 $\frac{p^{\mathrm{V}} - bq^{\mathrm{V}}}{p^{\mathrm{IV}} - bq^{\mathrm{IV}}}, \frac{p^{\mathrm{VI}} - bq^{\mathrm{VI}}}{p^{\mathrm{V}} - bq^{\mathrm{V}}}, \dots$ 化作
+\[
+  \frac{Q^{\mathrm{V}} + \frac{1}{2}\sqrt{E}}{P^{\mathrm{IV}}}\text{，}\qquad
+  \frac{Q^{\mathrm{VI}} - \frac{1}{2}\sqrt{E}}{P^{\mathrm{V}}}\text{，等；}
+\]
+此外，条件 $\frac{p^{\mathrm{III}} - bq^{\mathrm{III}}}{p^{\mathrm{IV}} - bq^{\mathrm{IV}}} < 1$ 可以化归为
+\[
+  \frac{-P^{\mathrm{III}}}{P^{\mathrm{IV}}} < \frac{aq^{\mathrm{III}} - p^{\mathrm{III}}}{p^{\mathrm{IV}} - aq^{\mathrm{IV}}}\text{；}
+\]
+由于 $\frac{aq^{\mathrm{III}} - p^{\mathrm{III}}}{p^{\mathrm{IV}} - aq^{\mathrm{IV}}} > 1$，只要有 $\frac{-P^{\mathrm{III}}}{P^{\mathrm{IV}}} \le 1$，这一条件就必定成立；因而可得
+\begin{align*}
+  \mu^{\mathrm{IV}} &< \frac{Q^{\mathrm{V}} + \frac{1}{2}\sqrt{E}}{P^{\mathrm{IV}}}\text{，}\qquad \text{若 }\frac{-P^{\mathrm{III}}}{P^{\mathrm{IV}}} \le 1\text{，} \\
+  \mu^{\mathrm{V}} &< \frac{Q^{\mathrm{VI}} - \frac{1}{2}\sqrt{E}}{P^{\mathrm{V}}}\text{，} \\
+  \mu^{\mathrm{VI}} &< \frac{Q^{\mathrm{VII}} + \frac{1}{2}\sqrt{E}}{P^{\mathrm{VI}}}\text{，等。}
+\end{align*}
+
+将这些公式与第 $33$ 条中含有数列 $P^{\mathrm{I}}, P^{\mathrm{II}}, P^{\mathrm{III}}, \dots$ 及 $Q^{\mathrm{I}}, Q^{\mathrm{II}}, Q^{\mathrm{III}}, \dots$ 递推规律的公式结合起来，便不难看出：假如在这两个数列中已知序号大于 $3$ 的两个对应项，就可以逆推上溯到前面的项，直至 $P^{\mathrm{IV}}$ 与 $Q^{\mathrm{V}}$，而当条件 $\frac{-P^{\mathrm{III}}}{P^{\mathrm{IV}}} \le 1$ 成立时，甚至可以上溯到项 $P^{\mathrm{III}}$ 与 $Q^{\mathrm{IV}}$；从而所有这些项都将由假定已知的那两项完全唯一地确定。
+
+事实上，例如在已知 $P^{\mathrm{VI}}$ 与 $Q^{\mathrm{VI}}$ 时，首先可通过方程
+\[
+  (Q^{\mathrm{VI}})^{2} - P^{\mathrm{V}}P^{\mathrm{VI}} = \frac{1}{4}E
+\]
+求得 $P^{\mathrm{V}}$；其次，既有 $Q^{\mathrm{VI}}$ 与 $P^{\mathrm{V}}$，便可求出 $\mu^{\mathrm{V}}$ 的值，再借助 $\mu^{\mathrm{V}}$ 由方程
+\[
+  Q^{\mathrm{VI}} = \mu^{\mathrm{V}}P^{\mathrm{V}} + Q^{\mathrm{V}}
+\]
+求得 $Q^{\mathrm{V}}$ 的值；进而由方程
+\[
+  (Q^{\mathrm{V}})^{2} - P^{\mathrm{IV}}P^{\mathrm{V}} = \frac{1}{4}E
+\]
+得出 $P^{\mathrm{IV}}$；如果预先知道 $\frac{-P^{\mathrm{III}}}{P^{\mathrm{IV}}} \le 1$，便还可求得 $\mu^{\mathrm{IV}}$，此后由方程
+\[
+  Q^{\mathrm{V}} = \mu^{\mathrm{IV}}P^{\mathrm{IV}} + Q^{\mathrm{IV}}
+\]
+求得 $Q^{\mathrm{IV}}$，继而再由方程
+\[
+  (Q^{\mathrm{IV}})^{2} - P^{\mathrm{III}}P^{\mathrm{IV}} = \frac{1}{4}E
+\]
+求得 $P^{\mathrm{III}}$。
+
+由此很容易得出如下一般结论：若 $P^{\lambda}$ 与 $P^{\lambda+1}$ 是数列 $P^{\mathrm{I}}, P^{\mathrm{II}}, P^{\mathrm{III}}, \dots$ 中最初出现的相邻异号项，则项 $P^{\lambda+1}$ 及其后的各项必将在经过一定数目的中间项后重新出现；如果还有 $\frac{\pm P^{\lambda}}{P^{\lambda+1}} \le 1$\transnote{此处因 $P^{\lambda}$ 与 $P^{\lambda+1}$ 符号相反，双号 $\pm$ 取使比值为正的负号，即指 $\lvert P^{\lambda} / P^{\lambda+1} \rvert \le 1$，如下文第 $37$ 条之 $\frac{P^{0}}{-P^{\mathrm{I}}} \le 1$ 所示。}，则项 $P^{\lambda}$ 亦是如此。
+
+因为，让我们如第 $34$ 条那样设想，已经求得 $P^{\pi+2\varrho} = P^{\pi}$ 与 $Q^{\pi+2\varrho} = Q^{\pi}$，并且假设 $\pi > \lambda$，即 $\pi = \lambda + \nu$；于是，一方面可以从项 $P^{\pi}$ 逆推上溯到项 $P^{\lambda+1}$ 或 $P^{\lambda}$，另一方面也可以从项 $P^{\pi+2\varrho}$ 逆推上溯到项 $P^{\lambda+2\varrho+1}$ 或 $P^{\lambda+2\varrho}$；既然两边作为出发点的项彼此相等，则由此导出的一切项也将分别相等；因此必有 $P^{\lambda+2\varrho+1} = P^{\lambda+1}$，而当 $\frac{\pm P^{\lambda}}{P^{\lambda+1}} \le 1$ 时甚至有 $P^{\lambda+2\varrho} = P^{\lambda}$。
+
+借此，我们便能够预先判断数列 $P^{0}, P^{\mathrm{I}}, P^{\mathrm{II}}, P^{\mathrm{III}}, \dots$ 中周期的起点，从而也能判断另外两个数列 $Q^{0}, Q^{\mathrm{I}}, Q^{\mathrm{II}}, Q^{\mathrm{III}}, \dots$ 与 $\mu, \mu^{\mathrm{I}}, \mu^{\mathrm{II}}, \mu^{\mathrm{III}}, \dots$ 中周期的起点；至于周期的长度，它取决于数 $E$ 的性质，甚至仅仅取决于这个数的值，倘若不是担心详述会引得太远，我本可对此加以证明。
+
+\lagrangepar{37} \textbf{推论三。}前一推论中刚刚证明的结果，还可以用来证明如下优美的定理：
+
+\textit{形如 $p^{2} - Kq^{2} = 1$（其中 $K$ 为非平方的正整数，$p$ 与 $q$ 为两个未定数）的一切方程，恒可在整数范围内求解。}
+
+事实上，将代数式 $p^{2} - Kq^{2}$ 与一般式 $Ap^{2} + Bpq + Cq^{2}$ 加以比较，即得 $A = 1$，$B = 0$，$C = -K$；因此（由第 $33$ 条）有
+\[
+  E = B^{2} - 4AC = 4K \qquad\text{及}\qquad \frac{1}{2}\sqrt{E} = \sqrt{K}\text{。}
+\]
+由此得 $P^{0} = 1$，$Q^{0} = 0$；故 $\mu < \sqrt{K}$，$Q^{\mathrm{I}} = \mu$，且 $P^{\mathrm{I}} = \mu^{2} - K$。由此可见：第一，$P^{\mathrm{I}}$ 为负数，从而与 $P^{0}$ 符号相反；第二，$-P^{\mathrm{I}} \ge 1$，因为 $K$ 与 $\mu$ 都是整数，故有 $\frac{P^{0}}{-P^{\mathrm{I}}} \le 1$；因此（由前一条）便有 $\lambda = 0$ 且 $P^{2\varrho} = P^{0} = 1$。这样一来，只要将数列 $P^{0}, P^{\mathrm{I}}, P^{\mathrm{II}}, \dots$ 延续下去，项 $P^{0} = 1$ 就必然会在经过一定间隔的项数之后重新出现；因此，总能求出无穷多组使代数式 $p^{2} - Kq^{2}$ 等于单位 $1$ 的 $p$ 与 $q$ 之值。
+
+\lagrangepar{38} \textbf{推论四。}我们还可以证明下面这一定理：
+
+\textit{若方程 $p^{2} - Kq^{2} = \pm H$（其中假定 $K$ 为非平方的正数，$H$ 为小于 $\sqrt{K}$ 的正数）在整数范围内有解，则数 $p$ 与 $q$ 必然使得 $\frac{p}{q}$ 是收敛于 $\sqrt{K}$ 之值的主渐近分数之一。}
+
+先假定取上号，使得
+\[
+  p^{2} - Kq^{2} = H\text{；}
+\]
+于是便有
+\[
+  p - q\sqrt{K} = \frac{H}{p + q\sqrt{K}} \qquad\text{及}\qquad
+  \frac{p}{q} - \sqrt{K} = \frac{H}{q^{2}\bigl(\frac{p}{q} + \sqrt{K}\bigr)}\text{；}
+\]
+今求两个分别小于 $p$ 与 $q$ 的正整数 $r$ 与 $s$，使之满足 $ps - qr = 1$（正如第 $23$ 条所证明的那样，这总是可以办到的），则有 $\frac{p}{q} - \frac{r}{s} = \frac{1}{qs}$；用前式减去此式，便得
+\[
+  \frac{r}{s} - \sqrt{K} = \frac{H}{q^{2}\bigl(\frac{p}{q} + \sqrt{K}\bigr)} - \frac{1}{qs}\text{；}
+\]
+从而有
+\begin{align*}
+  p - q\sqrt{K} &= \frac{H}{q\bigl(\frac{p}{q} + \sqrt{K}\bigr)}\text{，} \\
+  r - s\sqrt{K} &= \frac{1}{q}\left(\frac{sH}{q\bigl(\frac{p}{q} + \sqrt{K}\bigr)} - 1\right)\text{。}
+\end{align*}
+
+然而，由于 $\frac{p}{q} > \sqrt{K}$ 且 $H < \sqrt{K}$，显然 $\frac{H}{\frac{p}{q} + \sqrt{K}} < \frac{1}{2}$；因此 $p - q\sqrt{K} < \frac{1}{2q}$；又因为 $s < q$，故更有 $\frac{sH}{q\bigl(\frac{p}{q} + \sqrt{K}\bigr)} < \frac{1}{2}$；这样一来，$r - s\sqrt{K}$ 便是一个负量，而且将其取作正值时必 $> \frac{1}{2q}$，因为 $1 - \frac{sH}{q\bigl(\frac{p}{q} + \sqrt{K}\bigr)} > \frac{1}{2}$。
+
+于是，我们便得到了两个量 $p - q\sqrt{K}$ 与 $r - s\sqrt{K}$，或者令 $a = \sqrt{K}$，即 $p - aq$ 与 $r - as$；它们完全满足我们在第 $24$ 条中所假定的那些条件，从而可以由此得出相同的结论，故证毕（第 $26$ 条）。
+
+若所给方程为
+\[
+  p^{2} - Kq^{2} = -H\text{，}
+\]
+则须求满足 $ps - qr = -1$ 的数 $r$ 与 $s$，此时便有如下两个方程：
+\begin{align*}
+  q\sqrt{K} - p &= \frac{H}{q\bigl(\sqrt{K} + \frac{p}{q}\bigr)}\text{，} \\
+  s\sqrt{K} - r &= \frac{1}{q}\left(\frac{sH}{q\bigl(\sqrt{K} + \frac{p}{q}\bigr)} - 1\right)\text{。}
+\end{align*}
+由于 $H < \sqrt{K}$ 且 $s < q$，显然 $\frac{sH}{q\bigl(\sqrt{K} + \frac{p}{q}\bigr)} < 1$；因此量 $s\sqrt{K} - r$ 为负。现在我断言，将此量取作正值时，它必大于 $q\sqrt{K} - p$；为此必须证明
+\[
+  \frac{1}{q}\left(1 - \frac{sH}{q\bigl(\sqrt{K} + \frac{p}{q}\bigr)}\right) > \frac{H}{q\bigl(\sqrt{K} + \frac{p}{q}\bigr)}\text{，}\qquad\text{亦即}\qquad
+  1 > \frac{H\bigl(1 + \frac{s}{q}\bigr)}{\sqrt{K} + \frac{p}{q}}\text{，}
+\]
+也就是 $\sqrt{K} + \frac{p}{q} > H + \frac{sH}{q}$；但（由假设）$H < \sqrt{K}$，故只需证明 $\frac{p}{q} > \frac{s\sqrt{K}}{q}$，亦即 $p > s\sqrt{K}$；而这一点是显而易见的，因为既然量 $s\sqrt{K} - r$ 为负，就必有 $r > s\sqrt{K}$，又因 $p > r$，故更必有 $p > s\sqrt{K}$。
+
+由此可见，两个量 $p - q\sqrt{K}$ 与 $r - s\sqrt{K}$ 具有相反的符号，并且（不计符号）后者大于前者，恰如前一种情形一样，故同理可证。
+
+因此，每当需要在整数范围内解形如
+\[
+  p^{2} - Kq^{2} = \pm H
+\]
+（其中 $H < \sqrt{K}$）的方程时，只需令 $A = 1$、$B = 0$ 与 $C = -K$，并按照第 $33$ 条的同一算法进行计算；如果在数列 $P^{0}, P^{\mathrm{I}}, P^{\mathrm{II}}, P^{\mathrm{III}}, \dots, P^{\pi+2\varrho}$ 中遇到某一项等于 $\pm H$，便得到了所求的解；否则便可确信，所给方程在整数范围内绝对不存在任何解。
+
+\lagrangepar{39} \textbf{附注。}我们在第 $33$ 条中仅考察了方程 $Ax^2 + Bx + C = 0$ 的一个根，并假定此根为正；若该方程的两个根皆为正数，则须依次将两者分别取作 $a$，并对两个根施以相同的运算。然而，若两个根中有一个为负或两者皆为负，则只需改变 $B$ 的符号即可先将负根化为正根，继而照前文方法运算；但随后必须给 $p$ 与 $q$ 的值取相反的符号，也就是说，一个取正，另一个取负（第 $29$ 条）。
+
+因此，一般而言，应当赋予 $B$ 的值以双重符号 $\pm$，对 $\sqrt{E}$ 亦然；亦即令 $Q^0 = \pm\frac{1}{2}B$\transnote{原著此处及第 $40$ 条正文中分别误印为 $Q^0 = \mp\frac{1}{2}B$ 与 $Q^0 = -\frac{1}{2}B$；由第 $33$ 条的定义 $Q^0 = \frac{1}{2}B$ 及 $\mu < (-Q^0 + \frac{1}{2}\sqrt{E})/P^0$ 可知，当以 $\pm B$ 代换 $B$ 时，应有 $Q^0 = \pm\frac{1}{2}B$，从而 $-Q^0 = \mp\frac{1}{2}B$；下文第 $40$ 条的实际演算中当 $B = -118$ 时所取的也正是 $Q^0 = \frac{1}{2}B = -59$。}，并以 $\pm\sqrt{E}$ 代换 $\sqrt{E}$，且须适当选取这些符号，使得根
+\[
+  a = \frac{\mp\frac{1}{2}B \pm \frac{1}{2}\sqrt{E}}{A}
+\]
+成为正数，这总能以两种不同的方式办到。$B$ 所取的上方符号表示原方程的一个正根，此时 $p$ 与 $q$ 两者须取相同的符号；反之，$B$ 所取的下方符号表示原方程的一个负根，此时 $p$ 与 $q$ 的值须取相反的符号。
+
+\lagrangepar{40} \textbf{例。}试求应当给 $p$ 与 $q$ 取何整数，方能使量
+\[
+  9p^2 - 118pq + 378q^2
+\]
+变得尽可能小。
+
+将此量与问题三的一般公式相比较，可得 $A = 9$，$B = -118$，$C = 378$，故 $B^2 - 4AC = 316$；由此可见，本例属于第 $33$ 条所讨论的情形。于是令 $E = 316$ 及 $\frac{1}{2}\sqrt{E} = \sqrt{79}$。在此首先注意到 $\sqrt{79} > 8$ 且 $< 9$；因而在那些只需确定近似整数值的公式中，可直接以数 $8$ 或 $9$ 代替根式 $\sqrt{79}$，视该根式是与同一公式中的其他数相加还是相减而定。
+
+现在同时赋予 $B$ 与 $\sqrt{E}$ 以双重符号 $\pm$，然后适当选取这些符号，使得
+\[
+  a = \frac{\pm 59 \pm \sqrt{79}}{9}
+\]
+成为正量（第 $39$ 条）；由此可见，对于数 $59$ 必须始终取上方符号，而对于根式 $\sqrt{79}$ 则既可取上方符号，亦可取下方符号。因此，始终令 $Q^0 = \frac{1}{2}B$，而 $\sqrt{E}$ 则可依次取正号与负号。
+
+第一，设 $\frac{1}{2}\sqrt{E} = \sqrt{79}$ 取正号，依照第 $33$ 条作如下演算\transnote{以下各式中如 $\mu < \frac{59 + \sqrt{79}}{9} = 7$ 沿用原著自第 $25$ 条以来的简写惯例，意指紧邻于该分数下方的最大整数等于 $7$，余皆仿此。}：
+\begin{align*}
+  Q^0 &= -59\text{，} & P^0 &= 9\text{，} & \mu &< \frac{59 + \sqrt{79}}{9} = 7\text{，} \\
+  Q^{\mathrm{I}} &= 9 \cdot 7 - 59 = 4\text{，} & P^{\mathrm{I}} &= \frac{16 - 79}{9} = -7\text{，} & \mu^{\mathrm{I}} &< \frac{-4 - \sqrt{79}}{-7} = 1\text{，} \\
+  Q^{\mathrm{II}} &= -7 \cdot 1 + 4 = -3\text{，} & P^{\mathrm{II}} &= \frac{9 - 79}{-7} = 10\text{，} & \mu^{\mathrm{II}} &< \frac{3 + \sqrt{79}}{10} = 1\text{，} \\
+  Q^{\mathrm{III}} &= 10 \cdot 1 - 3 = 7\text{，} & P^{\mathrm{III}} &= \frac{49 - 79}{10} = -3\text{，} & \mu^{\mathrm{III}} &< \frac{-7 - \sqrt{79}}{-3} = 5\text{，} \\
+  Q^{\mathrm{IV}} &= -3 \cdot 5 + 7 = -8\text{，} & P^{\mathrm{IV}} &= \frac{64 - 79}{-3} = 5\text{，} & \mu^{\mathrm{IV}} &< \frac{8 + \sqrt{79}}{5} = 3\text{，} \\
+  Q^{\mathrm{V}} &= 5 \cdot 3 - 8 = 7\text{，} & P^{\mathrm{V}} &= \frac{49 - 79}{5} = -6\text{，} & \mu^{\mathrm{V}} &< \frac{-7 - \sqrt{79}}{-6} = 2\text{，} \\
+  Q^{\mathrm{VI}} &= -6 \cdot 2 + 7 = -5\text{，} & P^{\mathrm{VI}} &= \frac{25 - 79}{-6} = 9\text{，} & \mu^{\mathrm{VI}} &< \frac{5 + \sqrt{79}}{9} = 1\text{，} \\
+  Q^{\mathrm{VII}} &= 9 \cdot 1 - 5 = 4\text{，} & P^{\mathrm{VII}} &= \frac{16 - 79}{9} = -7\text{，} & \mu^{\mathrm{VII}} &< \frac{-4 - \sqrt{79}}{-7} = 1\text{，} \\
+  &\quad \text{等，} & &\quad \text{等，} & &\quad \text{等。}
+\end{align*}
+
+我在此停步，因为可以看出 $Q^{\mathrm{VII}} = Q^{\mathrm{I}}$ 且 $P^{\mathrm{VII}} = P^{\mathrm{I}}$，并且两个序号 $1$ 与 $7$ 之差为偶数；由此推知，此后各项皆将与前面各项相同；因而便有 $Q^{\mathrm{VII}} = 4$，$Q^{\mathrm{VIII}} = -3$，$Q^{\mathrm{IX}} = 7$ 等，$P^{\mathrm{VII}} = -7$，$P^{\mathrm{VIII}} = 10$ 等；故只要愿意，只需不断重复这些相同的项，即可将上述数列无限延续下去。
+
+第二，现在取根式 $\sqrt{79}$ 带负号，演算如下：
+\begin{align*}
+  Q^0 &= -59\text{，} & P^0 &= 9\text{，} & \mu &< \frac{59 - \sqrt{79}}{9} = 5\text{，} \\
+  Q^{\mathrm{I}} &= 9 \cdot 5 - 59 = -14\text{，} & P^{\mathrm{I}} &= \frac{196 - 79}{9} = 13\text{，} & \mu^{\mathrm{I}} &< \frac{14 + \sqrt{79}}{13} = 1\text{，} \\
+  Q^{\mathrm{II}} &= 13 \cdot 1 - 14 = -1\text{，} & P^{\mathrm{II}} &= \frac{1 - 79}{13} = -6\text{，} & \mu^{\mathrm{II}} &< \frac{1 - \sqrt{79}}{-6} = 1\text{，} \\
+  Q^{\mathrm{III}} &= -6 \cdot 1 - 1 = -7\text{，} & P^{\mathrm{III}} &= \frac{49 - 79}{-6} = 5\text{，} & \mu^{\mathrm{III}} &< \frac{7 + \sqrt{79}}{5} = 3\text{，} \\
+  Q^{\mathrm{IV}} &= 5 \cdot 3 - 7 = 8\text{，} & P^{\mathrm{IV}} &= \frac{64 - 79}{5} = -3\text{，} & \mu^{\mathrm{IV}} &< \frac{-8 - \sqrt{79}}{-3} = 5\text{，} \\
+  Q^{\mathrm{V}} &= -3 \cdot 5 + 8 = -7\text{，} & P^{\mathrm{V}} &= \frac{49 - 79}{-3} = 10\text{，} & \mu^{\mathrm{V}} &< \frac{7 + \sqrt{79}}{10} = 1\text{，} \\
+  Q^{\mathrm{VI}} &= 10 \cdot 1 - 7 = 3\text{，} & P^{\mathrm{VI}} &= \frac{9 - 79}{10} = -7\text{，} & \mu^{\mathrm{VI}} &< \frac{-3 - \sqrt{79}}{-7} = 1\text{，} \\
+  Q^{\mathrm{VII}} &= -7 \cdot 1 + 3 = -4\text{，} & P^{\mathrm{VII}} &= \frac{16 - 79}{-7} = 9\text{，} & \mu^{\mathrm{VII}} &< \frac{4 + \sqrt{79}}{9} = 1\text{，} \\
+  Q^{\mathrm{VIII}} &= 9 \cdot 1 - 4 = 5\text{，} & P^{\mathrm{VIII}} &= \frac{25 - 79}{9} = -6\text{，} & \mu^{\mathrm{VIII}} &< \frac{-5 - \sqrt{79}}{-6} = 2\text{，} \\
+  Q^{\mathrm{IX}} &= -6 \cdot 2 + 5 = -7\text{，} & P^{\mathrm{IX}} &= \frac{49 - 79}{-6} = 5\text{，} & \mu^{\mathrm{IX}} &< \frac{7 + \sqrt{79}}{5} = 3\text{，} \\
+  &\quad \text{等，} & &\quad \text{等，} & &\quad \text{等。}
+\end{align*}
+
+至此即可停步，因为已经求得 $Q^{\mathrm{IX}} = Q^{\mathrm{III}}$ 且 $P^{\mathrm{IX}} = P^{\mathrm{III}}$，并且序号 $9$ 与 $3$ 之差为偶数；若继续推进这些数列，便只会反复出现已经求得的那些项。
+
+现在，若考察上述两种情形下所求得的各项 $P^0, P^{\mathrm{I}}, P^{\mathrm{II}}, P^{\mathrm{III}}$ 等之值，便会看到其中（不计符号）最小的一项等于 $-3$；在第一种情形下，这一项是 $P^{\mathrm{III}}$，与之对应的是值 $p^{\mathrm{III}}$ 与 $q^{\mathrm{III}}$；在第二种情形下，这一项是 $P^{\mathrm{IV}}$，与之对应的是值 $p^{\mathrm{IV}}$ 与 $q^{\mathrm{IV}}$。
+
+由此可知，所给的量所能取到的最小值为 $-3$；欲求与之相应的 $p$ 与 $q$ 之值，在第一种情形下取数 $\mu, \mu^{\mathrm{I}}, \mu^{\mathrm{II}}$，即 $7, 1, 1$，并由此构成\emph{主}渐近分数 $\frac{7}{1}, \frac{8}{1}, \frac{15}{2}$；于是第三个分数便是 $\frac{p^{\mathrm{III}}}{q^{\mathrm{III}}}$，从而有 $p^{\mathrm{III}} = 15$ 且 $q^{\mathrm{III}} = 2$；也就是说，所求之值为 $p = 15$ 与 $q = 2$。在第二种情形下取数 $\mu, \mu^{\mathrm{I}}, \mu^{\mathrm{II}}, \mu^{\mathrm{III}}$，即 $5, 1, 1, 3$，它们给出分数 $\frac{5}{1}, \frac{6}{1}, \frac{11}{2}, \frac{39}{7}$；从而有 $p^{\mathrm{IV}} = 39$ 且 $q^{\mathrm{IV}} = 7$；故 $p = 39$ 与 $q = 7$。
+
+刚才为最小值情形求得的 $p$ 与 $q$ 之值，本身也是尽可能小的；不过只要愿意，还可以依次求得其他更大的值；因为显然同一个项 $-3$ 每隔六项就会再度出现一次；于是，在第一种情形下有 $P^{\mathrm{III}} = -3$，$P^{\mathrm{IX}} = -3$，$P^{\mathrm{XV}} = -3$ 等，而在第二种情形下有 $P^{\mathrm{IV}} = -3$，$P^{\mathrm{X}} = -3$，$P^{\mathrm{XVI}} = -3$ 等。因此，在第一种情形下，满足条件的 $p$ 与 $q$ 之值为 $p^{\mathrm{III}}, q^{\mathrm{III}}$；$p^{\mathrm{IX}}, q^{\mathrm{IX}}$；$p^{\mathrm{XV}}, q^{\mathrm{XV}}$ 等；在第二种情形下则为 $p^{\mathrm{IV}}, q^{\mathrm{IV}}$；$p^{\mathrm{X}}, q^{\mathrm{X}}$；$p^{\mathrm{XVI}}, q^{\mathrm{XVI}}$ 等。然而，在第一种情形下，$\mu, \mu^{\mathrm{I}}, \mu^{\mathrm{II}}$ 等的值为 $7,\allowbreak 1,\allowbreak 1,\allowbreak 5,\allowbreak 3,\allowbreak 2,\allowbreak 1,\allowbreak 1,\allowbreak 1,\allowbreak 5,\allowbreak 3,\allowbreak 2,\allowbreak 1,\allowbreak 1,\allowbreak 1,\allowbreak 5,\allowbreak 3,\allowbreak \dots$ 直至无穷，因为 $\mu^{\mathrm{VII}} = \mu^{\mathrm{I}}$，$\mu^{\mathrm{VIII}} = \mu^{\mathrm{II}}$ 等；因此只需按照第 $20$ 条的方法构成如下分数：
+\[
+  \begin{array}{ccccccccccc}
+    7, & 1, & 1, & 5, & 3, & 2, & 1, & 1, & 1, & 5, & \\[0.6ex]
+    \dfrac{7}{1}, & \dfrac{8}{1}, & \dfrac{15}{2}, & \dfrac{83}{11}, & \dfrac{264}{35}, & \dfrac{611}{81}, & \dfrac{875}{116}, & \dfrac{1486}{197}, & \dfrac{2361}{313}, & \dfrac{13291}{1762}, & \text{等，}
+  \end{array}
+\]
+于是可取第三个、第九个等分数的分子作为 $p$，取相应的分母作为 $q$；故得 $p = 15, q = 2$，或 $p = 2361, q = 313$，依此类推。
+
+在第二种情形下，$\mu, \mu^{\mathrm{I}}, \mu^{\mathrm{II}}$ 等的值将为 $5,\allowbreak 1,\allowbreak 1,\allowbreak 3,\allowbreak 5,\allowbreak 1,\allowbreak 1,\allowbreak 1,\allowbreak 2,\allowbreak 3,\allowbreak 5,\allowbreak 1,\allowbreak 1,\allowbreak 1,\allowbreak 2,\allowbreak \dots$，因为 $\mu^{\mathrm{IX}} = \mu^{\mathrm{III}}$，$\mu^{\mathrm{X}} = \mu^{\mathrm{IV}}$ 等。于是构成如下分数：
+\[
+  \begin{array}{cccccccccccc}
+    5, & 1, & 1, & 3, & 5, & 1, & 1, & 1, & 2, & 3, & 5, & \\[0.6ex]
+    \dfrac{5}{1}, & \dfrac{6}{1}, & \dfrac{11}{2}, & \dfrac{39}{7}, & \dfrac{206}{37}, & \dfrac{245}{44}, & \dfrac{451}{81}, & \dfrac{696}{125}, & \dfrac{1843}{331}, & \dfrac{6225}{1118}, & \dfrac{32968}{5921}, & \text{等，}
+  \end{array}
+\]
+而第四个、第十个等分数将给出 $p$ 与 $q$ 之值，即 $p = 39, q = 7$，或 $p = 6225, q = 1118$，依此类推。
+
+用这种方法，便能按次序求出使所给代数式等于 $-3$（亦即它所能取到的最小值）的一切 $p$ 与 $q$ 之值。人们甚至还可以得到一个囊括所有这些 $p$ 与 $q$ 之值的一般公式；若有兴趣探究，可用我们在别处阐述过、并于上文提及的方法求出它（第 $35$ 条）。
+
+我们方才求得所给之量的最小值为 $-3$，因而是一个负数；然而人们也可能提出，要寻找同一量所能取到的最小正值。此时只需检查上述两种情形下的数列 $P^0, P^{\mathrm{I}}, P^{\mathrm{II}}, P^{\mathrm{III}}$ 等，便可见两种情形下最小的正项皆为 $5$；并且由于在第一种情形下等于 $5$ 的是 $P^{\mathrm{IV}}$，在第二种情形下是 $P^{\mathrm{III}}$，故使所给之量取到最小正值的 $p$ 与 $q$ 之值，在第一种情形下为 $p^{\mathrm{IV}}, q^{\mathrm{IV}}$，或 $p^{\mathrm{X}}, q^{\mathrm{X}}$ 等，而在第二种情形下为 $p^{\mathrm{III}}, q^{\mathrm{III}}$，或 $p^{\mathrm{IX}}, q^{\mathrm{IX}}$ 等；从而由上面的分数可得：$p = 83, q = 11$，或 $p = 13291, q = 1762$ 等；以及 $p = 11, q = 2$，或 $p = 1843, q = 331$ 等。
+
+此外，切莫忘记注意到：在上述两种情形下求得的数 $\mu, \mu^{\mathrm{I}}, \mu^{\mathrm{II}}$ 等，无非就是表示方程
+\[
+  9x^2 - 118x + 378 = 0
+\]
+之两根的连分数的各项。因此，这两个根便是
+\begin{gather*}
+  7 + \cfrac{1}{1 + \cfrac{1}{1 + \cfrac{1}{5 + \cfrac{1}{3 + \cdots}}}}\text{，} \\[0.6em]
+  5 + \cfrac{1}{1 + \cfrac{1}{1 + \cfrac{1}{3 + \cfrac{1}{5 + \cdots}}}}\text{，}
+\end{gather*}
+这两个表达式只要简单重复相同的数即可无限延续下去。
+
+由此便可以看出，应当如何将任意二次方程的根化为连分数。
+
+\lagrangepar{41} \textbf{释注。}欧拉先生在《圣彼得堡科学院新评注》第 $11$ 卷\webernote{依埃内斯特伦（Eneström）目录为第 $323$ 号论文：《论一种新算法在佩尔问题求解中的应用》（\textit{De usu novi algorithmi in problemate Pelliano solvendo}），载《圣彼得堡科学院新评注》（\textit{Novi comment. acad. sc. Petrop.}）第 $11$ 卷（$1765$ 年），$1767$ 年出版，第 $28$—$66$ 页；收入《欧拉全集》（\textit{Leonhardi Euleri Opera omnia}）第一辑第 $2$ 卷。}中，给出了一个与前述方法类似（尽管是由略微不同的原理推出的）用于将任意非平方整数的平方根化为连分数的方法，并附有一张数表，其中算出了直至 $120$\transnote{欧拉原论文中的附表确计算至 $120$，但拉格朗日《增补》各版（包括 $1774$ 年法文初版、$1898$ 年奥斯特瓦尔德丛书德译本及 $1911$ 年《欧拉全集》本）正文虽称“直至 $120$”，实际所刊数表均仅列至 $\sqrt{99}$ 为止；兹依底本如实照录。}的所有非平方自然数的连分数。由于此表在多种场合下皆有裨益，尤其在求解二次不定问题时用处极大（如下文第七节所将见到的那样），我们相信将其呈献于此必能令读者欣喜；应当注意，对应于每一个根数均有两列整数：上行是数 $P^0, -P^{\mathrm{I}}, P^{\mathrm{II}}, -P^{\mathrm{III}}$ 等，下行则是数 $\mu, \mu^{\mathrm{I}}, \mu^{\mathrm{II}}, \mu^{\mathrm{III}}$ 等。
+
+{\small
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.06}
+\begin{longtable}{r@{\hspace{1em}}*{18}{>{$}r<{$}}}
+  \toprule
+  \multicolumn{1}{c@{\hspace{1em}}}{根式} & \multicolumn{18}{l}{上行：$P^0,\,-P^{\mathrm{I}},\,P^{\mathrm{II}},\,-P^{\mathrm{III}},\,\dots$；下行：$\mu,\,\mu^{\mathrm{I}},\,\mu^{\mathrm{II}},\,\mu^{\mathrm{III}},\,\dots$} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \multicolumn{1}{c@{\hspace{1em}}}{根式} & \multicolumn{18}{l}{（续表）上行：$P^0,\,-P^{\mathrm{I}},\,P^{\mathrm{II}},\,-P^{\mathrm{III}},\,\dots$；下行：$\mu,\,\mu^{\mathrm{I}},\,\mu^{\mathrm{II}},\,\mu^{\mathrm{III}},\,\dots$} \\
+  \midrule
+  \endhead
+  \multicolumn{19}{r}{\footnotesize\kaishu（下页续）} \\
+  \endfoot
+  \bottomrule
+  \endlastfoot
+  \multirow{2}{*}{$\sqrt{2}$} & 1 & 1 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 1 & 2 & 2 & 2 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{3}$} & 1 & 2 & 1 & 2 & 1 & 2 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 1 & 1 & 2 & 1 & 2 & 1 & 2 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{5}$} & 1 & 1 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 2 & 4 & 4 & 4 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{6}$} & 1 & 2 & 1 & 2 & 1 & 2 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 2 & 2 & 4 & 2 & 4 & 2 & 4 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{7}$} & 1 & 3 & 2 & 3 & 1 & 3 & 2 & 3 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\*
+   & 2 & 1 & 1 & 1 & 4 & 1 & 1 & 1 & 4 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{8}$} & 1 & 4 & 1 & 4 & 1 & 4 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 2 & 1 & 4 & 1 & 4 & 1 & 4 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{10}$} & 1 & 1 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 3 & 6 & 6 & 6 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{11}$} & 1 & 2 & 1 & 2 & 1 & 2 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 3 & 3 & 6 & 3 & 6 & 3 & 6 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{12}$} & 1 & 3 & 1 & 3 & 1 & 3 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 3 & 2 & 6 & 2 & 6 & 2 & 6 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{13}$} & 1 & 4 & 3 & 3 & 4 & 1 & 4 & 3 & 3 & 4 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  \\*
+   & 3 & 1 & 1 & 1 & 1 & 6 & 1 & 1 & 1 & 1 & 6 & \multicolumn{1}{l}{等} &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{14}$} & 1 & 5 & 2 & 5 & 1 & 5 & 2 & 5 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\*
+   & 3 & 1 & 2 & 1 & 6 & 1 & 2 & 1 & 6 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{15}$} & 1 & 6 & 1 & 6 & 1 & 6 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 3 & 1 & 6 & 1 & 6 & 1 & 6 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{17}$} & 1 & 1 & 1 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 4 & 8 & 8 & 8 & 8 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{18}$} & 1 & 2 & 1 & 2 & 1 & 2 & 1 & 2 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\*
+   & 4 & 4 & 8 & 4 & 8 & 4 & 8 & 4 & 8 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{19}$} & 1 & 3 & 5 & 2 & 5 & 3 & 1 & 3 & 5 & 2 & 5 & 3 & 1 & \multicolumn{1}{l}{等} &  &  &  &  \\*
+   & 4 & 2 & 1 & 3 & 1 & 2 & 8 & 2 & 1 & 3 & 1 & 2 & 8 & \multicolumn{1}{l}{等} &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{20}$} & 1 & 4 & 1 & 4 & 1 & 4 & 1 & 4 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\*
+   & 4 & 2 & 8 & 2 & 8 & 2 & 8 & 2 & 8 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{21}$} & 1 & 5 & 4 & 3 & 4 & 5 & 1 & 5 & 4 & 3 & 4 & 5 & 1 & \multicolumn{1}{l}{等} &  &  &  &  \\*
+   & 4 & 1 & 1 & 2 & 1 & 1 & 8 & 1 & 1 & 2 & 1 & 1 & 8 & \multicolumn{1}{l}{等} &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{22}$} & 1 & 6 & 3 & 2 & 3 & 6 & 1 & 6 & 3 & 2 & 3 & 6 & 1 & \multicolumn{1}{l}{等} &  &  &  &  \\*
+   & 4 & 1 & 2 & 4 & 2 & 1 & 8 & 1 & 2 & 4 & 2 & 1 & 8 & \multicolumn{1}{l}{等} &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{23}$} & 1 & 7 & 2 & 7 & 1 & 7 & 2 & 7 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\*
+   & 4 & 1 & 3 & 1 & 8 & 1 & 3 & 1 & 8 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{24}$} & 1 & 8 & 1 & 8 & 1 & 8 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 4 & 1 & 8 & 1 & 8 & 1 & 8 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{26}$} & 1 & 1 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 5 & 10 & 10 & 10 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{27}$} & 1 & 2 & 1 & 2 & 1 & 2 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 5 & 5 & 10 & 5 & 10 & 5 & 10 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{28}$} & 1 & 3 & 4 & 3 & 1 & 3 & 4 & 3 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\*
+   & 5 & 3 & 2 & 3 & 10 & 3 & 2 & 3 & 10 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{29}$} & 1 & 4 & 5 & 5 & 4 & 1 & 4 & 5 & 5 & 4 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  \\*
+   & 5 & 2 & 1 & 1 & 2 & 10 & 2 & 1 & 1 & 2 & 10 & \multicolumn{1}{l}{等} &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{30}$} & 1 & 5 & 1 & 5 & 1 & 5 & 1 & 5 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\*
+   & 5 & 2 & 10 & 2 & 10 & 2 & 10 & 2 & 10 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{31}$} & 1 & 6 & 5 & 3 & 2 & 3 & 5 & 6 & 1 & 6 & 5 & \multicolumn{1}{l}{等} &  &  &  &  &  &  \\*
+   & 5 & 1 & 1 & 3 & 5 & 3 & 1 & 1 & 10 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{32}$} & 1 & 7 & 4 & 7 & 1 & 7 & 4 & 7 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\*
+   & 5 & 1 & 1 & 1 & 10 & 1 & 1 & 1 & 10 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{33}$} & 1 & 8 & 3 & 8 & 1 & 8 & 3 & 8 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\*
+   & 5 & 1 & 2 & 1 & 10 & 1 & 2 & 1 & 10 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{34}$} & 1 & 9 & 2 & 9 & 1 & 9 & 2 & 9 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\*
+   & 5 & 1 & 4 & 1 & 10 & 1 & 4 & 1 & 10 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{35}$} & 1 & 10 & 1 & 10 & 1 & 10 & 1 & 10 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  \\*
+   & 5 & 1 & 10 & 1 & 10 & 1 & 10 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{37}$} & 1 & 1 & 1 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 6 & 12 & 12 & 12 & 12 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{38}$} & 1 & 2 & 1 & 2 & 1 & 2 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 6 & 6 & 12 & 6 & 12 & 6 & 12 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{39}$} & 1 & 3 & 1 & 3 & 1 & 3 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 6 & 4 & 12 & 4 & 12 & 4 & 12 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{40}$} & 1 & 4 & 1 & 4 & 1 & 4 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 6 & 3 & 12 & 3 & 12 & 3 & 12 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{41}$} & 1 & 5 & 5 & 1 & 5 & 5 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 6 & 2 & 2 & 12 & 2 & 2 & 12 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{42}$} & 1 & 6 & 1 & 6 & 1 & 6 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 6 & 2 & 12 & 2 & 12 & 2 & 12 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{43}$} & 1 & 7 & 6 & 3 & 9 & 2 & 9 & 3 & 6 & 7 & 1 & 7 & 6 & \multicolumn{1}{l}{等} &  &  &  &  \\*
+   & 6 & 1 & 1 & 3 & 1 & 5 & 1 & 3 & 1 & 1 & 12 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{44}$} & 1 & 8 & 5 & 7 & 4 & 7 & 5 & 8 & 1 & 8 & 5 & \multicolumn{1}{l}{等} &  &  &  &  &  &  \\*
+   & 6 & 1 & 1 & 1 & 2 & 1 & 1 & 1 & 12 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{45}$} & 1 & 9 & 4 & 5 & 4 & 9 & 1 & 9 & 4 & 5 & 4 & 9 & 1 & 9 & 4 & \multicolumn{1}{l}{等} &  &  \\*
+   & 6 & 1 & 2 & 2 & 2 & 1 & 12 & 1 & 2 & 2 & 2 & 1 & 12 & 1 & 2 & \multicolumn{1}{l}{等} &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{46}$} & 1 & 10 & 3 & 7 & 6 & 5 & 2 & 5 & 6 & 7 & 3 & 10 & 1 & 10 & 3 & \multicolumn{1}{l}{等} &  &  \\*
+   & 6 & 1 & 3 & 1 & 1 & 2 & 6 & 2 & 1 & 1 & 3 & 1 & 12 & 1 & 3 & \multicolumn{1}{l}{等} &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{47}$} & 1 & 11 & 2 & 11 & 1 & 11 & 2 & 11 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\*
+   & 6 & 1 & 5 & 1 & 12 & 1 & 5 & 1 & 12 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{48}$} & 1 & 12 & 1 & 12 & 1 & 12 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 6 & 1 & 12 & 1 & 12 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{50}$} & 1 & 1 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 7 & 14 & 14 & 14 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{51}$} & 1 & 2 & 1 & 2 & 1 & 2 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 7 & 7 & 14 & 7 & 14 & 7 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{52}$} & 1 & 3 & 9 & 4 & 9 & 3 & 1 & 3 & 9 & 4 & 9 & 3 & 1 & 3 & \multicolumn{1}{l}{等} &  &  &  \\*
+   & 7 & 4 & 1 & 2 & 1 & 4 & 14 & 4 & 1 & 2 & 1 & 4 & 14 & 4 & \multicolumn{1}{l}{等} &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{53}$} & 1 & 4 & 7 & 7 & 4 & 1 & 4 & 7 & 7 & 4 & 1 & 4 & 7 & \multicolumn{1}{l}{等} &  &  &  &  \\*
+   & 7 & 3 & 1 & 1 & 3 & 14 & 3 & 1 & 1 & 3 & 14 & 3 & 1 & \multicolumn{1}{l}{等} &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{54}$} & 1 & 5 & 9 & 2 & 9 & 5 & 1 & 5 & 9 & 2 & 9 & 5 & 1 & 5 & \multicolumn{1}{l}{等} &  &  &  \\*
+   & 7 & 2 & 1 & 6 & 1 & 2 & 14 & 2 & 1 & 6 & 1 & 2 & 14 & 2 & \multicolumn{1}{l}{等} &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{55}$} & 1 & 6 & 5 & 6 & 1 & 6 & 5 & 6 & 1 & 6 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  \\*
+   & 7 & 2 & 2 & 2 & 14 & 2 & 2 & 2 & 14 & 2 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{56}$} & 1 & 7 & 1 & 7 & 1 & 7 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 7 & 2 & 14 & 2 & 14 & 2 & 14 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{57}$} & 1 & 8 & 7 & 3 & 7 & 8 & 1 & 8 & 7 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\*
+   & 7 & 1 & 1 & 4 & 1 & 1 & 14 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{58}$} & 1 & 9 & 6 & 7 & 7 & 6 & 9 & 1 & 9 & 6 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  \\*
+   & 7 & 1 & 1 & 1 & 1 & 1 & 1 & 14 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{59}$} & 1 & 10 & 5 & 2 & 5 & 10 & 1 & 10 & 5 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\*
+   & 7 & 1 & 2 & 7 & 2 & 1 & 14 & 1 & 2 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{60}$} & 1 & 11 & 4 & 11 & 1 & 11 & 4 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 7 & 1 & 2 & 1 & 14 & 1 & 2 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{61}$} & 1 & 12 & 3 & 4 & 9 & 5 & 5 & 9 & 4 & 3 & 12 & 1 & 12 & 3 & \multicolumn{1}{l}{等} &  &  &  \\*
+   & 7 & 1 & 4 & 3 & 1 & 2 & 2 & 1 & 3 & 4 & 1 & 14 & 1 & 4 & \multicolumn{1}{l}{等} &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{62}$} & 1 & 13 & 2 & 13 & 1 & 13 & 2 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 7 & 1 & 6 & 1 & 14 & 1 & 6 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{63}$} & 1 & 14 & 1 & 14 & 1 & 14 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 7 & 1 & 14 & 1 & 14 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{65}$} & 1 & 1 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 8 & 16 & 16 & 16 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{66}$} & 1 & 2 & 1 & 2 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 8 & 8 & 16 & 8 & 16 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{67}$} & 1 & 3 & 6 & 7 & 9 & 2 & 9 & 7 & 6 & 3 & 1 & 3 & 6 & \multicolumn{1}{l}{等} &  &  &  &  \\*
+   & 8 & 5 & 2 & 1 & 1 & 7 & 1 & 1 & 2 & 5 & 16 & 5 & 2 & \multicolumn{1}{l}{等} &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{68}$} & 1 & 4 & 1 & 4 & 1 & 4 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 8 & 4 & 16 & 4 & 16 & 4 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{69}$} & 1 & 5 & 4 & 11 & 3 & 11 & 4 & 5 & 1 & 5 & 4 & \multicolumn{1}{l}{等} &  &  &  &  &  &  \\*
+   & 8 & 3 & 3 & 1 & 4 & 1 & 3 & 3 & 16 & 3 & 3 & \multicolumn{1}{l}{等} &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{70}$} & 1 & 6 & 9 & 5 & 9 & 6 & 1 & 6 & 9 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\*
+   & 8 & 2 & 1 & 2 & 1 & 2 & 16 & 2 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{71}$} & 1 & 7 & 5 & 11 & 2 & 11 & 5 & 7 & 1 & 7 & 5 & \multicolumn{1}{l}{等} &  &  &  &  &  &  \\*
+   & 8 & 2 & 2 & 1 & 7 & 1 & 2 & 2 & 16 & 2 & 2 & \multicolumn{1}{l}{等} &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{72}$} & 1 & 8 & 1 & 8 & 1 & 8 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 8 & 2 & 16 & 2 & 16 & 2 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{73}$} & 1 & 9 & 8 & 3 & 3 & 8 & 9 & 1 & 9 & 8 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  \\*
+   & 8 & 1 & 1 & 5 & 5 & 1 & 1 & 16 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{74}$} & 1 & 10 & 7 & 7 & 10 & 1 & 10 & 7 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  \\*
+   & 8 & 1 & 1 & 1 & 1 & 16 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{75}$} & 1 & 11 & 6 & 11 & 1 & 11 & 6 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 8 & 1 & 1 & 1 & 16 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{76}$} & 1 & 12 & 5 & 8 & 9 & 3 & 4 & 3 & 9 & 8 & 5 & 12 & 1 & 12 & 5 & \multicolumn{1}{l}{等} &  &  \\*
+   & 8 & 1 & 2 & 1 & 1 & 5 & 4 & 5 & 1 & 1 & 2 & 1 & 16 & 1 & 2 & \multicolumn{1}{l}{等} &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{77}$} & 1 & 13 & 4 & 7 & 4 & 13 & 1 & 13 & 4 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\*
+   & 8 & 1 & 3 & 2 & 3 & 1 & 16 & 1 & 3 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{78}$} & 1 & 14 & 3 & 14 & 1 & 14 & 3 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 8 & 1 & 4 & 1 & 16 & 1 & 4 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{79}$} & 1 & 15 & 2 & 15 & 1 & 15 & 2 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\*
+   & 8 & 1 & 7 & 1 & 16 & 1 & 7 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{80}$} & 1 & 16 & 1 & 16 & 1 & 16 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 8 & 1 & 16 & 1 & 16 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{82}$} & 1 & 1 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 9 & 18 & 18 & 18 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{83}$} & 1 & 2 & 1 & 2 & 1 & 2 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 9 & 9 & 18 & 9 & 18 & 9 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{84}$} & 1 & 3 & 1 & 3 & 1 & 3 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 9 & 6 & 18 & 6 & 18 & 6 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{85}$} & 1 & 4 & 9 & 9 & 4 & 1 & 4 & 9 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  \\*
+   & 9 & 4 & 1 & 1 & 4 & 18 & 4 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{86}$} & 1 & 5 & 10 & 7 & 11 & 2 & 11 & 7 & 10 & 5 & 1 & 5 & 10 & \multicolumn{1}{l}{等} &  &  &  &  \\*
+   & 9 & 3 & 1 & 1 & 1 & 8 & 1 & 1 & 1 & 3 & 18 & 3 & 1 & \multicolumn{1}{l}{等} &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{87}$} & 1 & 6 & 1 & 6 & 1 & 6 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 9 & 3 & 18 & 3 & 18 & 3 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{88}$} & 1 & 7 & 9 & 8 & 9 & 7 & 1 & 7 & 9 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\*
+   & 9 & 2 & 1 & 1 & 1 & 2 & 18 & 2 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{89}$} & 1 & 8 & 5 & 5 & 8 & 1 & 8 & 5 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  \\*
+   & 9 & 2 & 3 & 3 & 2 & 18 & 2 & 3 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{90}$} & 1 & 9 & 1 & 9 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 9 & 2 & 18 & 2 & 18 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{91}$} & 1 & 10 & 9 & 3 & 14 & 3 & 9 & 10 & 1 & 10 & 9 & \multicolumn{1}{l}{等} &  &  &  &  &  &  \\*
+   & 9 & 1 & 1 & 5 & 1 & 5 & 1 & 1 & 18 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{92}$} & 1 & 11 & 8 & 7 & 4 & 7 & 8 & 11 & 1 & 11 & 8 & \multicolumn{1}{l}{等} &  &  &  &  &  &  \\*
+   & 9 & 1 & 1 & 2 & 4 & 2 & 1 & 1 & 18 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{93}$} & 1 & 12 & 7 & 11 & 4 & 3 & 4 & 11 & 7 & 12 & 1 & 12 & 7 & \multicolumn{1}{l}{等} &  &  &  &  \\*
+   & 9 & 1 & 1 & 1 & 4 & 6 & 4 & 1 & 1 & 1 & 18 & 1 & 1 & \multicolumn{1}{l}{等} &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{94}$} & 1 & 13 & 6 & 5 & 9 & 10 & 3 & 15 & 2 & 15 & 3 & 10 & 9 & 5 & 6 & 13 & 1 & \multicolumn{1}{l}{等} \\*
+   & 9 & 1 & 2 & 3 & 1 & 1 & 5 & 1 & 8 & 1 & 5 & 1 & 1 & 3 & 2 & 1 & 18 & \multicolumn{1}{l}{等} \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{95}$} & 1 & 14 & 5 & 14 & 1 & 14 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 9 & 1 & 2 & 1 & 18 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{96}$} & 1 & 15 & 4 & 15 & 1 & 15 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 9 & 1 & 3 & 1 & 18 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{97}$} & 1 & 16 & 3 & 11 & 8 & 9 & 9 & 8 & 11 & 3 & 16 & 1 & 16 & \multicolumn{1}{l}{等} &  &  &  &  \\*
+   & 9 & 1 & 5 & 1 & 1 & 1 & 1 & 1 & 1 & 5 & 1 & 18 & 1 & \multicolumn{1}{l}{等} &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{98}$} & 1 & 17 & 2 & 17 & 1 & 17 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 9 & 1 & 8 & 1 & 18 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  \\
+  \specialrule{0.25pt}{1.5pt}{1.5pt}
+  \multirow{2}{*}{$\sqrt{99}$} & 1 & 18 & 1 & 18 & 1 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  \\*
+   & 9 & 1 & 18 & 1 & 18 & \multicolumn{1}{l}{等} &  &  &  &  &  &  &  &  &  &  &  &  \\
+\end{longtable}
+}
+
+因此，举例来说，便有
+\begin{gather*}
+  \sqrt{2} = 1 + \cfrac{1}{2 + \cfrac{1}{2 + \cdots}}\text{，} \\[0.6em]
+  \sqrt{3} = 1 + \cfrac{1}{1 + \cfrac{1}{2 + \cdots}}\text{，}
+\end{gather*}
+其余皆仿此。
+
+并且，若由上述每一个连分数构成渐近分数 $\frac{p^0}{q^0}, \frac{p^{\mathrm{I}}}{q^{\mathrm{I}}}, \frac{p^{\mathrm{II}}}{q^{\mathrm{II}}}, \frac{p^{\mathrm{III}}}{q^{\mathrm{III}}}$ 等，便有
+\[
+  (p^0)^2 - 2(q^0)^2 = 1\text{，}\qquad
+  (p^{\mathrm{I}})^2 - 2(q^{\mathrm{I}})^2 = -1\text{，}\qquad
+  (p^{\mathrm{II}})^2 - 2(q^{\mathrm{II}})^2 = 1\text{，等，}
+\]
+同样亦有\transnote{原著（$1774$ 年法文版及《欧拉全集》第 $573$ 页）下一行中第二式误印为 $(p^{\mathrm{I}})^2 - 3(q^{\mathrm{I}})^2 = -1$；对照前表 $\sqrt{3}$ 所对应的上行数列 $P^0, -P^{\mathrm{I}}, P^{\mathrm{II}}, \dots$ 为 $1, 2, 1, \dots$，且第一个渐近分数为 $\frac{p^{\mathrm{I}}}{q^{\mathrm{I}}} = \frac{1}{1}$，故应为 $1^2 - 3 \times 1^2 = -2$（实际上 $p^2 - 3q^2 = -1$ 无整数解），兹予径正。}
+\[
+  (p^0)^2 - 3(q^0)^2 = 1\text{，}\qquad
+  (p^{\mathrm{I}})^2 - 3(q^{\mathrm{I}})^2 = -2\text{，}\qquad
+  (p^{\mathrm{II}})^2 - 3(q^{\mathrm{II}})^2 = 1\text{，等，}
+\]
+其余皆依此类推。
