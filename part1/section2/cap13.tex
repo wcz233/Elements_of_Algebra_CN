@@ -1,0 +1,125 @@
+\section{用无穷级数展开负幂}
+
+\eulerpar{370} 前文已经指出，$\frac{1}{a}$ 可以表示为 $a^{-1}$；因此，$\frac{1}{a + b}$ 也可以表示为 $(a + b)^{-1}$，也就是说，分数 $\frac{1}{a + b}$ 可以看作 $a + b$ 的一个幂，其指数为 $-1$。由此，前文所求得的 $(a + b)^n$ 的级数也可以推广到这一情形。
+
+\eulerpar{371} 既然 $\frac{1}{a + b}$ 与 $(a + b)^{-1}$ 相等，便可在前文所求得的公式中令 $n = -1$。于是，首先对于系数可得：
+\[
+  \frac{n}{1} = -1,\quad \frac{n - 1}{2} = -1,\quad \frac{n - 2}{3} = -1,\quad \frac{n - 3}{4} = -1,\quad \frac{n - 4}{5} = -1\text{ 等；}
+\]
+其次对于 $a$ 的各次幂可得：
+\[
+  a^n = a^{-1} = \frac{1}{a},\quad a^{n - 1} = \frac{1}{a^2},\quad a^{n - 2} = \frac{1}{a^3},\quad a^{n - 3} = \frac{1}{a^4}\text{ 等。}
+\]
+由此我们得到
+\[
+  (a + b)^{-1} = \frac{1}{a + b} = \frac{1}{a} - \frac{b}{a^2} + \frac{b^2}{a^3} - \frac{b^3}{a^4} + \frac{b^4}{a^5} - \frac{b^5}{a^6} + \cdots
+\]
+这正是前文（参见 §\,303）\transnote{《欧拉全集》本此处由编者韦伯在方括号中注作“[§\,300]”，实为小误；通过除法将 $\frac{c}{a + b}$ 展开为 $\frac{c}{a} - \frac{bc}{a^2} + \frac{b^2c}{a^3} - \cdots$（取 $c = 1$ 即得本式）见于本篇第五章 §\,303（另见 §\,302 关于 $\frac{1}{a + 1}$ 的展开）。}已经通过除法求得的那个级数。
+
+\eulerpar{372} 其次，既然 $\frac{1}{(a + b)^2}$ 等于 $(a + b)^{-2}$，那么这个式子同样也可以展开为一个无穷级数。
+
+为此，令 $n = -2$，首先对于系数可得：
+\[
+  \frac{n}{1} = -\frac{2}{1},\quad \frac{n - 1}{2} = -\frac{3}{2},\quad \frac{n - 2}{3} = -\frac{4}{3},\quad \frac{n - 3}{4} = -\frac{5}{4}\text{ 等；}
+\]
+而对于 $a$ 的各次幂可得：
+\[
+  a^n = \frac{1}{a^2},\quad a^{n - 1} = \frac{1}{a^3},\quad a^{n - 2} = \frac{1}{a^4},\quad a^{n - 3} = \frac{1}{a^5}\text{ 等。}
+\]
+由此我们得到
+\[
+  (a + b)^{-2} = \frac{1}{(a + b)^2} = \frac{1}{a^2} - \frac{2}{1}\cdot\frac{b}{a^3} + \frac{2}{1}\cdot\frac{3}{2}\cdot\frac{b^2}{a^4} - \frac{2}{1}\cdot\frac{3}{2}\cdot\frac{4}{3}\cdot\frac{b^3}{a^5} + \frac{2}{1}\cdot\frac{3}{2}\cdot\frac{4}{3}\cdot\frac{5}{4}\cdot\frac{b^4}{a^6} - \cdots
+\]
+然而，
+\[
+  \frac{2}{1} = 2,\quad \frac{2}{1}\cdot\frac{3}{2} = 3,\quad \frac{2}{1}\cdot\frac{3}{2}\cdot\frac{4}{3} = 4,\quad \frac{2}{1}\cdot\frac{3}{2}\cdot\frac{4}{3}\cdot\frac{5}{4} = 5\text{ 等。}
+\]
+因此我们便有
+\[
+  \frac{1}{(a + b)^2} = \frac{1}{a^2} - 2\frac{b}{a^3} + 3\frac{b^2}{a^4} - 4\frac{b^3}{a^5} + 5\frac{b^4}{a^6} - 6\frac{b^5}{a^7} + 7\frac{b^6}{a^8} - \cdots
+\]
+
+\eulerpar{373} 若进一步令 $n = -3$，便得到 $(a + b)^{-3}$（即 $\frac{1}{(a + b)^3}$）的级数。此时，对于系数有：
+\[
+  \frac{n}{1} = -\frac{3}{1},\quad \frac{n - 1}{2} = -\frac{4}{2},\quad \frac{n - 2}{3} = -\frac{5}{3},\quad \frac{n - 3}{4} = -\frac{6}{4}\text{ 等；}
+\]
+而对于 $a$ 的各次幂有：
+\[
+  a^n = \frac{1}{a^3},\quad a^{n - 1} = \frac{1}{a^4},\quad a^{n - 2} = \frac{1}{a^5}\text{ 等。}
+\]
+由此我们得到
+\begin{align*}
+  \frac{1}{(a + b)^3} &= \frac{1}{a^3} - \frac{3}{1}\cdot\frac{b}{a^4} + \frac{3}{1}\cdot\frac{4}{2}\cdot\frac{b^2}{a^5} - \frac{3}{1}\cdot\frac{4}{2}\cdot\frac{5}{3}\cdot\frac{b^3}{a^6} + \frac{3}{1}\cdot\frac{4}{2}\cdot\frac{5}{3}\cdot\frac{6}{4}\cdot\frac{b^4}{a^7} - \cdots \\[0.35em]
+  &= \frac{1}{a^3} - 3\frac{b}{a^4} + 6\frac{b^2}{a^5} - 10\frac{b^3}{a^6} + 15\frac{b^4}{a^7} - 21\frac{b^5}{a^8} + 28\frac{b^6}{a^9} - 36\frac{b^7}{a^{10}} + 45\frac{b^8}{a^{11}} - \cdots
+\end{align*}
+
+让我们再进一步令 $n = -4$，则对于系数有：
+\[
+  \frac{n}{1} = -\frac{4}{1},\quad \frac{n - 1}{2} = -\frac{5}{2},\quad \frac{n - 2}{3} = -\frac{6}{3},\quad \frac{n - 3}{4} = -\frac{7}{4}\text{ 等；}
+\]
+而对于 $a$ 的各次幂有：
+\[
+  a^n = \frac{1}{a^4},\quad a^{n - 1} = \frac{1}{a^5},\quad a^{n - 2} = \frac{1}{a^6},\quad a^{n - 3} = \frac{1}{a^7},\quad a^{n - 4} = \frac{1}{a^8}\text{ 等。}
+\]
+由此求得：
+\begin{align*}
+  \frac{1}{(a + b)^4} &= \frac{1}{a^4} - \frac{4}{1}\cdot\frac{b}{a^5} + \frac{4}{1}\cdot\frac{5}{2}\cdot\frac{b^2}{a^6} - \frac{4}{1}\cdot\frac{5}{2}\cdot\frac{6}{3}\cdot\frac{b^3}{a^7} + \frac{4}{1}\cdot\frac{5}{2}\cdot\frac{6}{3}\cdot\frac{7}{4}\cdot\frac{b^4}{a^8} - \cdots \\[0.35em]
+  &= \frac{1}{a^4} - 4\frac{b}{a^5} + 10\frac{b^2}{a^6} - 20\frac{b^3}{a^7} + 35\frac{b^4}{a^8} - 56\frac{b^5}{a^9} + \cdots
+\end{align*}
+
+\eulerpar{374} 由此我们现在可以确有把握地推论，对于任意一个这类负幂，一般地恒有：
+\[
+  \frac{1}{(a + b)^m} = \frac{1}{a^m} - \frac{m}{1}\cdot\frac{b}{a^{m + 1}} + \frac{m}{1}\cdot\frac{m + 1}{2}\cdot\frac{b^2}{a^{m + 2}} - \frac{m}{1}\cdot\frac{m + 1}{2}\cdot\frac{m + 2}{3}\cdot\frac{b^3}{a^{m + 3}} + \cdots
+\]
+借由这一公式，便可以将一切这类分数化为无穷级数；其中甚至还可以为 $m$ 取分数，借以表示无理代数式。
+
+\eulerpar{375} 为了进一步阐明这一点，我们再补充说明如下：既然我们已经求得
+\[
+  \frac{1}{a + b} = \frac{1}{a} - \frac{b}{a^2} + \frac{b^2}{a^3} - \frac{b^3}{a^4} + \frac{b^4}{a^5} - \frac{b^5}{a^6} + \cdots
+\]
+那么我们来将这个级数乘以 $a + b$，因为相乘之后必定会得出数 $1$。这一乘法竖式排列如下：
+\[
+  \renewcommand{\arraystretch}{1.6}
+  \begin{array}{c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}l}
+    \dfrac{1}{a} & - & \dfrac{b}{a^2} & + & \dfrac{b^2}{a^3} & - & \dfrac{b^3}{a^4} & + & \dfrac{b^4}{a^5} & - & \dfrac{b^5}{a^6} & + & \cdots \\[0.3em]
+    \multicolumn{13}{l}{a + b} \\
+    \hline
+    \rule{0pt}{1.8em} 1 & - & \dfrac{b}{a} & + & \dfrac{b^2}{a^2} & - & \dfrac{b^3}{a^3} & + & \dfrac{b^4}{a^4} & - & \dfrac{b^5}{a^5} & + & \cdots \\[0.4em]
+    & + & \dfrac{b}{a} & - & \dfrac{b^2}{a^2} & + & \dfrac{b^3}{a^3} & - & \dfrac{b^4}{a^4} & + & \dfrac{b^5}{a^5} & - & \cdots \\[0.4em]
+    \hline
+    \multicolumn{13}{l}{\text{乘积为}\; 1\text{，这正是必然应当得出的结果。}}
+  \end{array}
+\]
+
+\eulerpar{376} 其次，既然我们已经求得
+\[
+  \frac{1}{(a + b)^2} = \frac{1}{a^2} - \frac{2b}{a^3} + \frac{3b^2}{a^4} - \frac{4b^3}{a^5} + \frac{5b^4}{a^6} - \frac{6b^5}{a^7} + \cdots
+\]
+那么若将这个级数乘以 $(a + b)^2$，同样也必定得出 $1$。而 $(a + b)^2 = a^2 + 2ab + b^2$，于是这一乘法竖式排列如下：
+\[
+  \renewcommand{\arraystretch}{1.6}
+  \begin{array}{c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}l}
+    \dfrac{1}{a^2} & - & \dfrac{2b}{a^3} & + & \dfrac{3b^2}{a^4} & - & \dfrac{4b^3}{a^5} & + & \dfrac{5b^4}{a^6} & - & \dfrac{6b^5}{a^7} & + & \cdots \\[0.3em]
+    \multicolumn{13}{l}{a^2 + 2ab + b^2} \\
+    \hline
+    \rule{0pt}{1.8em} 1 & - & \dfrac{2b}{a} & + & \dfrac{3b^2}{a^2} & - & \dfrac{4b^3}{a^3} & + & \dfrac{5b^4}{a^4} & - & \dfrac{6b^5}{a^5} & + & \cdots \\[0.4em]
+    & + & \dfrac{2b}{a} & - & \dfrac{4b^2}{a^2} & + & \dfrac{6b^3}{a^3} & - & \dfrac{8b^4}{a^4} & + & \dfrac{10b^5}{a^5} & - & \cdots \\[0.4em]
+    &   &               & + & \dfrac{b^2}{a^2}  & - & \dfrac{2b^3}{a^3} & + & \dfrac{3b^4}{a^4} & - & \dfrac{4b^5}{a^5} & + & \cdots \\[0.4em]
+    \hline
+    \multicolumn{13}{l}{\text{乘积为}\; 1\text{，这正是事理所必然要求的。}}
+  \end{array}
+\]
+
+\eulerpar{377} 但若将前面为 $\frac{1}{(a + b)^2}$ 所求得的这个级数仅仅乘以 $a + b$，那么所得结果就必定是 $\frac{1}{a + b}$，亦即前文为这个分数所求得的级数 $\frac{1}{a} - \frac{b}{a^2} + \frac{b^2}{a^3} - \frac{b^3}{a^4} + \frac{b^4}{a^5} - \frac{b^5}{a^6} + \cdots$；下面这个乘法竖式也将会印证这一点：
+\[
+  \renewcommand{\arraystretch}{1.6}
+  \begin{array}{c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}c@{\;}l}
+    \dfrac{1}{a^2} & - & \dfrac{2b}{a^3} & + & \dfrac{3b^2}{a^4} & - & \dfrac{4b^3}{a^5} & + & \dfrac{5b^4}{a^6} & - & \cdots \\[0.3em]
+    \multicolumn{11}{l}{a + b} \\
+    \hline
+    \rule{0pt}{1.8em}\dfrac{1}{a} & - & \dfrac{2b}{a^2} & + & \dfrac{3b^2}{a^3} & - & \dfrac{4b^3}{a^4} & + & \dfrac{5b^4}{a^5} & - & \cdots \\[0.4em]
+    & + & \dfrac{b}{a^2} & - & \dfrac{2b^2}{a^3} & + & \dfrac{3b^3}{a^4} & - & \dfrac{4b^4}{a^5} & + & \cdots \\[0.4em]
+    \hline
+    \rule{0pt}{1.8em}\dfrac{1}{a} & - & \dfrac{b}{a^2} & + & \dfrac{b^2}{a^3} & - & \dfrac{b^3}{a^4} & + & \dfrac{b^4}{a^5} & - & \cdots
+  \end{array}
+\]

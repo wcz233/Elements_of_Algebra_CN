@@ -1,0 +1,273 @@
+\section{复合量的乘法}
+
+\eulerpar{270}
+若只需标示出这样的乘法，则将每一个要相乘的式子都用括号括起来，然后彼此紧挨着写在一起，其间既可以不加任何符号，也可以加上一个圆点。
+
+因此，若要将 $a - b + c$ 与 $d - e + f$ 这两个式子相乘，其乘积便可表示为：
+\[
+  (a - b + c) \cdot (d - e + f) \quad\text{或}\quad (a - b + c)(d - e + f)\text{。}
+\]
+
+这种记法非常常用，因为从中可以一眼看出这样的乘积是由哪些因子组成的。
+
+\eulerpar{271}
+但为了说明如何实际施行这样的乘法，首先应当注意：如果像 $a - b + c$ 这样的式子要乘以（例如）$2$，就必须把它的每一项分别乘以 $2$，从而得到
+\[
+  2a - 2b + 2c\text{。}
+\]
+
+这一点对于其他一切数也同样成立。因此，若要将同一个式子乘以 $d$，便得到：
+\[
+  ad - bd + cd\text{。}
+\]
+
+\eulerpar{272}
+这里我们假定了数 $d$ 是正数；但若要乘以一个负数（例如 $-e$），则须遵循前面给出的法则，即两个不同的符号相乘得 $-$，而两个相同的符号相乘得 $+$。因此便得到：
+\[
+  -ae + be - ce\text{。}
+\]
+
+\eulerpar{273}
+现在，为了说明任意一个式子（不论它是简单的还是复合的，记作 $A$）应当如何与一个复合式（例如 $d - e$）相乘，我们先来考察纯粹的数，假定要把 $A$ 乘以 $7 - 3$。这里显然是要取 $A$ 的 $4$ 倍：既然如此，若先取 $A$ 的 $7$ 倍，随后就必须从中减去它的 $3$ 倍。一般而言，当要乘以 $d - e$ 时也是如此：先把式子 $A$ 乘以 $d$，再将其乘以 $e$，然后从前一个乘积中减去后一个乘积，从而得到 $dA - eA$。现在令 $A = a - b$，并要将它乘以 $d - e$，于是得到：
+\[
+  \begin{array}{r@{}l}
+    dA ={} & ad - bd \\
+    eA ={} & ae - be \\
+    \hline
+           & ad - bd - ae + be\text{，}
+  \end{array}
+\]
+这便是所求的乘积。
+
+\eulerpar{274}
+既然我们已经求出了乘积 $(a - b) \cdot (d - e)$，并且确信其正确无误，那么不妨将这个乘法算例写成如下形式，使其更加一目了然：
+\[
+  \begin{array}{l}
+    \;\,a - b \\
+    \;\,d - e \\
+    \hline
+    ad - bd - ae + be\text{，}
+  \end{array}
+\]
+由此可见，上面式子中的每一项都必须与下面式子中的每一项相乘；而且就符号而言，前面给出的法则完全适用，并且如果此前还有人对此存有任何疑虑，那么这里也就再次使它得到了确证。
+
+\eulerpar{275}
+按照这条法则，计算下面这个算例就很容易了：求 $a + b$ 与 $a - b$ 的乘积：
+\[
+  \begin{array}{r@{\quad}l@{}l@{}l}
+    & \multicolumn{3}{@{}l}{\;\,a + b} \\
+    & \multicolumn{3}{@{}l}{\;\,a - b} \\
+    \cline{2-4}
+    & a^2 &{}+ ab & \\
+    &     &{}- ab &{}- b^2 \\
+    \cline{2-4}
+    \text{所得乘积为} & \multicolumn{3}{@{}l}{a^2 - b^2\text{。}}
+  \end{array}
+\]
+
+\eulerpar{276}
+因此，若为 $a$ 和 $b$ 任意代入确定的数，这个算例便将我们引向如下真理：若将两个数的和乘以它们的差，所得乘积等于它们平方的差，这可以表示为：
+\[
+  (a + b)(a - b) = a^2 - b^2\text{；}
+\]
+由此反过来也可知，两个平方数之差总是一个乘积，也就是说，它既能被这两个平方数之根的和整除，也能被它们的差整除，因而它不是素数\webernote{这自然须以 $a - b$ 不等于 $1$ 为前提。}。
+
+\eulerpar{277}
+让我们再继续计算下列几个算例：
+\[
+  \begin{array}[t]{l@{\;\;}l@{}l@{}l}
+    \text{I.} & \multicolumn{3}{@{}l}{2a - 3} \\
+              & \multicolumn{3}{@{}l}{\phantom{2}a + 2} \\
+    \cline{2-4}
+    & 2a^2 &{}- 3a & \\
+    &      &{}+ 4a &{}- 6 \\
+    \cline{2-4}
+    & \multicolumn{3}{@{}l}{2a^2 + a - 6}
+  \end{array}
+  \qquad\qquad
+  \begin{array}[t]{l@{\;\;}l@{}l@{}l@{}l}
+    \text{II.} & \multicolumn{4}{@{}l}{4a^2 - 6a + 9} \\
+               & \multicolumn{4}{@{}l}{2a + 3} \\
+    \cline{2-5}
+    & 8a^3 &{}- 12a^2 &{}+ 18a & \\
+    &      &{}+ 12a^2 &{}- 18a &{}+ 27 \\
+    \cline{2-5}
+    & \multicolumn{4}{@{}l}{8a^3 + 27}
+  \end{array}
+\]
+\[
+  \begin{array}[t]{l@{\;\;}l@{}l@{}l@{}l}
+    \text{III.} & \multicolumn{4}{@{}l}{3a^2 - 2ab - b^2} \\
+                & \multicolumn{4}{@{}l}{2a - 4b} \\
+    \cline{2-5}
+    & 6a^3 &{}- 4a^2 b  &{}- 2ab^2 & \\
+    &      &{}- 12a^2 b &{}+ 8ab^2 &{}+ 4b^3 \\
+    \cline{2-5}
+    & \multicolumn{4}{@{}l}{6a^3 - 16a^2 b + 6ab^2 + 4b^3}
+  \end{array}
+  \qquad\qquad
+  \begin{array}[t]{l@{\;\;}l@{}l@{}l@{}l@{}l}
+    \text{IV.} & \multicolumn{5}{@{}l}{a^2 + 2ab + 2b^2} \\
+               & \multicolumn{5}{@{}l}{a^2 - 2ab + 2b^2} \\
+    \cline{2-6}
+    & a^4 &{}+ 2a^3 b &{}+ 2a^2 b^2 &          & \\
+    &     &{}- 2a^3 b &{}- 4a^2 b^2 &{}- 4ab^3 & \\
+    &     &           &{}+ 2a^2 b^2 &{}+ 4ab^3 &{}+ 4b^4 \\
+    \cline{2-6}
+    & \multicolumn{5}{@{}l}{a^4 + 4b^4}
+  \end{array}
+\]
+\[
+  \begin{array}[t]{l@{\;\;}l@{}l@{}l@{}l@{}l}
+    \text{V.} & \multicolumn{5}{@{}l}{2a^2 - 3ab - 4b^2} \\
+              & \multicolumn{5}{@{}l}{3a^2 - 2ab + b^2} \\
+    \cline{2-6}
+    & 6a^4 &{}- 9a^3 b &{}- 12a^2 b^2 &          & \\
+    &      &{}- 4a^3 b &{}+ 6a^2 b^2  &{}+ 8ab^3 & \\
+    &      &           &{}+ 2a^2 b^2  &{}- 3ab^3 &{}- 4b^4 \\
+    \cline{2-6}
+    & \multicolumn{5}{@{}l}{6a^4 - 13a^3 b - 4a^2 b^2 + 5ab^3 - 4b^4}
+  \end{array}
+\]
+\[
+  \begin{array}[t]{l@{\;\;}l@{}l@{}l@{}l@{}l@{}l@{}l@{}l@{}l@{}l}
+    \text{VI.} & \multicolumn{10}{@{}l}{a^2 + b^2 + c^2 - ab - ac - bc} \\
+               & \multicolumn{10}{@{}l}{a + b + c} \\
+    \cline{2-11}
+    & a^3 &{}+ ab^2 &{}+ ac^2 &{}- a^2 b &{}- a^2 c &{}- abc &        &         &          & \\
+    &     &{}- ab^2 &         &{}+ a^2 b &          &{}- abc &{}+ b^3 &{}+ bc^2 &{}- b^2 c & \\
+    &     &         &{}- ac^2 &          &{}+ a^2 c &{}- abc &        &{}- bc^2 &{}+ b^2 c &{}+ c^3 \\
+    \cline{2-11}
+    & \multicolumn{10}{@{}l}{a^3 - 3abc + b^3 + c^3}
+  \end{array}
+\]
+
+\eulerpar{278}
+若要将两个以上的式子彼此相乘，不难理解，在先将其中的两个相乘之后，必须把所得的乘积依次再与其余各个式子相乘，而且在这个过程中采用何种次序都无关紧要。例如，要求下面这个由四个因子构成的乘积：
+\[
+  \begin{array}{cccc}
+    \text{I.} & \text{II.} & \text{III.} & \text{IV.} \\
+    (a + b) & (a^2 + ab + b^2) & (a - b) & (a^2 - ab + b^2)
+  \end{array}
+\]
+则可以先将第 $\text{I}$ 个因子与第 $\text{II}$ 个因子相乘：
+\[
+  \begin{array}{r@{\;\;}l@{}l@{}l@{}l}
+    \text{II.} & \multicolumn{4}{@{}l}{a^2 + ab + b^2} \\
+    \text{I.}  & \multicolumn{4}{@{}l}{a + b} \\
+    \hline
+               & a^3 &{}+ a^2 b &{}+ ab^2 & \\
+               &     &{}+ a^2 b &{}+ ab^2 &{}+ b^3 \\
+    \hline
+    \text{I.\,II.} & \multicolumn{4}{@{}l}{a^3 + 2a^2 b + 2ab^2 + b^3}
+  \end{array}
+\]
+随后将第 $\text{III}$ 个因子与第 $\text{IV}$ 个因子相乘：
+\[
+  \begin{array}{r@{\;\;}l@{}l@{}l@{}l}
+    \text{IV.}  & \multicolumn{4}{@{}l}{a^2 - ab + b^2} \\
+    \text{III.} & \multicolumn{4}{@{}l}{a - b} \\
+    \hline
+                & a^3 &{}- a^2 b &{}+ ab^2 & \\
+                &     &{}- a^2 b &{}+ ab^2 &{}- b^3 \\
+    \hline
+    \text{III.\,IV.} & \multicolumn{4}{@{}l}{a^3 - 2a^2 b + 2ab^2 - b^3}
+  \end{array}
+\]
+现在剩下的便是把前面的乘积 $\text{I.\,II.}$ 与这里的乘积 $\text{III.\,IV.}$ 相乘：
+\[
+  \begin{array}{r@{}l@{}l@{}l@{}l@{}l@{}l@{}l}
+    \text{I.\,II.} ={}   & \multicolumn{7}{@{}l}{a^3 + 2a^2 b + 2ab^2 + b^3} \\
+    \text{III.\,IV.} ={} & \multicolumn{7}{@{}l}{a^3 - 2a^2 b + 2ab^2 - b^3} \\
+    \hline
+    & a^6 &{}+ 2a^5 b &{}+ 2a^4 b^2 &{}+ a^3 b^3  &            &          & \\
+    &     &{}- 2a^5 b &{}- 4a^4 b^2 &{}- 4a^3 b^3 &{}- 2a^2 b^4 &          & \\
+    &     &           &{}+ 2a^4 b^2 &{}+ 4a^3 b^3 &{}+ 4a^2 b^4 &{}+ 2ab^5 & \\
+    &     &           &             &{}- a^3 b^3  &{}- 2a^2 b^4 &{}- 2ab^5 &{}- b^6 \\
+    \hline
+    & \multicolumn{7}{@{}l}{a^6 - b^6\text{，}}
+  \end{array}
+\]
+这便是所求的乘积。
+
+\eulerpar{279}
+现在让我们对同一个算例改变相乘的次序，先将第 $\text{I}$ 式与第 $\text{III}$ 式相乘，再将第 $\text{II}$ 式与第 $\text{IV}$ 式相乘：
+\[
+  \begin{array}[t]{r@{}l@{}l@{}l}
+    \text{I.}\;\,   & \multicolumn{3}{@{}l}{a + b} \\
+    \text{III.}\;\, & \multicolumn{3}{@{}l}{a - b} \\
+    \hline
+                    & a^2 &{}+ ab & \\
+                    &     &{}- ab &{}- b^2 \\
+    \hline
+    \text{I.\,III.} ={} & \multicolumn{3}{@{}l}{a^2 - b^2}
+  \end{array}
+  \qquad\qquad
+  \begin{array}[t]{r@{}l@{}l@{}l@{}l@{}l}
+    \text{II.}\;\, & \multicolumn{5}{@{}l}{a^2 + ab + b^2} \\
+    \text{IV.}\;\, & \multicolumn{5}{@{}l}{a^2 - ab + b^2} \\
+    \hline
+                   & a^4 &{}+ a^3 b &{}+ a^2 b^2 &         & \\
+                   &     &{}- a^3 b &{}- a^2 b^2 &{}- ab^3 & \\
+                   &     &          &{}+ a^2 b^2 &{}+ ab^3 &{}+ b^4 \\
+    \hline
+    \text{II.\,IV.} ={} & \multicolumn{5}{@{}l}{a^4 + a^2 b^2 + b^4}
+  \end{array}
+\]
+现在剩下的便是将乘积 $\text{II.\,IV.}$ 与乘积 $\text{I.\,III.}$ 相乘：
+\[
+  \begin{array}{r@{}l@{}l@{}l@{}l}
+    \text{II.\,IV.} ={} & \multicolumn{4}{@{}l}{a^4 + a^2 b^2 + b^4} \\
+    \text{I.\,III.} ={} & \multicolumn{4}{@{}l}{a^2 - b^2} \\
+    \hline
+    & a^6 &{}+ a^4 b^2 &{}+ a^2 b^4 & \\
+    &     &{}- a^4 b^2 &{}- a^2 b^4 &{}- b^6 \\
+    \hline
+    & \multicolumn{4}{@{}l}{a^6 - b^6\text{，}}
+  \end{array}
+\]
+这正是所求的乘积。
+
+\eulerpar{280}
+我们还可以按另一种次序来进行计算，即先将第 $\text{I}$ 式与第 $\text{IV}$ 式相乘，然后再将第 $\text{II}$ 式与第 $\text{III}$ 式相乘：
+\[
+  \begin{array}[t]{r@{}l@{}l@{}l@{}l}
+    \text{IV.}\;\, & \multicolumn{4}{@{}l}{a^2 - ab + b^2} \\
+    \text{I.}\;\,  & \multicolumn{4}{@{}l}{a + b} \\
+    \hline
+                   & a^3 &{}- a^2 b &{}+ ab^2 & \\
+                   &     &{}+ a^2 b &{}- ab^2 &{}+ b^3 \\
+    \hline
+    \text{I.\,IV.} ={} & \multicolumn{4}{@{}l}{a^3 + b^3}
+  \end{array}
+  \qquad\qquad
+  \begin{array}[t]{r@{}l@{}l@{}l@{}l}
+    \text{II.}\;\,  & \multicolumn{4}{@{}l}{a^2 + ab + b^2} \\
+    \text{III.}\;\, & \multicolumn{4}{@{}l}{a - b} \\
+    \hline
+                    & a^3 &{}+ a^2 b &{}+ ab^2 & \\
+                    &     &{}- a^2 b &{}- ab^2 &{}- b^3 \\
+    \hline
+    \text{II.\,III.} ={} & \multicolumn{4}{@{}l}{a^3 - b^3}
+  \end{array}
+\]
+现在剩下的便是将乘积 $\text{I.\,IV.}$ 与乘积 $\text{II.\,III.}$ 相乘：
+\[
+  \begin{array}{r@{}l@{}l@{}l}
+    \text{I.\,IV.} ={}   & \multicolumn{3}{@{}l}{a^3 + b^3} \\
+    \text{II.\,III.} ={} & \multicolumn{3}{@{}l}{a^3 - b^3} \\
+    \hline
+    & a^6 &{}+ a^3 b^3 & \\
+    &     &{}- a^3 b^3 &{}- b^6 \\
+    \hline
+    & \multicolumn{3}{@{}l}{a^6 - b^6\text{。}}
+  \end{array}
+\]
+
+\eulerpar{281}
+用具体的数来说明这个算例是很有价值的。为此令 $a = 3$，$b = 2$；于是有 $a + b = 5$ 且 $a - b = 1$；再者，$a^2 = 9$，$ab = 6$，$b^2 = 4$。因此 $a^2 + ab + b^2 = 19$，而 $a^2 - ab + b^2 = 7$。由此所求的乘积便是：
+\[
+  5 \cdot 19 \cdot 1 \cdot 7\text{，其值为}\; 665\text{。}
+\]
+
+然而 $a^6 = 729$，$b^6 = 64$，因而 $a^6 - b^6 = 665$，正如我们已经看到的那样。
