@@ -1,0 +1,113 @@
+\section{幂概论}
+
+\eulerpar{168} 当一个数多次与自身相乘时，所得的乘积称为\textbf{幂}（\textit{Potestät} 或 \textit{Potenz}，有时亦称 \textit{Dignität}）。在德语中，这一名称可用“威力”（\textit{Macht}）一词来表达\transnote{德文 \textit{Potestät}、\textit{Potenz} 均源自拉丁文 \textit{potestas}、\textit{potentia}（意为“能力、威力”），\textit{Dignität} 源自拉丁文 \textit{dignitas}（意为“品级、位阶”），故欧拉指出可用本土德语词 \textit{Macht}（威力）与之对应；中文数学界通常统一译作“幂”。}。既然平方是一个数与自身连乘两次所得之积\transnote{德文原著作“zwey mal mit sich selbsten multiplicirt”（直译“与自身相乘两次”），系 18 世纪常见表述，意指该数作为相同因子共出现两次（即 $a \cdot a$）；下文“连乘三次”“连乘四次”等均指相同因子个数分别为 $3$、$4$ 等。}，立方是该数与自身连乘三次所得之积，那么无论是平方还是立方，都包含在“幂”这一名称之下。
+
+\eulerpar{169} 这些幂依照一个数与自身连乘的次数而彼此区分。因此，当一个数与自身连乘两次时，所得的乘积称为它的\textbf{二次幂}，这也就等同于它的平方；当一个数与自身连乘三次时，所得的乘积称为它的\textbf{三次幂}，这也就与立方具有相同的含义；再进一步，当一个数与自身连乘四次时，所得的乘积称为它的\textbf{四次幂}，通常冠以\textbf{双平方}（\textit{Biquadrat}，即四次方）之名。由此还可以进一步明白，一个数的五次幂、六次幂、七次幂各是什么意思；至于这些更高的幂，通常就不再赋予专门的名称了。
+
+\eulerpar{170} 为了把这一点说明得更清楚，我们首先注意到：数 $1$ 的一切幂始终都是 $1$，因为无论把 $1$ 与自身连乘多少次，所得的乘积总是 $1$。因此，让我们依次写出数 $2$ 的各次幂，以及数 $3$ 的各次幂。它们按如下顺序递增：
+
+\begin{center}
+  {\setlength{\tabcolsep}{16pt}%
+  \begin{tabular}{rrr}
+    \toprule
+    \multicolumn{1}{c}{幂次} & \multicolumn{1}{c}{数 $2$ 的幂} & \multicolumn{1}{c}{数 $3$ 的幂} \\
+    \midrule
+    $\mathrm{I.}$     & $2$      & $3$         \\
+    $\mathrm{II.}$    & $4$      & $9$         \\
+    $\mathrm{III.}$   & $8$      & $27$        \\
+    $\mathrm{IV.}$    & $16$     & $81$        \\
+    $\mathrm{V.}$     & $32$     & $243$       \\
+    $\mathrm{VI.}$    & $64$     & $729$       \\
+    $\mathrm{VII.}$   & $128$    & $2187$      \\
+    $\mathrm{VIII.}$  & $256$    & $6561$      \\
+    $\mathrm{IX.}$    & $512$    & $19683$     \\
+    $\mathrm{X.}$     & $1024$   & $59049$     \\
+    $\mathrm{XI.}$    & $2048$   & $177147$    \\
+    $\mathrm{XII.}$   & $4096$   & $531441$    \\
+    $\mathrm{XIII.}$  & $8192$   & $1594323$   \\
+    $\mathrm{XIV.}$   & $16384$  & $4782969$   \\
+    $\mathrm{XV.}$    & $32768$  & $14348907$  \\
+    $\mathrm{XVI.}$   & $65536$  & $43046721$  \\
+    $\mathrm{XVII.}$  & $131072$ & $129140163$ \\
+    $\mathrm{XVIII.}$ & $262144$ & $387420489$ \\
+    \bottomrule
+  \end{tabular}}
+\end{center}
+
+然而，数 $10$ 的各次幂尤为值得注意，即
+\[
+  {\setlength{\arraycolsep}{0.9em}
+  \begin{array}{cccccc}
+    \scriptstyle\mathrm{I.} & \scriptstyle\mathrm{II.} & \scriptstyle\mathrm{III.} & \scriptstyle\mathrm{IV.} & \scriptstyle\mathrm{V.} & \scriptstyle\mathrm{VI.} \\
+    10\mathrlap{,} & 100\mathrlap{,} & 1000\mathrlap{,} & 10000\mathrlap{,} & 100000\mathrlap{,} & 1000000\mathrlap{\text{，}}
+  \end{array}}
+\]
+因为我们的全部算术正是建立在这些幂的基础之上。此外还须注意，写在上方的小号数字表明每一个数分别是第几次幂。
+
+\eulerpar{171} 如果我们以一般的方式来考察这一问题，那么数 $a$ 的各次幂便如下所示：
+\[
+  {\setlength{\arraycolsep}{0.9em}
+  \begin{array}{cccccc@{\hspace{1em}}l}
+    \scriptstyle\mathrm{I.} & \scriptstyle\mathrm{II.} & \scriptstyle\mathrm{III.} & \scriptstyle\mathrm{IV.} & \scriptstyle\mathrm{V.} & \scriptstyle\mathrm{VI.} & \\
+    a\mathrlap{,} & aa\mathrlap{,} & aaa\mathrlap{,} & aaaa\mathrlap{,} & aaaaa\mathrlap{,} & aaaaaa\mathrlap{\text{，}} & \text{等等。}
+  \end{array}}
+\]
+
+然而，这种写法会带来这样的不便：如果要写出很高次的幂，就必须把同一个字母写上许许多多遍；而对读者来说，要数出这些字母的个数，以便弄清它表示的是第几次幂，就更加费事了。例如，第一百次幂用这种方式几乎难以写出，更不用说辨认出来了。
+
+\eulerpar{172} 为了消除这种不便，人们引入了一种简便得多的方法来表示这类幂；由于它具有极佳的用处，值得我们作最详尽的说明。具体做法是：例如要表示某个数的第一百次幂，就在该数上方略偏右侧之处写上数 $100$。于是，$a^{100}$ 读作“$a$ 升至一百”\transnote{德文原著作“$a$ elivirt oder erhaben zu Hundert”（意即“$a$ 提升至一百”，其中 \textit{elivirt} 源自法文 \textit{élevé} 与拉丁文 \textit{elevatus}），中文今通读作“$a$ 的 $100$ 次幂”或“$a$ 的 $100$ 次方”。}，它就表示 $a$ 的第一百次幂。写在其右上方的那个数（在我们这个例子中即 $100$）通常称为\textbf{指数}（\textit{Exponent}），这些名称都应当牢记。
+
+\eulerpar{173} 按照这种记法，$a^2$（即 $a$ 升至 $2$ 次）便表示 $a$ 的二次幂，有时也用来代替 $aa$，因为这两种写法写起来和理解起来都同样简便。相反，对于立方（即三次幂）$aaa$，人们通常就按这种新记法写作 $a^3$，因为这样更节省篇幅。同样地，$a^4$ 表示 $a$ 的四次幂，$a^5$ 表示五次幂，$a^6$ 表示六次幂。
+
+\eulerpar{174} 按照这种记法，数 $a$ 的一切幂都可以表示如下：
+\[
+  a,\; a^2,\; a^3,\; a^4,\; a^5,\; a^6,\; a^7,\; a^8,\; a^9,\; a^{10},\; a^{11},\; a^{12}\text{，等等，}
+\]
+由此可以看出，按照这种记法，第一项 $a$ 完全可以很恰当地写作 $a^1$，以便使这种次序更加一目了然。因此，$a^1$ 无非就是 $a$，因为单位 $1$ 表明字母 $a$ 只须写一次。这样一列幂通常也称为\textbf{等比级数}（\textit{Geometrische Progression}，亦称几何级数），因为其中的每一项总是比前一项大相同的倍数。
+
+\eulerpar{175} 在这一列幂中，正如将任意一项乘以 $a$ 便得到后一项，从而使指数增加 $1$ 一样，将任意一项除以 $a$ 也能得到前一项，从而使指数减少 $1$。由此我们可以看出，排在第一项 $a^1$ 之前的那一项必定是 $\frac{a}{a}$，也就是 $1$；然而按指数的规律来看，这同一项又应当是 $a^0$。由此便得出下面这条值得注意的性质：无论数 $a$ 多大或多小，$a^0$ 始终必定等于 $1$；甚至当 $a$ 为零（即“无”）时也是如此，因而 $0^0$ 必定等于 $1$。\webernote{按现代观点，$0^0$ 是一个没有确定意义的记号。}
+
+\eulerpar{176} 我们还可以把这一列幂继续向后倒推延展，而且可以采用两种方式来进行：第一种方式，是不断将每一项除以 $a$；第二种方式，则是不断把指数减少 $1$，即从指数中减去 $1$。而且我们确信，按这两种方式得到的对应各项必定完全相等。因此，让我们用这两种方式把上面这一列幂倒推排列出来，阅读时也须从右向左倒着读：
+
+\begin{center}
+  {\renewcommand{\arraystretch}{1.8}%
+  \setlength{\tabcolsep}{7pt}%
+  \begin{tabular}{lcccccccc}
+    \toprule
+    \addlinespace[0.25em]
+    \multirow{2}{*}{第一种} & $\dfrac{1}{aaaaaa}$ & $\dfrac{1}{aaaaa}$ & $\dfrac{1}{aaaa}$ & $\dfrac{1}{aaa}$ & $\dfrac{1}{aa}$ & $\dfrac{1}{a}$ & $1$ & $a$ \\[0.4em]
+                            & $\dfrac{1}{a^6}$    & $\dfrac{1}{a^5}$   & $\dfrac{1}{a^4}$  & $\dfrac{1}{a^3}$ & $\dfrac{1}{a^2}$ & $\dfrac{1}{a^1}$ &     &     \\
+    \addlinespace[0.25em]
+    \midrule
+    第二种                  & $a^{-6}$            & $a^{-5}$           & $a^{-4}$          & $a^{-3}$         & $a^{-2}$        & $a^{-1}$        & $a^0$ & $a^1$ \\
+    \bottomrule
+  \end{tabular}}
+\end{center}
+
+\eulerpar{177} 由此，我们便认识了那些指数为负数的幂，并且能够准确地指出它们的值。因此，我们将上面所得到的结果按如下形式展示出来：
+\[
+  \begin{array}{r@{\quad}l@{\;\text{等于}\;}l}
+    \text{首先，} & a^0    & 1\text{；} \\[0.35em]
+                  & a^{-1} & \dfrac{1}{a}\text{；} \\[0.6em]
+                  & a^{-2} & \dfrac{1}{aa}\;\text{或}\;\dfrac{1}{a^2}\text{；} \\[0.6em]
+                  & a^{-3} & \dfrac{1}{a^3}\text{；} \\[0.6em]
+                  & a^{-4} & \dfrac{1}{a^4}\text{，如此等等。}
+  \end{array}
+\]
+
+\eulerpar{178} 由此也容易明白，一个乘积（例如 $ab$）的各次幂应当如何求得。它们正是：
+\[
+  ab \;\text{或}\; a^1b^1,\; a^2b^2,\; a^3b^3,\; a^4b^4,\; a^5b^5,\; a^6b^6\text{，等等。}
+\]
+同样地，也可以求出分数的各次幂；例如，分数 $\frac{a}{b}$ 的各次幂如下：
+\[
+  \frac{a^1}{b^1},\; \frac{a^2}{b^2},\; \frac{a^3}{b^3},\; \frac{a^4}{b^4},\; \frac{a^5}{b^5},\; \frac{a^6}{b^6},\; \frac{a^7}{b^7}\text{，等等。}
+\]
+
+\eulerpar{179} 最后，这里还需要考察负数的各次幂。为此，设给定负数为 $-a$，则它的各次幂依次排列如下：
+\[
+  -a,\; +a^2,\; -a^3,\; +a^4,\; -a^5,\; +a^6,\; -a^7\text{，等等。}
+\]
+由此显然可见，只有那些指数为奇数的幂才会成为负数；相反，那些指数为偶数的幂全都是正数。因此，负数的三次、五次、七次、九次幂全都带有符号 $-$。
+
+相反，它们的二次、四次、六次、八次幂全都带有符号 $+$。

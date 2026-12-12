@@ -1,0 +1,63 @@
+\section{常用对数表}
+
+\eulerpar{232} 如前所述，在这些对数表中，所依据的基础是取根\transnote{欧拉此处将对数的底数称为“根”（\textit{Wurzel}），并以哥特体字母 $\mathfrak{l}$ 表示对数，即现代的常用对数 $\log_{10}$（或 $\lg$）。} $a = 10$；因此，任意一个数 $c$ 的对数，就是这样一个指数：当数 $10$ 升到这个指数次幂时，所得的幂恰好等于该数 $c$。换言之，若将数 $c$ 的对数记作 $\mathfrak{l}c$，则恒有 $10^{\mathfrak{l}c} = c$。
+
+\eulerpar{233} 我们已经指出，数 $1$ 的对数恒为 $0$，因为 $10^0 = 1$；于是有
+\begin{align*}
+  \mathfrak{l}\,1 &= 0, & \mathfrak{l}\,10 &= 1, & \mathfrak{l}\,100 &= 2, & \mathfrak{l}\,1000 &= 3, \\
+  \mathfrak{l}\,10000 &= 4, & \mathfrak{l}\,100000 &= 5, & \mathfrak{l}\,1000000 &= 6\text{；}
+\end{align*}
+此外还有
+\begin{align*}
+  \mathfrak{l}\,\frac{1}{10} &= -1, & \mathfrak{l}\,\frac{1}{100} &= -2, & \mathfrak{l}\,\frac{1}{1000} &= -3, \\[0.4em]
+  \mathfrak{l}\,\frac{1}{10000} &= -4, & \mathfrak{l}\,\frac{1}{100000} &= -5, & \mathfrak{l}\,\frac{1}{1000000} &= -6\text{。}
+\end{align*}
+
+\eulerpar{234} 这些主要数的对数固然可以自然而然地得出，但要找出其余所有数的对数，就困难得多了，而这些对数同样必须在对数表中列出。此处尚不适于充分讲授求取这些对数的方法，因此，我们这里只就其中应当注意的要点作一番概括的说明。
+
+\eulerpar{235} 既然 $\mathfrak{l}\,1 = 0$ 且 $\mathfrak{l}\,10 = 1$，就不难看出，所有介于 $1$ 与 $10$ 之间的数，它们的对数必然都包含在 $0$ 与 $1$ 之间，也就是说，它们大于 $0$ 而小于 $1$。
+
+我们不妨仅考察数 $2$：可以肯定，它的对数（我们用字母 $x$ 来表示，即 $\mathfrak{l}\,2 = x$）必定大于 $0$ 而小于 $1$。而且，它必须是这样一个数，使得 $10^x$ 恰好等于 $2$。
+
+我们也很容易看出，$x$ 必然远小于 $\frac{1}{2}$，也就是说 $10^{\frac{1}{2}}$ 大于 $2$；因为将两边同时平方时，$10^{\frac{1}{2}}$ 的平方等于 $10^1$，而 $2$ 的平方仅为 $4$，小得多。同样，取 $\frac{1}{3}$ 作为 $x$ 仍然太大，也就是说 $10^{\frac{1}{3}}$ 大于 $2$；因为 $10^{\frac{1}{3}}$ 的立方等于 $10$，而 $2$ 的立方只有 $8$。相反，若取 $\frac{1}{4}$ 作为 $x$ 则太小：因为 $10^{\frac{1}{4}}$ 小于 $2$，前者的四次幂是 $10$，而后者的四次幂是 $16$。由此可见，$x$，亦即 $\mathfrak{l}\,2$，小于 $\frac{1}{3}$ 而大于 $\frac{1}{4}$。对于介于 $\frac{1}{3}$ 与 $\frac{1}{4}$ 之间的任意其他分数，我们同样可以判定它是太大还是太小。例如，$\frac{2}{7}$ 小于 $\frac{1}{3}$ 且大于 $\frac{1}{4}$；现在若取 $\frac{2}{7}$ 作为 $x$，就必须有 $10^{\frac{2}{7}} = 2$，而若果真如此，两边的七次幂也必定彼此相等。可是，$10^{\frac{2}{7}}$ 的七次幂等于 $10^2 = 100$，按理它应当等于 $2$ 的七次幂；然而 $2$ 的七次幂等于 $128$，比前者更大，因此 $10^{\frac{2}{7}}$ 也小于 $2$，从而 $\frac{2}{7}$ 小于 $\mathfrak{l}\,2$；也就是说，$\mathfrak{l}\,2$ 大于 $\frac{2}{7}$ 而小于 $\frac{1}{3}$。
+
+另一个这样的分数是 $\frac{3}{10}$；如果应当有 $10^{\frac{3}{10}} = 2$，那么两边的十次幂也必定彼此相等。可是，$10^{\frac{3}{10}}$ 的十次幂等于 $10^3 = 1000$，而 $2$ 的十次幂等于 $1024$；由此我们得出结论：$\frac{3}{10}$ 仍然太小，也就是说，$\mathfrak{l}\,2$ 大于 $\frac{3}{10}$ 而小于 $\frac{1}{3}$。
+
+\eulerpar{236} 这一考察足以表明，$\mathfrak{l}\,2$ 具有其确定的数值，因为我们已经知道，它必定大于 $\frac{3}{10}$ 而小于 $\frac{1}{3}$。在此我们尚不能再进一步；既然我们目前还不知道它的真实数值，就用字母 $x$ 来代表它，即令 $\mathfrak{l}\,2 = x$，并来说明：一旦求出了这个值，便可以由此推算出无穷多个其他数的对数。为此要用到前面给出的等式 $\mathfrak{l}cd = \mathfrak{l}c + \mathfrak{l}d$，即：一个乘积的对数，可以通过将各因子的对数相加而求得。
+
+\eulerpar{237} 既然 $\mathfrak{l}\,2 = x$ 且 $\mathfrak{l}\,10 = 1$，我们便得到 $\mathfrak{l}\,20 = x + 1$，$\mathfrak{l}\,200 = x + 2$，进一步还有 $\mathfrak{l}\,2000 = x + 3$，$\mathfrak{l}\,20000 = x + 4$，以及 $\mathfrak{l}\,200000 = x + 5$，依此类推。
+
+\eulerpar{238} 又因 $\mathfrak{l}c^2 = 2\mathfrak{l}c$，$\mathfrak{l}c^3 = 3\mathfrak{l}c$，$\mathfrak{l}c^4 = 4\mathfrak{l}c$ 等，由此我们可得 $\mathfrak{l}\,4 = 2x$，$\mathfrak{l}\,8 = 3x$，$\mathfrak{l}\,16 = 4x$，$\mathfrak{l}\,32 = 5x$，$\mathfrak{l}\,64 = 6x$ 等。据此又可进一步求得：
+\begin{align*}
+  \mathfrak{l}\,40  &= 2x + 1, & \mathfrak{l}\,400  &= 2x + 2, & \mathfrak{l}\,4000  &= 2x + 3, & \mathfrak{l}\,40000  &= 2x + 4\text{ 等，} \\
+  \mathfrak{l}\,80  &= 3x + 1, & \mathfrak{l}\,800  &= 3x + 2, & \mathfrak{l}\,8000  &= 3x + 3, & \mathfrak{l}\,80000  &= 3x + 4\text{ 等，} \\
+  \mathfrak{l}\,160 &= 4x + 1, & \mathfrak{l}\,1600 &= 4x + 2, & \mathfrak{l}\,16000 &= 4x + 3, & \mathfrak{l}\,160000 &= 4x + 4\text{ 等。}
+\end{align*}
+
+\eulerpar{239} 又因前文已求得 $\mathfrak{l}\,\frac{c}{d} = \mathfrak{l}c - \mathfrak{l}d$，若令 $c = 10$ 且 $d = 2$，由于 $\mathfrak{l}\,10 = 1$ 且 $\mathfrak{l}\,2 = x$，便得到 $\mathfrak{l}\,\frac{10}{2}$，即 $\mathfrak{l}\,5 = 1 - x$。由此可得
+\begin{align*}
+  &               & \mathfrak{l}\,50 &= 2 - x,  & \mathfrak{l}\,500 &= 3 - x,  & \mathfrak{l}\,5000 &= 4 - x\text{ 等，} \\
+  &\text{此外，}  & \mathfrak{l}\,25 &= 2 - 2x, & \mathfrak{l}\,125 &= 3 - 3x, & \mathfrak{l}\,625  &= 4 - 4x\text{ 等。}
+\end{align*}
+据此我们进一步得到下列各对数：
+\begin{align*}
+  &               & \mathfrak{l}\,250  &= 3 - 2x, & \mathfrak{l}\,2500  &= 4 - 2x, & \mathfrak{l}\,25000  &= 5 - 2x\text{ 等，} \\
+  &\text{此外，}  & \mathfrak{l}\,1250 &= 4 - 3x, & \mathfrak{l}\,12500 &= 5 - 3x, & \mathfrak{l}\,125000 &= 6 - 3x\text{ 等，} \\
+  &\text{再者，}  & \mathfrak{l}\,6250 &= 5 - 4x, & \mathfrak{l}\,62500 &= 6 - 4x, & \mathfrak{l}\,625000 &= 7 - 4x\text{，依此类推。}
+\end{align*}
+
+\eulerpar{240} 如果我们也求出了 $3$ 的对数，那么由此便还能确定出另外无穷多个数的对数。我们令字母 $y$ 代表 $\mathfrak{l}\,3$，于是就有：
+\begin{gather*}
+  \mathfrak{l}\,30 = y + 1, \quad \mathfrak{l}\,300 = y + 2, \quad \mathfrak{l}\,3000 = y + 3\text{ 等，} \\
+  \mathfrak{l}\,9 = 2y, \quad \mathfrak{l}\,27 = 3y, \quad \mathfrak{l}\,81 = 4y, \quad \mathfrak{l}\,243 = 5y\text{ 等；}
+\end{gather*}
+由此还可以进一步求得：
+\[
+  \mathfrak{l}\,6 = x + y, \quad \mathfrak{l}\,12 = 2x + y, \quad \mathfrak{l}\,18 = x + 2y\text{，}
+\]
+同样地也有
+\[
+  \mathfrak{l}\,15 = \mathfrak{l}\,3 + \mathfrak{l}\,5 = y + 1 - x\text{。}
+\]
+
+\eulerpar{241} 我们在前文已经看到，所有数都是由所谓素数通过乘法生成的。因此，倘若素数的对数已经求得，那么其余所有数的对数便都可以仅凭加法由此求得。例如，数 $210$ 由因子 $2 \cdot 3 \cdot 5 \cdot 7$ 组成，它的对数便是 $\mathfrak{l}\,2 + \mathfrak{l}\,3 + \mathfrak{l}\,5 + \mathfrak{l}\,7$；同理，由于 $360 = 2 \cdot 2 \cdot 2 \cdot 3 \cdot 3 \cdot 5 = 2^3 \cdot 3^2 \cdot 5$，故有 $\mathfrak{l}\,360 = 3\mathfrak{l}\,2 + 2\mathfrak{l}\,3 + \mathfrak{l}\,5$。由此便可明白，如何由素数的对数来确定其余一切数的对数。因此，在编制对数表时，人们只需设法求出所有素数的对数即可。
