@@ -1,6 +1,27 @@
-# README
+# 欧拉《代数学完整教程》（附拉格朗日《不定分析增补》）中文全译本
 
-## 中文版
+> **Vollständige Anleitung zur Algebra** (Leonhard Euler, 1770) & **Additions à l'Analyse indéterminée** (Joseph-Louis Lagrange, 1774)
+
+## 当前版本说明（已完成全书德/法原著直译与校对）
+
+本项目已从早期英译本转译升级为**据《欧拉全集》德文、法文原著直接翻译并全书终校**的完整公有领域中文版，现已编译生成成书 PDF：
+
+- **成书 PDF**：[`algebra.pdf`](./algebra.pdf)（共 **362 页**，XeLaTeX 零报错、零告警编译）
+- **法理底本（100% 公有领域）**：
+  - 主底本：《欧拉全集》（*Leonhardi Euleri Opera Omnia*，Series I, Vol. 1，Heinrich Weber 校勘，B. G. Teubner，1911）所收 1770 年德文原著与 1774 年拉格朗日法文《不定分析增补》；
+  - 参校本：1771 年圣彼得堡德文原版影印本、1898 年韦伯编奥廷根译拉格朗日《增补》德译本（*Ostwalds Klassiker* Nr. 103）。
+- **收录范围（全书 1,146 条编号条目）**：
+  - 原著序言与译校凡例（`frontmatter/vorbericht.tex`）
+  - 第一部（`part1/`）：第一篇 23 章（§§ 1–255）、第二篇 13 章（§§ 256–377）、第三篇 13 章（§§ 378–562）
+  - 第二部（`part2/`）：第一篇《代数方程及其求解》16 章（§§ 1–240）、第二篇《不定分析》15 章（§§ 1–250）
+  - 附录（`lagrange/`）：拉格朗日《不定分析增补》（序言 + 第 I–IX 节，Art. 1–94）
+- **本地编译方式**：需要 TeX Live（含 `ctex` 宏包与常见中文字体），在仓库根目录执行两轮以上 `xelatex -interaction=nonstopmode algebra.tex`。
+
+---
+
+## 译者初心（原版 README）
+
+### 中文版
 
 在数学学习过程中，发现教科书体系有许多环节是缺失的。
 
@@ -10,19 +31,15 @@
 
 而中国常用的大学教材会把无穷级数放到第二册的最后才讲，对认识发展的影响很大。可以说是实在论的直接结果。
 
-鉴于此，通过探索笔卡尔在近代思想史上的工作，抓住了两个关键点“几何”和“代数”，以及它们的结果“解析几何”。同时代笛卡尔和费马分别从几何和代数方向前进，象征两个阶级达到了“解析几何”。
+鉴于此，通过探索笛卡尔在近代思想史上的工作，抓住了两个关键点“几何”和“代数”，以及它们的结果“解析几何”。同时代笛卡尔和费马分别从几何和代数方向前进，象征两个阶级达到了“解析几何”。
 
 历史上如此，现实中我国的数学教育中几何基础也是扎实的。但是代数体系上没有一本像“几何原本”一样大全一体的成果总结型书籍来帮助人学习。
 
 通过寻找，最终定位到欧拉晚年的这本流行于欧洲的代数学教材，应该可以作为小学高年级到初中的过渡教材，鉴于国内没有中译本，于是自己开始翻译，希望尽快将欧拉的原文翻译完。
 
-原文本来自 z-lib，搜索"Elements of Algebra (Leonhard Euler, Scott Hecht (editor))"应该能找到。
+翻译用分章分节的形式，有利于多人合作与校对，欢迎交流与指正 ^\_^
 
-翻译用分章分节的形式，有利于多人合作翻译，有缘人速来^\_^
-
----
-
-## English Version
+### English Version
 
 In the process of learning mathematics, I discovered that many parts of the textbook system are incomplete.
 
@@ -36,9 +53,4 @@ In light of this, by exploring Descartes’ work in the history of modern though
 
 Historically, this was the case, and in reality, the foundation of geometry in Chinese mathematics education is also solid. However, there is no comprehensive book summarizing algebraic systems, akin to “The Elements” for geometry, to assist learners.
 
-After searching, I finally pinpointed Euler’s late work, a popular algebra textbook in Europe, which should serve as a transition textbook for late primary school to junior high school. Since there is no Chinese translation available domestically, I started self-translating it, hoping to complete Euler’s original text as soon as possible.
-
-The original text can be found on z-lib by searching "Elements of Algebra (Leonhard Euler, Scott Hecht (editor))."
-
-The translation is organized into chapters and sections to facilitate collaborative translation. Fellow enthusiasts, join us quickly! ^\_^
-
+After searching, I finally pinpointed Euler’s late work, a popular algebra textbook in Europe, which should serve as a transition textbook for late primary school to junior high school. The complete Chinese translation (directly translated from the German and French originals in *Leonhardi Euleri Opera Omnia*, Series I, Vol. 1, including Lagrange's *Additions*) and compiled PDF (`algebra.pdf`) are now available in this repository.

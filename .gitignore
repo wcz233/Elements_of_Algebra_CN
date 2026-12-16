@@ -1,0 +1,23 @@
+# 默认忽略全部文件，仅白名单跟踪公有版源码、说明与成书 PDF
+*
+
+# 严格排除参考底本、备份、构建缓存与工作日志目录
+/references/
+/bak/
+/tmp_build/
+/todo/
+
+# 允许进入源码子目录
+!/frontmatter/
+!/macros/
+!/part1/
+!/part1/*/
+!/part2/
+!/part2/*/
+!/lagrange/
+
+# 仅跟踪公开版 LaTeX 源码、文档与最终成书 PDF
+!.gitignore
+!README.md
+!/algebra.pdf
+!*.tex
