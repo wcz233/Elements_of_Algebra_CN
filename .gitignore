@@ -18,6 +18,7 @@
 
 # 仅跟踪公开版 LaTeX 源码、文档与最终成书 PDF
 !.gitignore
+!/LICENSE
 !README.md
 !/algebra.pdf
 !*.tex

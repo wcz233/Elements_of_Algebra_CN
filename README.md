@@ -1,5 +1,7 @@
 # 欧拉《代数学完整教程》（附拉格朗日《不定分析增补》）中文全译本
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > **Vollständige Anleitung zur Algebra** (Leonhard Euler, 1770) & **Additions à l'Analyse indéterminée** (Joseph-Louis Lagrange, 1774)
 
 ## 当前版本说明（已完成全书德/法原著直译与校对）
@@ -54,3 +56,7 @@ In light of this, by exploring Descartes’ work in the history of modern though
 Historically, this was the case, and in reality, the foundation of geometry in Chinese mathematics education is also solid. However, there is no comprehensive book summarizing algebraic systems, akin to “The Elements” for geometry, to assist learners.
 
 After searching, I finally pinpointed Euler’s late work, a popular algebra textbook in Europe, which should serve as a transition textbook for late primary school to junior high school. The complete Chinese translation (directly translated from the German and French originals in *Leonhardi Euleri Opera Omnia*, Series I, Vol. 1, including Lagrange's *Additions*) and compiled PDF (`algebra.pdf`) are now available in this repository.
+
+## 许可证
+
+本仓库中的中文译注、LaTeX 源码、TikZ 矢量图及脚本等原创内容采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）许可协议（历史原典底本仍属公有领域）。
