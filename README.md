@@ -23,6 +23,14 @@
 
 ---
 
+## 英文字母点标版
+
+[阅读补丁版 PDF](algebra_LatinLabels.pdf)　·　[生成脚本](latin_labels.py)
+
+三幅图原有的标记已经使用英文字母。正文和拉格朗日《增补》的数学记号不变，补丁版只在扉页和 PDF 标题上标明版次。
+
+在本书仓库根目录运行 `python latin_labels.py`，使用 XeLaTeX 生成独立的补丁版。原稿和原版 PDF 保持不变。`--check` 可单独检查改写，`--source 新目录` 可导出排版用的 TeX 文件。
+
 ## 译者初心（原版 README）
 
 ### 中文版

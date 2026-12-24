@@ -23,3 +23,7 @@
 !/ROADMAP.md
 !/algebra.pdf
 !*.tex
+
+# 独立的英文字母点标版
+!/latin_labels.py
+!/algebra_LatinLabels.pdf
