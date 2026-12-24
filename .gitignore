@@ -20,5 +20,6 @@
 !.gitignore
 !/LICENSE
 !README.md
+!/ROADMAP.md
 !/algebra.pdf
 !*.tex
