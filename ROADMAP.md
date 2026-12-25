@@ -37,7 +37,7 @@
 
 卷首在 `frontmatter/vorbericht.tex`，两部正文在 `part1/`、`part2/`，法文增补的译稿在 `lagrange/`。第二部两篇的条号分别重新起算。
 
-[本地底本目录](references/de/README.md) · [排版入口](algebra.tex)
+重排现有译稿可直接使用[排版入口](algebra.tex)。校译用的底本目录 `references/de/README.md` 由编者在本地保存，未收入公开仓库。
 
 ## 原文定位
 
